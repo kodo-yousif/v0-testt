@@ -1,0 +1,43 @@
+{
+  "hero": {
+    "title": "<p>TOYOTA dealers<br/>in Central Asia</p>",
+    "subtitle": "<p>A network of official Toyota dealers in Uzbekistan, Tajikistan, and Turkmenistan.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner (293d03c4-48e0-4843-bb5e-055c8c6f510d).avif?sv=2026-06-06&se=2094-07-30T21%3A26%3A40Z&sr=b&sp=r&sig=bXPXEAXM6usAgRFOXxMkjyTK3R6nma%2FktONo8hbm%2Fic%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/dealer-mobile (1dee6e9f-6281-4cdd-afab-352b37558f9f).avif?sv=2026-06-06&se=2094-07-30T21%3A26%3A40Z&sr=b&sp=r&sig=879rtC4AcAgf4tjVrr0Iw17FwL6UH%2BPjSdAMjtyMhfM%3D",
+    "cta": {
+      "action": "consultation",
+      "text": "Select a Dealer",
+      "modalTitle": "Get Consultation",
+      "modalButtonText": "Request a Call"
+    }
+  },
+  "countryMap": {
+    "title": "<p>Global <span class='text-primary'>quality.</span> Local <span class='text-primary'>presence.</span></p>",
+    "description": "<p>Toyota combines global quality standards with local trust, offering customers in Uzbekistan, Tajikistan, and Turkmenistan vehicles designed for comfort, safety, and confident driving. We bring global experience and brand philosophy to each region to deliver first-class service, transparency, and care at every stage — from vehicle selection to maintenance.</p>",
+    "ctas": [
+      {
+        "action": "url",
+        "text": "Visit The Website",
+        "url": "https://uzbekistan.toyota-centralasia.com/ru"
+      },
+      {
+        "action": "url",
+        "text": "Visit The Website",
+        "url": "/soon"
+      },
+      {
+        "action": "url",
+        "text": "Visit The Website",
+        "url": "/soon"
+      }
+    ]
+  },
+  "findMap": {
+    "title": "<p>Find your <span class='text-primary'>Toyota Center</span></p>",
+    "description": "<p>Use the interactive map to easily find the nearest official Toyota dealer. Select a country and city to view nearby showrooms, addresses, contact details, and working hours. For convenience, you can visit the selected dealer’s website to learn more or book a service.</p>"
+  },
+  "list": {
+    "title": "<p>Toyota <span class='text-primary'>unites</span> the region</p>",
+    "description": "<p>Pick up your <span class='text-primary'>Toyota</span> from your nearest dealership</p>"
+  }
+}

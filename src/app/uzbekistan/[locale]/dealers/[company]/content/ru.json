@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "id": "hero",
+    "subtitle": "<p>Официальный дилер Toyota в Узбекистане — мы развиваемся вместе с вами.</p>",
+    "image": "/site-assets/uzbekistan/dealers/hero-desktop.avif",
+    "mobileImage": "/site-assets/uzbekistan/dealers/hero-mobile.avif",
+    "imageAlt": "Дилерский центр Toyota {company} — автомобили на площадке перед салоном",
+    "cta": {
+      "action": "consultation",
+      "text": "Отправить звонок",
+      "modalTitle": "Получить консультацию",
+      "modalButtonText": "Отправить заявку"
+    }
+  },
+  "dealer": {
+    "id": "dealer",
+    "title": "Toyota <span class='text-primary'>{company}</span>",
+    "description": "<p>Официальный дистрибьютор — ООО “Toyota Central Asia” — представляет бренд Toyota на территории Узбекистана, Узбекистана и Туркменистана, обеспечивая поставку автомобилей, запчастей и поддержку дилерской сети. Включает сертифицированные автоцентры в Ташкенте и других крупных городах, предлагающие продажу, сервис и оригинальные аксессуары Toyota.</p>",
+    "flag": "/general-use/taj-flag.avif",
+    "flagAlt": "Флаг Узбекистана",
+    "fallbackImage": "/site-assets/uzbekistan/about/dealers-card.avif",
+    "branchImageAlt": "Дилерский центр Toyota {branch} — фасад автосалона",
+    "fallbackCardDescription": "Официальный дилер Toyota — продажа автомобилей, сервисное обслуживание и оригинальные запчасти.",
+    "zoom": 13,
+    "detailLabels": {
+      "address": "Адрес:",
+      "phone": "Телефон:",
+      "email": "Email:",
+      "workingHours": "Время работы:"
+    },
+    "directionsText": "Построить маршрут"
+  },
+  "lineup": {
+    "id": "lineup",
+    "title": "Модельный <span class='text-primary'>ряд</span>",
+    "description": "<p>Каждый день мы объединяем усилия, знания и энтузиазм, чтобы не просто продавать автомобили, а создавать лучшее будущее для наших клиентов и нашего региона.</p>",
+    "ctaText": "Подробнее",
+    "emptyValue": "---",
+    "specs": [
+      {
+        "key": "engine",
+        "icon": "/site-assets/uzbekistan/spec-icons/engine.avif",
+        "label": "Двигатель"
+      },
+      {
+        "key": "acceleration",
+        "icon": "/site-assets/uzbekistan/spec-icons/acceleration.avif",
+        "label": "Разгон"
+      },
+      {
+        "key": "topSpeed",
+        "icon": "/site-assets/uzbekistan/spec-icons/top-speed.avif",
+        "label": "Максимальная скорость"
+      }
+    ]
+  },
+  "visit": {
+    "id": "visit",
+    "title": "Записаться на визит",
+    "subtitle": "Наши специалисты свяжутся с вами",
+    "buttonText": "Отправить запрос",
+    "image": "/site-assets/uzbekistan/dealers/visit-form.avif",
+    "imageAlt": "Серебристый Toyota Land Cruiser едет по лесной дороге"
+  },
+  "others": {
+    "id": "others",
+    "title": "Другие дилеры <span class='text-primary'>в Узбекистане</span>",
+    "ctaText": "Официальный сайт",
+    "imageAlt": "Дилерский центр Toyota {company} — фасад автосалона"
+  }
+}

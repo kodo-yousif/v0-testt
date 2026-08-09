@@ -1,0 +1,636 @@
+{
+  "shared": {
+    "warranty": {
+      "id": "warranty-cards",
+      "title": "Что нужно знать о <span class='text-primary'>гарантии</span> Toyota",
+      "items": [
+        {
+          "image": "/site-assets/tajikistan/models/warranty-new-vehicle.avif",
+          "imageAlt": "Белый Toyota Camry едет по освещённой солнцем дороге",
+          "title": "Гарантия на новый автомобиль",
+          "description": "На каждый автомобиль Toyota распространяется ограниченная гарантия 3 года / 100 000 км. * И это далеко не всё.",
+          "accent": "red",
+          "cta": {
+            "action": "url",
+            "text": "Подробнее",
+            "url": "/service#warranty"
+          }
+        },
+        {
+          "image": "/site-assets/tajikistan/models/warranty-accessories.avif",
+          "imageAlt": "Крупный план легкосплавного диска и шины Dunlop белой Toyota на траве",
+          "title": "Гарантия на аксессуары",
+          "description": "Оригинальные детали Toyota произведены по высочайшим стандартам качества, долговечности и надёжности.",
+          "accent": "red",
+          "cta": {
+            "action": "url",
+            "text": "Подробнее",
+            "url": "/service#warranty"
+          }
+        },
+        {
+          "image": "/site-assets/tajikistan/models/warranty-hybrid.avif",
+          "imageAlt": "Шильдик Hybrid Synergy Drive на крышке двигателя гибридной Toyota",
+          "title": "Гибридная гарантия",
+          "description": "Мы рады сообщить о значительном расширении гарантии на гибридную батарею — её срок составляет 8 лет.",
+          "accent": "blue",
+          "cta": {
+            "action": "url",
+            "text": "Подробнее",
+            "url": "/service#warranty"
+          }
+        },
+        {
+          "image": "/site-assets/tajikistan/models/warranty-certified.avif",
+          "imageAlt": "Задняя часть гибридной Toyota Camry в высокой траве",
+          "title": "Сертифицированный автомобиль Toyota с пробегом",
+          "description": "Каждый сертифицированный автомобиль Toyota с пробегом проходит проверку качества по 160 пунктам, а гибриды — по 174 пунктам.",
+          "accent": "red",
+          "cta": {
+            "action": "url",
+            "text": "Подробнее",
+            "url": "/service#warranty"
+          }
+        }
+      ]
+    },
+    "explorer": {
+      "id": "specs",
+      "title": "Характеристики <span class='text-primary'>авто</span>",
+      "specsTitle": "Технические характеристики",
+      "featuresTitleTemplate": "Особенности “{trim}”",
+      "priceLabel": "От:",
+      "showMoreLabel": "Показать больше",
+      "showLessLabel": "Показать меньше",
+      "collapsedSpecsCount": 8,
+      "prevLabel": "Предыдущая комплектация",
+      "nextLabel": "Следующая комплектация",
+      "cta": {
+        "action": "consultation",
+        "text": "Связаться с нами",
+        "modalTitle": "Получить консультацию",
+        "modalButtonText": "Отправить заявку"
+      },
+      "brochureCta": {
+        "action": "url",
+        "text": "Скачать брошюру в PDF",
+        "url": "/support#brochure"
+      },
+      "emptyValue": "---",
+      "cardCtaText": "Подробнее",
+      "specs": [
+        {
+          "key": "engine",
+          "icon": "/site-assets/tajikistan/spec-icons/engine.avif",
+          "label": "Двигатель"
+        },
+        {
+          "key": "engineType",
+          "icon": "/site-assets/tajikistan/spec-icons/engine-type.avif",
+          "label": "Тип двигателя"
+        },
+        {
+          "key": "cylinders",
+          "icon": "/site-assets/tajikistan/spec-icons/cylinders.avif",
+          "label": "Цилиндры"
+        },
+        {
+          "key": "transmission",
+          "icon": "/site-assets/tajikistan/spec-icons/transmission.avif",
+          "label": "Коробка передач"
+        },
+        {
+          "key": "fuel",
+          "icon": "/site-assets/tajikistan/spec-icons/fuel.avif",
+          "label": "Топливо"
+        },
+        {
+          "key": "fuelTank",
+          "icon": "/site-assets/tajikistan/spec-icons/fuel.avif",
+          "label": "Объём топливного бака"
+        },
+        {
+          "key": "bodyType",
+          "icon": "/site-assets/tajikistan/spec-icons/body.avif",
+          "label": "Тип кузова"
+        },
+        {
+          "key": "class",
+          "icon": "/site-assets/tajikistan/spec-icons/class.avif",
+          "label": "Класс"
+        },
+        {
+          "key": "doors",
+          "icon": "/site-assets/tajikistan/spec-icons/body.avif",
+          "label": "Количество дверей"
+        },
+        {
+          "key": "power",
+          "icon": "/site-assets/tajikistan/spec-icons/power.avif",
+          "label": "Мощность"
+        },
+        {
+          "key": "acceleration",
+          "icon": "/site-assets/tajikistan/spec-icons/acceleration.avif",
+          "label": "Разгон 0–100 км/ч"
+        },
+        {
+          "key": "topSpeed",
+          "icon": "/site-assets/tajikistan/spec-icons/top-speed.avif",
+          "label": "Максимальная скорость"
+        },
+        {
+          "key": "drive",
+          "icon": "/site-assets/tajikistan/spec-icons/drive.avif",
+          "label": "Тип привода"
+        },
+        {
+          "key": "fuelConsumption",
+          "icon": "/site-assets/tajikistan/spec-icons/fuel-consumption.avif",
+          "label": "Расход топлива"
+        },
+        {
+          "key": "seats",
+          "icon": "/site-assets/tajikistan/spec-icons/seats.avif",
+          "label": "Количество мест"
+        },
+        {
+          "key": "length",
+          "icon": "/site-assets/tajikistan/spec-icons/length.avif",
+          "label": "Длина"
+        },
+        {
+          "key": "height",
+          "icon": "/site-assets/tajikistan/spec-icons/height.avif",
+          "label": "Высота"
+        },
+        {
+          "key": "climate",
+          "icon": "/site-assets/tajikistan/spec-icons/climate.avif",
+          "label": "Климат-контроль"
+        },
+        {
+          "key": "upholstery",
+          "icon": "/site-assets/tajikistan/spec-icons/upholstery.avif",
+          "label": "Обивка сидений"
+        },
+        {
+          "key": "multimedia",
+          "icon": "/site-assets/tajikistan/spec-icons/multimedia.avif",
+          "label": "Мультимедиа"
+        },
+        {
+          "key": "airbags",
+          "icon": "/site-assets/tajikistan/spec-icons/airbags.avif",
+          "label": "Подушки безопасности"
+        },
+        {
+          "key": "connectivity",
+          "icon": "/site-assets/tajikistan/spec-icons/connectivity.avif",
+          "label": "Подключение смартфона"
+        },
+        {
+          "key": "serviceInterval",
+          "icon": "/site-assets/tajikistan/spec-icons/service.avif",
+          "label": "Межсервисный интервал"
+        },
+        {
+          "key": "origin",
+          "icon": "/site-assets/tajikistan/spec-icons/origin.avif",
+          "label": "Страна производства"
+        }
+      ]
+    },
+    "contactForm": {
+      "id": "contact-form",
+      "title": "Заполните форму",
+      "subtitle": "Наши специалисты свяжутся с вами",
+      "buttonText": "Отправить звонок",
+      "image": "/site-assets/tajikistan/dealers/visit-form.avif",
+      "imageAlt": "Серебристый Toyota Land Cruiser едет по лесной дороге"
+    },
+    "lineup": {
+      "id": "all-models",
+      "title": "Все <span class='text-primary'>модели</span>",
+      "description": "<p>Ниже представлены модели, которые вы можете приобрести в Таджикистане. Каждая из них отличается уникальными характеристиками и возможностями, что позволяет выбрать оптимальный вариант для любых нужд.  Наш ассортимент регулярно пополняется новыми моделями, чтобы вы всегда могли найти самые современные решения.</p>",
+      "priceLabel": "от",
+      "prevLabel": "Предыдущие модели",
+      "nextLabel": "Следующие модели",
+      "ctaText": "Подробнее",
+      "emptyValue": "---",
+      "specs": [
+        {
+          "key": "seats",
+          "icon": "/site-assets/tajikistan/spec-icons/seats.avif",
+          "template": "{value} мест"
+        },
+        {
+          "key": "engineType",
+          "icon": "/site-assets/tajikistan/spec-icons/engine-type.avif",
+          "template": "{value}"
+        },
+        {
+          "key": "engine",
+          "icon": "/site-assets/tajikistan/spec-icons/engine.avif",
+          "template": "{value}"
+        },
+        {
+          "key": "fuelConsumption",
+          "icon": "/site-assets/tajikistan/spec-icons/fuel-consumption.avif",
+          "template": "{value} л / 100 км"
+        },
+        {
+          "key": "transmission",
+          "icon": "/site-assets/tajikistan/spec-icons/transmission.avif",
+          "template": "{value}"
+        },
+        {
+          "key": "power",
+          "icon": "/site-assets/tajikistan/spec-icons/power.avif",
+          "template": "{value} л.с."
+        }
+      ]
+    }
+  },
+  "models": [
+    {
+      "slug": "lc300",
+      "name": "Land Cruiser 300",
+      "category": "Внедорожники",
+      "navImage": "/site-assets/tajikistan/models/lc300-studio-side.avif",
+      "navImageAlt": "Toyota Land Cruiser 300, вид сбоку",
+      "colors": {
+        "id": "colors",
+        "title": "<span class='text-primary'>Цвет</span> и <span class='text-primary'>позиция</span> авто",
+        "prevLabel": "Предыдущий цвет",
+        "nextLabel": "Следующий цвет",
+        "scrollColorsLabel": "Показать остальные цвета",
+        "badge": {
+          "image": "/site-assets/tajikistan/models/badge-360.avif",
+          "imageAlt": "Значок кругового обзора 360 градусов",
+          "openLabel": "Открыть обзор 360°",
+          "closeLabel": "Закрыть обзор 360°"
+        },
+        "viewer": {
+          "modelSrc": "/site-assets/tajikistan/models/demo-car.glb",
+          "modelAlt": "Интерактивная 3D-модель автомобиля — вращайте её, чтобы осмотреть кузов со всех сторон",
+          "paintMaterials": ["Paint 1"],
+          "loadingLabel": "Загружаем 3D-модель…",
+          "unavailableLabel": "Обзор 360° недоступен в этом браузере"
+        },
+        "cta": {
+          "action": "consultation",
+          "text": "Связаться с нами",
+          "modalTitle": "Получить консультацию",
+          "modalButtonText": "Отправить заявку"
+        },
+        "trims": [
+          {
+            "name": "ЭЛЕГАНС",
+            "colors": [
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#B4121B",
+                "paintColor": "#A5111A",
+                "image": "/site-assets/tajikistan/models/color-dark-red.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Тёмно-красный мика», вид три четверти спереди",
+                "description": "<p>Насыщенный красный мика — характер, который заметен с первого взгляда. Выбор для тех, кто не боится выделяться и ценит выразительность в каждой детали</p>"
+              },
+              {
+                "name": "Белый перламутр",
+                "swatch": "#FFFFFF",
+                "paintColor": "#EFEFEC",
+                "image": "/site-assets/tajikistan/models/color-white-pearl.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Белый перламутр», вид три четверти спереди",
+                "description": "<p>Белый Land Cruiser 300 — воплощение статуса, уверенности и безупречного вкуса. Это выбор тех, кто ценит классику, чистоту линий и стремится к совершенству</p>"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#2B2B2D",
+                "paintColor": "#17181A",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Чёрный мика», вид три четверти спереди",
+                "description": "<p>Глубокий чёрный мика подчёркивает монументальность силуэта. Строгий, представительный и одинаково уместный в городе и на приёме</p>"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1E2A4F",
+                "paintColor": "#16223F",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Тёмно-синий мика», вид три четверти спереди",
+                "description": "<p>Тёмно-синий мика — сдержанная элегантность с благородным отливом на солнце. Для тех, кто предпочитает говорить негромко</p>"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#D9D9D9",
+                "paintColor": "#C4C7C9",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Серебристый металлик», вид три четверти спереди",
+                "description": "<p>Серебристый металлик подчёркивает рельеф кузова и остаётся практичным в любую погоду. Классика, которая никогда не выходит из моды</p>"
+              },
+              {
+                "name": "Драгоценный металл",
+                "swatch": "#D5D5D5",
+                "paintColor": "#B7BABB",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Драгоценный металл», вид три четверти спереди",
+                "description": "<p>Тёплый оттенок драгоценного металла придаёт кузову глубину и мягкое сияние. Спокойный премиум без лишнего шума</p>"
+              },
+              {
+                "name": "Супер белый",
+                "swatch": "#EFEFEF",
+                "paintColor": "#F4F4F2",
+                "image": "/site-assets/tajikistan/models/color-super-white.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Супер белый», вид три четверти спереди",
+                "description": "<p>Чистый белый без перламутра — максимально ясный и графичный. Подчёркивает геометрию кузова и выглядит безупречно свежо</p>"
+              },
+              {
+                "name": "Серый металлик",
+                "swatch": "#5C5F61",
+                "paintColor": "#6A6D6F",
+                "image": "/site-assets/tajikistan/models/color-gray-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Серый металлик», вид три четверти спереди",
+                "description": "<p>Графитовый серый металлик — уверенный и универсальный. Скрывает дорожную пыль и одинаково хорош в городе и на бездорожье</p>"
+              }
+            ]
+          },
+          {
+            "name": "ПРЕСТИЖ",
+            "colors": [
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#B4121B",
+                "paintColor": "#A5111A",
+                "image": "/site-assets/tajikistan/models/color-dark-red.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Тёмно-красный мика», вид три четверти спереди",
+                "description": "<p>Насыщенный красный мика — характер, который заметен с первого взгляда. Выбор для тех, кто не боится выделяться и ценит выразительность в каждой детали</p>"
+              },
+              {
+                "name": "Белый перламутр",
+                "swatch": "#FFFFFF",
+                "paintColor": "#EFEFEC",
+                "image": "/site-assets/tajikistan/models/color-white-pearl.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Белый перламутр», вид три четверти спереди",
+                "description": "<p>Белый Land Cruiser 300 — воплощение статуса, уверенности и безупречного вкуса. Это выбор тех, кто ценит классику, чистоту линий и стремится к совершенству</p>"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#2B2B2D",
+                "paintColor": "#17181A",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Чёрный мика», вид три четверти спереди",
+                "description": "<p>Глубокий чёрный мика подчёркивает монументальность силуэта. Строгий, представительный и одинаково уместный в городе и на приёме</p>"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1E2A4F",
+                "paintColor": "#16223F",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Тёмно-синий мика», вид три четверти спереди",
+                "description": "<p>Тёмно-синий мика — сдержанная элегантность с благородным отливом на солнце. Для тех, кто предпочитает говорить негромко</p>"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#D9D9D9",
+                "paintColor": "#C4C7C9",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Серебристый металлик», вид три четверти спереди",
+                "description": "<p>Серебристый металлик подчёркивает рельеф кузова и остаётся практичным в любую погоду. Классика, которая никогда не выходит из моды</p>"
+              },
+              {
+                "name": "Драгоценный металл",
+                "swatch": "#D5D5D5",
+                "paintColor": "#B7BABB",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Драгоценный металл», вид три четверти спереди",
+                "description": "<p>Тёплый оттенок драгоценного металла придаёт кузову глубину и мягкое сияние. Спокойный премиум без лишнего шума</p>"
+              },
+              {
+                "name": "Супер белый",
+                "swatch": "#EFEFEF",
+                "paintColor": "#F4F4F2",
+                "image": "/site-assets/tajikistan/models/color-super-white.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Супер белый», вид три четверти спереди",
+                "description": "<p>Чистый белый без перламутра — максимально ясный и графичный. Подчёркивает геометрию кузова и выглядит безупречно свежо</p>"
+              },
+              {
+                "name": "Серый металлик",
+                "swatch": "#5C5F61",
+                "paintColor": "#6A6D6F",
+                "image": "/site-assets/tajikistan/models/color-gray-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Серый металлик», вид три четверти спереди",
+                "description": "<p>Графитовый серый металлик — уверенный и универсальный. Скрывает дорожную пыль и одинаково хорош в городе и на бездорожье</p>"
+              }
+            ]
+          },
+          {
+            "name": "LUXURY*",
+            "colors": [
+              {
+                "name": "Белый перламутр",
+                "swatch": "#FFFFFF",
+                "paintColor": "#EFEFEC",
+                "image": "/site-assets/tajikistan/models/color-white-pearl.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Белый перламутр», вид три четверти спереди",
+                "description": "<p>Белый Land Cruiser 300 — воплощение статуса, уверенности и безупречного вкуса. Это выбор тех, кто ценит классику, чистоту линий и стремится к совершенству</p>"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#2B2B2D",
+                "paintColor": "#17181A",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Чёрный мика», вид три четверти спереди",
+                "description": "<p>Глубокий чёрный мика подчёркивает монументальность силуэта. Строгий, представительный и одинаково уместный в городе и на приёме</p>"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1E2A4F",
+                "paintColor": "#16223F",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Тёмно-синий мика», вид три четверти спереди",
+                "description": "<p>Тёмно-синий мика — сдержанная элегантность с благородным отливом на солнце. Для тех, кто предпочитает говорить негромко</p>"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#D9D9D9",
+                "paintColor": "#C4C7C9",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Серебристый металлик», вид три четверти спереди",
+                "description": "<p>Серебристый металлик подчёркивает рельеф кузова и остаётся практичным в любую погоду. Классика, которая никогда не выходит из моды</p>"
+              },
+              {
+                "name": "Драгоценный металл",
+                "swatch": "#D5D5D5",
+                "paintColor": "#B7BABB",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Драгоценный металл», вид три четверти спереди",
+                "description": "<p>Тёплый оттенок драгоценного металла придаёт кузову глубину и мягкое сияние. Спокойный премиум без лишнего шума</p>"
+              },
+              {
+                "name": "Серый металлик",
+                "swatch": "#5C5F61",
+                "paintColor": "#6A6D6F",
+                "image": "/site-assets/tajikistan/models/color-gray-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Серый металлик», вид три четверти спереди",
+                "description": "<p>Графитовый серый металлик — уверенный и универсальный. Скрывает дорожную пыль и одинаково хорош в городе и на бездорожье</p>"
+              }
+            ]
+          },
+          {
+            "name": "GR SPORT**",
+            "colors": [
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#B4121B",
+                "paintColor": "#A5111A",
+                "image": "/site-assets/tajikistan/models/color-dark-red.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Тёмно-красный мика», вид три четверти спереди",
+                "description": "<p>Насыщенный красный мика — характер, который заметен с первого взгляда. Выбор для тех, кто не боится выделяться и ценит выразительность в каждой детали</p>"
+              },
+              {
+                "name": "Белый перламутр",
+                "swatch": "#FFFFFF",
+                "paintColor": "#EFEFEC",
+                "image": "/site-assets/tajikistan/models/color-white-pearl.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Белый перламутр», вид три четверти спереди",
+                "description": "<p>Белый Land Cruiser 300 — воплощение статуса, уверенности и безупречного вкуса. Это выбор тех, кто ценит классику, чистоту линий и стремится к совершенству</p>"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#2B2B2D",
+                "paintColor": "#17181A",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Чёрный мика», вид три четверти спереди",
+                "description": "<p>Глубокий чёрный мика подчёркивает монументальность силуэта. Строгий, представительный и одинаково уместный в городе и на приёме</p>"
+              },
+              {
+                "name": "Серый металлик",
+                "swatch": "#5C5F61",
+                "paintColor": "#6A6D6F",
+                "image": "/site-assets/tajikistan/models/color-gray-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 в цвете «Серый металлик», вид три четверти спереди",
+                "description": "<p>Графитовый серый металлик — уверенный и универсальный. Скрывает дорожную пыль и одинаково хорош в городе и на бездорожье</p>"
+              }
+            ]
+          }
+        ]
+      },
+      "design": {
+        "id": "design",
+        "title": "<span class='text-primary'>Экстерьер</span> и <span class='text-primary'>интерьер</span>",
+        "hero": {
+          "image": "/site-assets/tajikistan/models/design-hero.avif",
+          "imageAlt": "Передняя часть белого Toyota Land Cruiser 300 со светящейся оптикой в пустыне на закате",
+          "title": "Превосходный дизайн"
+        },
+        "cards": [
+          {
+            "image": "/site-assets/tajikistan/models/design-airbags.avif",
+            "imageAlt": "Схема сработавших подушек безопасности в светлом салоне Toyota Land Cruiser 300",
+            "title": "Подушки<br />безопасности"
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-cockpit.avif",
+            "imageAlt": "Водительское место Land Cruiser 300: руль, приборная панель и мультимедийный экран на фоне гор",
+            "title": "Водительская<br />зона"
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-seats.avif",
+            "imageAlt": "Три ряда светлых кожаных сидений в салоне Land Cruiser 300",
+            "title": "Сидячие<br />места"
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-charging.avif",
+            "imageAlt": "Розетка AC 220 В мощностью 1500 Вт на боковой панели багажного отделения Land Cruiser 300",
+            "title": "Беспроводная<br />зарядка"
+          }
+        ],
+        "description": "<p>Ниже представлены модели, которые вы можете приобрести в Таджикистане. Каждая из них отличается уникальными характеристиками и возможностями, что позволяет выбрать оптимальный вариант для любых нужд.  Наш ассортимент регулярно пополняется новыми моделями, чтобы вы всегда могли найти самые современные решения.</p>",
+        "prevLabel": "Предыдущий слайд",
+        "nextLabel": "Следующий слайд",
+        "slides": [
+          {
+            "image": "/site-assets/tajikistan/models/design-steering-wheel.avif",
+            "imageAlt": "Руки водителя на руле Toyota с логотипом в центре",
+            "icon": "/site-assets/tajikistan/models/design-interior-icon.avif",
+            "iconAlt": "Белая иконка приборной панели автомобиля на красном фоне",
+            "title": "Особенности интерьера",
+            "description": "Toyota Land  Cruiser 300 — это надёжный, мощный и очень проходимый внедорожник с  современными технологиями,",
+            "items": [
+              "Натуральная кожа премиум-класса",
+              "Эргономичные элементы управления",
+              "Мягкое светодиодное освещение салона"
+            ]
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-cockpit.avif",
+            "imageAlt": "Приборная панель и мультимедийный экран Land Cruiser 300 на фоне горного заката",
+            "icon": "/site-assets/tajikistan/models/design-interior-icon.avif",
+            "iconAlt": "Белая иконка приборной панели автомобиля на красном фоне",
+            "title": "Водительская зона",
+            "description": "Рабочее место водителя: ключевые органы управления под рукой, а вся информация — на виду.",
+            "items": [
+              "Цифровая приборная панель",
+              "Мультимедиа с сенсорным экраном",
+              "Отделка натуральным деревом"
+            ]
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-seats.avif",
+            "imageAlt": "Светлый кожаный салон Land Cruiser 300 с тремя рядами сидений",
+            "icon": "/site-assets/tajikistan/models/design-interior-icon.avif",
+            "iconAlt": "Белая иконка приборной панели автомобиля на красном фоне",
+            "title": "Сидячие места",
+            "description": "Три ряда сидений в отделке светлой кожей — просторно на любом ряду и легко трансформируется.",
+            "items": [
+              "Вентиляция и подогрев сидений",
+              "Электрорегулировка водительского места",
+              "Складывающиеся второй и третий ряды"
+            ]
+          }
+        ]
+      },
+      "why": {
+        "id": "why",
+        "title": "Почему <span class='text-primary'>Land Cruiser 300?</span>",
+        "cards": [
+          {
+            "icon": "/site-assets/tajikistan/models/why-global-brand.avif",
+            "iconAlt": "Белая иконка глобуса с сетью на красном фоне",
+            "title": "Мировой бренд"
+          },
+          {
+            "icon": "/site-assets/tajikistan/models/why-durability.avif",
+            "iconAlt": "Белая иконка кубка на красном фоне",
+            "title": "Долговечность"
+          },
+          {
+            "icon": "/site-assets/tajikistan/models/why-japanese-quality.avif",
+            "iconAlt": "Белая иконка звезды на красном фоне",
+            "title": "Японское качество"
+          }
+        ],
+        "leadTitle": "Идеален для городской жизни и экстримальных экспедиций",
+        "description": "<p>Toyota Land  Cruiser 300 — это надёжный, мощный и очень проходимый внедорожник с  современными технологиями, высоким уровнем комфорта и безопасности,  премиальным салоном, вместительным интерьером и отличной</p>",
+        "video": {
+          "poster": "/site-assets/tajikistan/models/why-video-poster.avif",
+          "posterAlt": "Тёмно-синий Toyota Land Cruiser 300 — превью видеообзора салона",
+          "url": "https://www.youtube.com/watch?v=ZRACI9bLP28",
+          "playLabel": "Смотреть видеообзор Land Cruiser 300 на YouTube",
+          "title": "Ознакомьтесь поближе",
+          "description": "В виде вы найдете подобный обзор на салон его преимущесва и расположения внутри."
+        },
+        "image": "/site-assets/tajikistan/models/why-car.avif",
+        "imageAlt": "Белый Toyota Land Cruiser 300 на фоне крупной надписи «Land Cruiser 300», вид три четверти спереди"
+      },
+      "contactForm": {
+        "id": "contact-form",
+        "title": "Заполните форму",
+        "subtitle": "Наши специалисты свяжутся с вами",
+        "buttonText": "Отправить звонок",
+        "image": "/site-assets/tajikistan/dealers/visit-form.avif",
+        "imageAlt": "Серебристый Toyota Land Cruiser едет по лесной дороге"
+      }
+    }
+  ]
+}

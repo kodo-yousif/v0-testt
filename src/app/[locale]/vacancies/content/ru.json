@@ -1,0 +1,88 @@
+{
+  "hero": {
+    "title": "<p>Стремимся к совершенству вместе</p>",
+    "description": "<p>В Toyota Central Asia мы ценим людей, идеи и развитие. Каждый день — это возможность стать лучше, найти новые решения и расти вместе с командой.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner (5ce2a135-51bd-4b6b-999a-6ed66d089838).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=TU6x%2FUpQCU8KYXR%2FN0ZHJM0j%2BW33LQsXb0Vxs9uidnQ%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner-mobile (51f19b2a-35a0-4cee-8f4f-2fc3af200e8d).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=Xr9CS8wRyapHxTvMrWWW7J5%2BXAGP384MB1lcS42cr10%3D",
+    "cta": {
+      "action": "url",
+      "url": "#philosophy",
+      "text": "Подробнее"
+    }
+  },
+  "showcase": {
+    "id": "philosophy",
+    "title": "<p>Философия <span class='text-primary'>Kaizen</span></p>",
+    "subtitle": "<p>Kaizen — это не просто слово, а основа корпоративной культуры Toyota.</p>",
+    "description": "<p>В Toyota Central Asia мы ценим людей, идеи и развитие. Каждый день — это возможность стать лучше, найти новые решения и расти вместе с командой.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/kaizen_37d2606e_1eb0_4fa3_9b2d_f001442f64af_1 (7e0676ce-d28d-4732-b5b8-67222e7d0be4).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=ChE4LNk56U74kQLdtHlyoRBM4a%2BIbhddQgnvXTUYVK4%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/kaizen mon (397b36ec-c0d1-4b17-b358-c06f86dec286).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=rwsvHnemDcsr2PKyqlPe5jCfrx9xtPO55Foh61yFg6k%3D"
+  },
+  "kaizen": {
+    "title": "<p>Kaizen (<span class='text-primary'>改善</span>)</p>",
+    "description": "<p>Японская философия непрерывного совершенствования. Для Toyota это больше, чем метод — это образ мышления, который объединяет всех сотрудников: стремление улучшать процессы, повышать качество, заботиться об окружающей среде и клиентах.<br/> <br/>Мы верим, что маленькие шаги приводят к большим результатам. Каждый сотрудник может внести свой вклад в общее развитие — предложить идею, оптимизировать процесс или вдохновить других.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/k (df22912b-2f52-4150-a0ee-4ea9a2884cf7).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=OUUB0Qv5e4m1FJOLXjG2FPBzcOSNXAgrCUHdhbGA0sU%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/k-m (48ea9654-3014-4ca1-bdf6-b91a8646a3f4).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=ywxYcp9uEhNuCQKFnk9ssrWjAdRt425XwLrRDwRIWag%3D"
+  },
+  "workCards": {
+    "id": "working-at-toyota",
+    "title": "<p>Работа в <span class='text-primary'>Toyota Central Asia</span></p>",
+    "description": "<p>Работа в Toyota Central Asia — это возможность стать частью международного бренда с сильными ценностями и уважением к людям. Мы создаём комфортную и открытую среду, где важны командная работа, ответственность и развитие каждого сотрудника.</p>",
+    "items": [
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-1 (10b28150-4b39-4f9c-ab3e-b12b387cdf9b).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=Rcp38xz0NFGASBKGMAl0dtpf8hi0BJXKb1RMEH75zeI%3D",
+        "title": "<p>Программы обучения и повышения квалификации</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-2 (e519ce9d-2a18-47ab-bb17-d351904dfd1c).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=7wkAeTdIbMzuFJRb%2FGYqTdnwXzlbL0imw65w2Lhh7GQ%3D",
+        "title": "<p>Прозрачную систему карьерного роста\"</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-3 (f39d6ec1-8e88-4a30-adac-5fdd638cb34b).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=ztiUGwR3FPONUTVdDGTg3bUOFqD6FyRXRFRHbNZFvO4%3D",
+        "title": "<p>Стабильность и уверенность в будущем</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-4 (4583d62a-5ff1-438d-95f9-724157241443).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=2LhDLcsrnU4kVBHwnSF6vW71bWX9ZXh03KTfCsUZVhY%3D",
+        "title": "<p>Среду, где ценятся идеи, уважение и равные возможности</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-5 (df5e6543-22e4-49ee-9262-b8b5c23801f1).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=7s%2B2tzrkBTyo8ZXtjLieIYLfyEmVVtZmxhnoI86dWkk%3D",
+        "title": "<p>Корпоративные инициативы и участие в социальных проектах</p>"
+      }
+    ]
+  },
+  "form": {
+    "id": "resume-form",
+    "title": "<p>хочу работать</p>",
+    "description": "<p>Ознакомьтесь с актуальными вакансиями Toyota Central Asia на наших официальных страницах.<br/><br/>Мы постоянно ищем талантливых специалистов, готовых разделить ценности бренда и двигаться вперёд вместе с нами.</p>",
+    "formTitle": "Заполните форму",
+    "formSubtitle": "Наши специалисты из HR отдела свяжуться с вами",
+    "formButtonText": "Отправить заявку",
+    "linkedIn": {
+      "url": "https://www.linkedin.com/company/toyota-central-asia/?originalSubdomain=uz",
+      "text": "Ознакомиться с вакансиями"
+    },
+    "hh": {
+      "url": "https://hh.uz/employer/4073276",
+      "text": "Ознакомиться с вакансиями"
+    }
+  },
+  "grid": {
+    "title": "<p>Развитие и <span class='text-primary'>обучение</span></p>",
+    "description": "<p>Toyota Central Asia активно поддерживает обучение сотрудников.Мы проводим внутренние тренинги, курсы по лидерству, командной работе и инновациям. Каждый сотрудник получает возможность учиться и расти, развивая свои навыки в духе Kaizen.</p>"
+  },
+  "viewVacancies": {
+    "title": "<p><strong>начни свой путь в Toyota</strong></p>",
+    "description": "<p>В Toyota Central Asia мы не просто ищем сотрудников — мы ищем единомышленников. Если вы готовы к развитию, цените команду и хотите вносить вклад в общее будущее — добро пожаловать в нашу семью Toyota.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/e-s (90c6eeea-cad7-41b0-bb7a-05103dd922a6).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=1nosJsQNME664GfZW8AxWPWUavmQ16cuo0jSe%2BzYKBc%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/e-s-mobile (f8a70000-6507-4626-9a93-81c600154322).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=I1c%2FOn6pfuuX8TqN4sHZZ5Kst4jJ%2BELNogxk%2FZ%2BtaCw%3D",
+    "linkedIn": {
+      "url": "https://www.linkedin.com/company/toyota-central-asia/?originalSubdomain=uz",
+      "text": "Ознакомиться с вакансиями"
+    },
+    "hh": {
+      "url": "https://hh.uz/employer/4073276",
+      "text": "Ознакомиться с вакансиями"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "promotions": {
+    "id": "promotions",
+    "title": "Current <span class='text-primary'>promo campaigns</span>",
+    "description": "Toyota Central Asia maintains transparent and open communication with the media, corporate customers and commercial partners across the region. Here you can submit enquiries about cooperation, publications and business initiatives.",
+    "previousLabel": "Previous promotions",
+    "nextLabel": "Next promotions",
+    "slideLabel": "Slide",
+    "linkText": "Learn more"
+  },
+  "feedback": {
+    "id": "feedback",
+    "title": "<p>All information about promotions</p>",
+    "description": "<p>You can contact our support service using the following form.</p><p><br></p><p>Please note: the form is intended only for inquiries and feedback from Toyota customers. Advertising messages are not considered.</p><p><br></p><p>Thank you for reaching out!</p>",
+    "formTitle": "Feedback",
+    "formSubtitle": "Our specialists will get in touch with you",
+    "formButtonText": "Submit request",
+    "formStructureUrl": "/forms/uzbekistan/test-drive.json"
+  }
+}

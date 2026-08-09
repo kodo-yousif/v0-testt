@@ -1,0 +1,69 @@
+{
+  "data": {
+    "brandId": "bArLe",
+    "recaptchaKey": "6LfOQ4MrAAAAAHFQjNO9OknYKpfgTp6LfphdyMzV",
+    "requestUrl": "https://tickets-functions-adp.azurewebsites.net/api/website/test-drive?production=true",
+    "extraPayload": {
+      "message": "Promo",
+      "campaignName": "Promo",
+      "regionId": "yde5d",
+      "additionalData": {
+        "regionId": "yde5d"
+      }
+    },
+    "localization": {
+      "ru": {
+        "Form submitted successfully.": "Ваш запрос успешно отправлен."
+      }
+    }
+  },
+  "requiredContext": {
+    "name": true,
+    "phone": true,
+    "companyBranchId": true
+  },
+  "tag": "div",
+  "id": "container",
+  "children": [
+    {
+      "name": "companyBranchId",
+      "branchApi": "https://identity-functions-adp.azurewebsites.net/api/website/company-branch?companyType=RetailerOrDealer&dropDownMode=true&regionId=yde5d",
+      "localization": {
+        "ru": {
+          "label": "Выбор дилера*",
+          "placeholder": "Выбор дилера*",
+          "require": "Требуется дилер"
+        }
+      }
+    },
+    {
+      "name": "name",
+      "localization": {
+        "ru": {
+          "label": "Имя*",
+          "placeholder": "Имя*",
+          "require": "Имя обязательно",
+          "format": "Введите корректное имя."
+        }
+      }
+    },
+    {
+      "name": "phone",
+      "countryCode": "UZ",
+      "localization": {
+        "en": {
+          "label": "Phone number",
+          "placeholder": "Phone number",
+          "require": "Phone number is required",
+          "format": "Phone number format is invalid"
+        },
+        "ru": {
+          "label": "Номер телефона*",
+          "placeholder": "Номер телефона*",
+          "require": "Номер телефона обязателен.",
+          "format": "Неверный формат номера телефона"
+        }
+      }
+    }
+  ]
+}

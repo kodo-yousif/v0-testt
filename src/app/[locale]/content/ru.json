@@ -1,0 +1,113 @@
+{
+  "hero": {
+    "id": "hero"
+  },
+  "countries": {
+    "id": "countries",
+    "title": "<p>Три страны — одна <span class='text-primary'>TOYOTA</span></p>",
+    "description": "<p>Компания <strong>Toyota</strong> активно развивает свою сеть в Центральной Азии, открывая официальные филиалы в Узбекистане, Туркменистане и Таджикистане. Наши представительства предлагают полный спектр услуг: от продаж новых автомобилей до сервисного обслуживания и оригинальных запчастей. С запуском этих филиалов Toyota укрепляет своё присутствие в регионе, обеспечивая клиентам высокое качество и надёжность</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/flags (cb47c969-09b5-469c-a8b2-9206b7ce5bf7).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=MMzOUEmlq6Jq%2FaRYqH%2FCvDMp4e6Dp7ZavdMQ35jUleo%3D",
+    "mobileImage": "",
+    "items": [
+      {
+        "title": "<p>Туркменистан</p>",
+        "description": "<p>Toyota уверенно развивается в Туркменистане, предлагая клиентам надёжные автомобили, привлекательные условия и официальную поддержку.</p>",
+        "banner": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/frame (e2438bcc-9354-4dcf-8814-ba9d5c6cb9b9).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=S0KaYIl1bKZrgXli7ghSa36jURoPzD%2F19ZUp6xP0iGQ%3D",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/camry222221212_1_1x copy12345е (64c35609-7687-41d5-bb9d-cf19cf7c9ebf).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=bOf3mVMKV2dpl3sI8SDIdv4exe055hvg3XeEhDtDcG4%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/camry_turk123_7892ca50_476e_4a96_b900_47c618a77e84_15b9179b_ac53_453e_ba84_be39635963c1_1_copy_1_1x (4a41cbe4-be6d-4a94-9020-b3c373578c70).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=gG%2BH0I9RvNhF8j0r2Il0xeMEa9UuueZgnqmJpl65dmk%3D",
+        "cta": {
+          "action": "url",
+          "text": "Туркменистан",
+          "url": "/soon"
+        },
+        "information": [
+          ["Модели", 6],
+          ["Дилеры", 2],
+          ["Центры", 3]
+        ]
+      },
+      {
+        "title": "<p>Узбекистан</p>",
+        "description": "<p>В Узбекистане Toyota представляет широкий выбор моделей, выгодные предложения и профессиональное обслуживание через развитую сеть дилеров.</p>",
+        "banner": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/frame_1216019408_1x (24024f86-13df-4e72-b878-18b147abe099).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=HjbKEN3csfP1UMxQh3KeqTsCIrr1IxfhZEtd%2FARN%2Bsk%3D",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/lc_uzb1232 (cd7668bd-b046-4f3b-bbf3-c8c0fca79321) (d8d69de0-30b6-4951-97bc-5da9dcdb3925).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=UtL2obYNiXstUKELRoxg4lPLe53ARpB1mTwDE4%2FG2YM%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/lc_uzb1232MMM (c3a6742e-704a-4fd6-b470-80bc9c17ba63) (b373240f-67f6-4b89-b0fd-7492acf34a0c).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=GfaWt1JKnf8HCxeFhNEvHNuSJTsOxQYheOkGNAAx8dU%3D",
+        "cta": {
+          "action": "url",
+          "text": "Узбекистан",
+          "url": "https://uzbekistan.toyota-centralasia.com/ru"
+        },
+        "information": [
+          ["Модели", 4],
+          ["Дилеры", 4],
+          ["Центры", 5]
+        ]
+      },
+      {
+        "title": "<p>Таджикистан</p>",
+        "description": "<p>В Таджикистане Toyota укрепляет своё рисутствие, обеспечивая доступ к качественным автомобилям и официальному сервису.</p>",
+        "banner": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/frame_1216019409_1x (8452b687-c302-4098-b947-d1d797d8819b).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=PW35QvUxkvXajcyUawMgviKWLZmmPpM95QySEvwToWk%3D",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/prado_taj1232 (2af66e65-1ffd-4be8-a37d-358bf7645d17) (4141693a-02d9-47bd-8e3e-d4f3905bd5c8).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=gPzbnjgS9zR6%2F5EhTPnBQmfSQTwoFIggrGlonhgbGAk%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/prado mob (d831936d-671b-48f0-8a19-aa590fee5fdf).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=u1PhBcNNLsnKQlKXU3ifYCVe6CZH50goF54pR%2F3pHbs%3D",
+        "cta": {
+          "action": "url",
+          "text": "Таджикистан",
+          "url": "/soon"
+        },
+        "information": [
+          ["Модели", 5],
+          ["Дилеры", 1],
+          ["Центры", 2]
+        ]
+      }
+    ]
+  },
+  "advantages": {
+    "id": "advantages",
+    "title": "<p>Наши <span class='text-primary'>преимущества</span> и <span class='text-primary'>приоритеты</span></p>",
+    "description": "<p>Компания Toyota — это сочетание надежности, долговечности и инноваций. Мы предлагаем широкий модельный ряд автомобилей, которые подходят для любых потребностей: от компактных седанов до мощных внедорожников. Наши автомобили отличаются высоким уровнем безопасности, комфортом и экономичностью, что делает их идеальным выбором для долгосрочной эксплуатации.</p>",
+    "cards": [
+      {
+        "title": "<p>Надёжность</p>",
+        "subtitle": "<p>Бренд №1 в мире по уровню доверия и долговечности автомобилей.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/service-1 (dc72ddc1-c216-447a-baa2-34f2a0c68d4a).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=K1Rmbqvv0ayQnCoD9OZylKcQ2SaKTu0tXsfquxOaO8U%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/icon-1 (b278fe29-f07e-469b-b8b6-f7958f1165af).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=VKl%2Fi%2BOGX1ECOIDWRBKKw3BJAROWOx1Oh48aTQnJt0o%3D"
+      },
+      {
+        "title": "<p>Официальный сервис</p>",
+        "subtitle": "<p>Сертифицированные дилеры и техническое обслуживание по международным стандартам.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/service-2 (3bd3532b-546e-437a-a32d-38b09d775636).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=kDLu3JI8VcDNxKj4IgbIiPnc9xTIYc25frsSR%2FNDge8%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/icon-2 (74f5165b-ab51-49eb-878d-4755f78da114).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=GrVsoylueZ5AwKPPz%2BZdXHJ2MldqlpNSoGGiIAgmEbE%3D"
+      },
+      {
+        "title": "<p>Технологии</p>",
+        "subtitle": "<p>Гибридные силовые установки, современные системы безопасности и инновационный подход к каждому элементу.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/service-3 (1ef2859e-2765-4209-979a-402329f85512).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=fysJiRsxrvwgQqHYHq6PqI1YLwszUjOaN3aUA%2BICaOQ%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/icon-3 (9f3282d3-adb9-4ae9-b677-0f1260a0f4dc).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=ConlwvYez%2B9AW1D%2FpKjWt8ySBJBxELcuaWvKSkGcFOA%3D"
+      },
+      {
+        "title": "<p>Доступность в регионе</p>",
+        "subtitle": "<p>Широкая дилерская сеть в Узбекистане, Таджикистане и Туркменистане.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/service-4 (68884906-20bf-4335-8837-1df6a786649d).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=BpMzZz2au2%2FyNUHTGCJoNZZuAIm3pPqJiL4A0om%2FF3k%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/icon-4 (c17c961c-8368-481c-ba1c-42994b829ec9).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=zP9QeEYwPngiD%2FF%2Bq5rR8xxe1ZKIS8dn%2B8XthJgBzhg%3D"
+      },
+      {
+        "title": "<p>Гарантия и поддержка</p>",
+        "subtitle": "<p>Продлённые гарантии, оригинальные запчасти и прозрачные условия.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/service-5 (a6e0bbba-2dbc-49de-bc87-3e37e57a3171).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=QYKirxg2xfJZjnH36eFHEtw4CjXAwtXTLbti3Nrjfe4%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/icon-5 (3e73e295-1635-498f-b69d-bd8c80185cff).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=O6lY0xyKlVhXKvuuUtDj%2BzWN8UUtiO48qHbLjXQ0QWs%3D"
+      },
+      {
+        "title": "<p>Экологичность</p>",
+        "subtitle": "<p>Модельный ряд включает экономичные и экологичные автомобили, в том числе гибриды.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/service-6 (fb0cb5b4-487b-4fcf-8944-ae8622146e98).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=OjEeNpgGAD1eIN6VXppvQwXKBpg%2FRqWecPrhHDZ8FDY%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/icon-6 (7ecb6fdb-e5fb-499b-9ddb-450a723ba339).avif?sv=2026-06-06&se=2094-07-30T21%3A43%3A50Z&sr=b&sp=r&sig=oZeCJuiZwDpdHie3YZSF3XVAgCKlIqvndKJ6EJmF%2Fqk%3D"
+      }
+    ]
+  },
+  "news": {
+    "id": "news",
+    "title": "<p>Новостная <span class='text-primary'>лента</span> компании</p>",
+    "description": "<p>В этом разделе представлены ключевые инициативы бренда, стратегические проекты и инновации. Мы рассказываем о развитии сети, новых технологиях и корпоративных мероприятиях, поддерживающих высокий стандарт качества и позиции Toyota в регионе.</p>"
+  }
+}

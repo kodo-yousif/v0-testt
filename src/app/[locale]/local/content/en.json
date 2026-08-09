@@ -1,0 +1,93 @@
+{
+  "hero": {
+    "title": "<p>Together towards a sustainable future</p>",
+    "description": "<p>People at Toyota care not only about reliable vehicles, but also about people, nature, and the future of our region.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/people (5907e55d-71f5-452d-94b5-863b3c9b9b9b).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=%2BdWFi1FViY7iX9he%2FJUpQgDmKVsJ%2BeOTlKI5ddj%2Bmz8%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner-mobile (a851d0f9-f9dd-45d7-b928-3c786d32e6bb) (8247ab88-2725-4186-ace8-c627b4c9d5a1).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=mr29CVWrbSk2TmW6BEcsAujpg5%2BHheSbDZudzk2P1hw%3D",
+    "cta": {
+      "text": "Submit Application",
+      "url": "/vacancies?#resume-form"
+    }
+  },
+  "initiatives": {
+    "title": "<p>local <span class='text-primary'>initiatives</span></p>",
+    "description": "<p>Every day we bring together efforts, knowledge, and enthusiasm not just to sell cars, but to create a better future for our customers and our region.</p>"
+  },
+  "gallery": {
+    "title": "<p>gallery of <span class='text-primary'>events</span></p>",
+    "description1": "<p>Each photograph captures a fragment of kindness and sincere involvement.<br/>These are moments when people come together for the future — for clean nature, green streets, and a healthy planet. At Toyota Central Asia, we believe that even a single planted sapling can change the world around us. Our initiatives are aimed at creating a favorable and harmonious environment for everyone.</p>",
+    "description2": "<p>We support those who need help, inspire children to protect nature and believe in kindness. Each project is not just an action, but a step toward sustainable development and care for future generations.</p>"
+  },
+  "quotes": {
+    "title": "<p>philosophy and <span class='text-primary'>directions</span></p>",
+    "description": "<p>We believe that innovation should serve society. Toyota Central Asia brings together technology, environmental care, and social responsibility to create harmony between progress and nature.</p>",
+    "items": [
+      {
+        "title": "<p>Ecology and environmental protection</p>",
+        "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tree planting</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Cleaning natural areas</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Promotion of hybrid technologies</li></ol>"
+      },
+      {
+        "title": "<p>Support for people and communities</p>",
+        "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Helping those in need</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Volunteer initiatives</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Social programs for families</li></ol>"
+      },
+      {
+        "title": "<p>Education and safety</p>",
+        "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Teaching children road safety rules</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Support for technical colleges and young engineers</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>“Safe Road” programs</li></ol>"
+      },
+      {
+        "title": "<p>Active lifestyle and sports</p>",
+        "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Sponsorship of local sports events</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Promotion of a healthy lifestyle</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Support for children’s sports clubs</li></ol>"
+      }
+    ]
+  },
+  "results": {
+    "title": "<p>RESULTS AND <span class='text-primary'>ACHIEVEMENTS</span></p>",
+    "description": "<p>Each of our projects is not just an initiative, but a contribution to the sustainable development of the region and the improvement of people’s quality of life.<br/> <br/>We are proud that over recent years Toyota Central Asia has implemented dozens of social and environmental programs, bringing together employees, partners, and residents of different countries toward a shared goal — to make the world around us better.</p>",
+    "testimonial": {
+      "title": "<p>Hiroki Shukuya</p>",
+      "subtitle": "<p>General Director</p>",
+      "description": "<p><span style=\"color: rgb(68, 68, 68);\">Beyond cars, we care for our customers' world — participating</span></p><p><span style=\"color: rgb(68, 68, 68);\">in green initiatives so future generations can breathe freely</span></p>",
+      "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/person-1 (351393ed0f0-10ce-4db5-8677-baaf8319d330) (eef20742-91a8-4575-ad7f-11e86d552498) копия (3b44187a-a6d9-4db1-8d5d-5ba48f91c631).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=f2DJl%2FNKBoOu18HyOsPIN7Au0wKMsOMZ5B9ustgGG88%3D"
+    },
+    "cards": [
+      {
+        "title": "<p>Planted over</p>",
+        "subtitle": "<p>10000</p>",
+        "footer": "<p>trees</p>",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-icons-1 (d83c906f-ae9d-4d75-8ed8-fe7c3ab8f69e).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=hQpyFYLTej5sihdemLIwodXOWTbBfqX6Gc%2Bcs8%2FK%2FrI%3D"
+      },
+      {
+        "title": "<p>Organized over</p>",
+        "subtitle": "<p>50</p>",
+        "footer": "<p>events</p>",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-icons-2 (11c82565-f4e3-4c67-8697-539838eba2fa).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=xlk60kZPdjlNZjo%2B5iPBE%2FUGnkpy2CPNpLSAito6Id0%3D"
+      },
+      {
+        "title": "<p>Implemented over</p>",
+        "subtitle": "<p>20</p>",
+        "footer": "<p>projects</p>",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-icons-3 (ae15a7f2-6368-4693-8505-13fd7dd645f6).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=8Ay3HxcoA%2FpQq9%2FmfX%2BR1r845bFX4swC6wnyiANNU2M%3D"
+      }
+    ]
+  },
+  "showcase": {
+    "title": "<p>Toyota — <b>is about people and the meaning of movement</b></p>",
+    "description": "<p>Our life is not only about cars. It is about people, purpose, and growth. If you share our values — perhaps we are looking for you.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/13513613361 (e58adc13-88a5-48ca-bb49-aa8415d4b5f9).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=8RuGDIcVUcsKHNcNx6oJVAI878mCb8mY4pOi5e5zHOQ%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/e-s-mobile (3fb8d485-248b-48a8-9bf8-b134eddf1f37) (e5ac6f66-a94f-4b55-8cbf-cafe8956c0f7).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=wG%2B7JHH2omOC9a2Oz2oxGOW%2FsKE6wdXhO1MW8CxtqQ8%3D",
+    "ctas": [
+      {
+        "text": "Join the team",
+        "url": "/vacancies?#resume-form"
+      },
+      {
+        "text": "Vacancies",
+        "url": "https://www.linkedin.com/company/toyota-central-asia/?originalSubdomain=uz"
+      },
+      {
+        "text": "Learn more",
+        "url": "/vacancies?#working-at-toyota"
+      }
+    ]
+  }
+}

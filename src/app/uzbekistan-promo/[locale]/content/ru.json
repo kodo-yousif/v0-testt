@@ -1,0 +1,1081 @@
+{
+  "hero": {
+    "title": "TOYOTA UZBEKISTAN",
+    "description": "Toyota Uzbekistan — это гарантия подлинного качества и доверия мирового уровня. Мы объединяем 3 официальных дилерских центра в Узбекистане, чтобы обеспечить вам лучший сервис, оригинальные запчасти и безупречный опыт владения автомобилем.",
+    "image": "/general-use/promo/r-1.avif",
+    "mobileImage": "/general-use/promo/rm-1.avif",
+    "dialogButtonText": "Рассрочка и Кредит",
+    "scrollTo": "calculator",
+    "offerScrollTo": "calculator"
+  },
+  "dialog": {
+    "title": "Выберите удобную программу финансирования",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Toyota совместно с Kapitalbank предлагает специальные условия на приобретение автомобилей.",
+        "lead": true
+      },
+      {
+        "type": "list",
+        "style": "bullet",
+        "items": [
+          "0% рассрочка на отдельные модели",
+          "Первоначальный взнос от 30%",
+          "Финансирование сроком до 60 месяцев",
+          "Быстрое оформление у официального дилера Toyota"
+        ]
+      },
+      {
+        "type": "heading",
+        "emphasis": true,
+        "text": "Toyota Camry Hybrid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Начальная стоимость: 662 100 000 сум",
+        "lead": true
+      },
+      {
+        "type": "subheading",
+        "text": "1. 0% рассрочка"
+      },
+      {
+        "type": "paragraph",
+        "text": "При первоначальном взносе 50% вы можете оформить беспроцентную рассрочку сроком до 6 месяцев."
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Стоимость автомобиля",
+          "Первоначальный взнос",
+          "Сумма к оплате",
+          "Срок",
+          "Ежемесячный платеж"
+        ],
+        "rows": [
+          [
+            "662 100 000 сум",
+            "50%",
+            "331 050 000 сум",
+            "6 месяцев",
+            "55 175 000 сум"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "2. Финансирование до 60 месяцев"
+      },
+      {
+        "type": "paragraph",
+        "text": "Также доступна программа финансирования с первоначальным взносом от 40% со сроком до 60 месяцев."
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Стоимость автомобиля",
+          "Первоначальный взнос",
+          "Сумма к оплате",
+          "Срок",
+          "Ежемесячный платеж"
+        ],
+        "rows": [
+          [
+            "662 100 000 сум",
+            "40%",
+            "264 840 000 сум",
+            "60 месяцев",
+            "10 434 538.63 сум"
+          ],
+          [
+            "662 100 000 сум",
+            "50%",
+            "331 050 000 сум",
+            "60 месяцев",
+            "8 341 796.26 сум"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "emphasis": true,
+        "text": "Toyota Land Cruiser Prado"
+      },
+      {
+        "type": "paragraph",
+        "text": "Начальная стоимость: 970 200 000 сум",
+        "lead": true
+      },
+      {
+        "type": "subheading",
+        "text": "1. 0% рассрочка"
+      },
+      {
+        "type": "paragraph",
+        "text": "При первоначальном взносе 50% вы можете оформить беспроцентную рассрочку сроком до 12 месяцев."
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Стоимость автомобиля",
+          "Первоначальный взнос",
+          "Сумма к оплате",
+          "Срок",
+          "Ежемесячный платеж"
+        ],
+        "rows": [
+          [
+            "970 200 000 сум",
+            "50%",
+            "485 100 000 сум",
+            "12 месяцев",
+            "40 425 000 сум"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "2. Финансирование до 60 месяцев"
+      },
+      {
+        "type": "paragraph",
+        "text": "Также доступна программа финансирования с первоначальным взносом от 40% со сроком до 60 месяцев."
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Стоимость автомобиля",
+          "Первоначальный взнос",
+          "Сумма к оплате",
+          "Срок",
+          "Ежемесячный платеж"
+        ],
+        "rows": [
+          [
+            "970 200 000 сум",
+            "40%",
+            "388 080 000 сум",
+            "60 месяцев",
+            "14 671 410.62 сум"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "emphasis": true,
+        "text": "Toyota Land Cruiser 300"
+      },
+      {
+        "type": "paragraph",
+        "text": "Начальная стоимость: 1 206 200 000 сум",
+        "lead": true
+      },
+      {
+        "type": "subheading",
+        "text": "1. 0% рассрочка"
+      },
+      {
+        "type": "paragraph",
+        "text": "При первоначальном взносе 50% вы можете оформить беспроцентную рассрочку сроком до 12 месяцев."
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Стоимость автомобиля",
+          "Первоначальный взнос",
+          "Сумма к оплате",
+          "Срок",
+          "Ежемесячный платеж"
+        ],
+        "rows": [
+          [
+            "1 206 200 000 сум",
+            "50%",
+            "603 100 000 сум",
+            "12 месяцев",
+            "50 258 333.33 сум"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "2. Финансирование до 60 месяцев"
+      },
+      {
+        "type": "paragraph",
+        "text": "Также доступна программа финансирования с первоначальным взносом от 40% со сроком до 60 месяцев."
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Стоимость автомобиля",
+          "Первоначальный взнос",
+          "Сумма к оплате",
+          "Срок",
+          "Ежемесячный платеж"
+        ],
+        "rows": [
+          [
+            "1 206 200 000 сум",
+            "40%",
+            "482 480 000 сум",
+            "60 месяцев",
+            "18 240 213.86 сум"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Остались вопросы?"
+      },
+      {
+        "type": "phone",
+        "number": "1867",
+        "href": "tel:1867"
+      },
+      {
+        "type": "paragraph",
+        "text": "или обратитесь к официальному дилеру Toyota для получения подробной информацией об условиях приобретения, программах финансирования и актуальных предложениях."
+      }
+    ]
+  },
+  "form": {
+    "title": "Запишитесь на Тест-Драйв",
+    "description": "Бесплатный тест-драйв с возможностью лично оценить автомобиль. Для записи понадобятся только ваши водительские права.",
+    "requiredMessage": "* - поля, отмеченные звездочкой, обязательны к заполнению",
+    "acceptPolicyMessage": "Даю согласие на сбор и обработку персональных данных",
+    "buttonText": "Отправить"
+  },
+  "camry": {
+    "id": "camry-section",
+    "vehicle": "Toyota Camry Hybrid",
+    "title": "TOYOTA CAMRY HYBRID",
+    "description": "Представляем обновленную <b>Toyota Camry</b> – впечатляющий седан с гибридной установкой 5-го поколения. Надежность, комфорт и динамика каждый день.",
+    "image": "/general-use/promo/r-2.avif",
+    "mobileImage": "/general-use/promo/rm-2.avif",
+    "items": [
+      {
+        "color": "#ffffff",
+        "title": "8 лет",
+        "subTitle": "Продленная гарантия на<br/>гибридную батарею:"
+      },
+      {
+        "color": "#ffffff",
+        "title": "до 20 тыс. км",
+        "subTitle": "Бесплатное техническое<br/>обслуживание:"
+      },
+      {
+        "color": "#ff0c0c",
+        "title": "от 656 млн. Сум",
+        "subTitle": "Стартовая<br/>цена:"
+      }
+    ]
+  },
+  "prado": {
+    "id": "prado-section",
+    "vehicle": "Land Cruiser Prado",
+    "title": "LAND CRUISER PRADO",
+    "description": "Легендарный <b>Land Cruiser Prado</b>. От города до бездорожья – дороги меняются, комфорт остается.  ",
+    "image": "/general-use/promo/r-3.avif",
+    "mobileImage": "/general-use/promo/rm-3.avif",
+    "items": [
+      {
+        "color": "#ffffff",
+        "title": "до 110 литров",
+        "subTitle": "Объем<br/>бака:"
+      },
+      {
+        "color": "#ffffff",
+        "title": "до 20 тыс. км",
+        "subTitle": "Бесплатное техническое<br/>обслуживание:"
+      },
+      {
+        "color": "#ff0c0c",
+        "title": "от 958 млн. Сум",
+        "subTitle": "Стартовая<br/>цена:"
+      }
+    ]
+  },
+  "lc300": {
+    "id": "lc300-section",
+    "vehicle": "Land Cruiser 300 HEV",
+    "title": "LAND CRUISER 300 HEV",
+    "description": "<b>Land Cruiser 300 HEV</b> — легендарный внедорожник теперь доступен и в гибридном исполнении.",
+    "image": "/general-use/promo/r-4.avif",
+    "mobileImage": "/general-use/promo/rm-4.avif",
+    "items": [
+      {
+        "color": "#ffffff",
+        "title": "8 лет",
+        "subTitle": "Продленная гарантия на<br/>гибридную батарею:"
+      },
+      {
+        "color": "#ffffff",
+        "title": "до 20 тыс. км",
+        "subTitle": "Бесплатное техническое<br/>обслуживание:"
+      },
+      {
+        "color": "#ff0c0c",
+        "title": "от 1,550 млн. Сум",
+        "subTitle": "Стартовая<br/>цена:"
+      }
+    ]
+  },
+  "footer": {
+    "links": [
+      {
+        "title": "Дилеры",
+        "href": "https://www.toyota-centralasia.com/dealers"
+      },
+      {
+        "title": "Другие модели",
+        "href": "https://www.toyota-centralasia.com/models"
+      }
+    ],
+    "contactInfo": "Сведения о ценах на Продукцию Toyota, содержащиеся на Сайте, носят исключительно информационный характер. Указанные цены являются рекомендованными ценами перепродажи и могут отличаться от действительных цен Уполномоченных дилеров Toyota. Приобретение любой Продукции Toyota осуществляется в соответствии с условиями индивидуального договора купли-продажи.<br/><br/>Представленная на Сайте информация о Продукции Toyota не означает, что данная Продукция имеется в наличии у Уполномоченных дилеров Toyota на момент Вашего обращения в дилерский центр. Технические характеристики и комплектация автомобилей Toyota, указанные на Сайте, могут отличаться от технических характеристик и комплектации автомобилей Toyota, поставляемых в Республику Узбекистан. Любая информация о Продукции Toyota, услугах и/или работах, в том числе, о рекламных акциях и кампаниях, размещенных на настоящем Cайте, носят исключительно информационный характер и не является публичной офертой. За окончательными коммерческими, финансовыми и прочими условиями приобретения товаров, оказания услуг, выполнения работ необходимо обращаться к официальным уполномоченным дилерам Toyota в Республике Узбекистан."
+  },
+  "calculator": {
+    "id": "calculator",
+    "title": "Рассрочка / <span class='text-primary'>автокредит</span>",
+    "modelStepLabel": "Выберите модель",
+    "variantStepLabel": "Выберите комплектацию",
+    "colorStepLabel": "Внешний вид",
+    "bankLabel": "Выберите банк-партнёр",
+    "conditionLabel": "Условия кредитования",
+    "downPaymentLabel": "Первоначальный взнос:",
+    "loanTermLabel": "Срок кредита:",
+    "monthsSuffix": "мес",
+    "minLabel": "min",
+    "maxLabel": "max",
+    "vehiclePriceLabel": "Стоимость автомобиля",
+    "vehiclePriceNote": "Уточняйте актуальные цены и наличие автомобилей у официальных дилеров.",
+    "rateLabel": "Годовая процентная ставка",
+    "loanAmountLabel": "Сумма кредита",
+    "monthlyPaymentLabel": "Ежемесячный платеж",
+    "unavailableLabel": "не выдаётся",
+    "currency": {
+      "variant": "сум",
+      "headline": "UZS",
+      "metric": "uzs",
+      "gap": " "
+    },
+    "thousandsSeparator": ".",
+    "colorsUnavailable": true,
+    "colorsUnavailableNote": "Передний и задний ракурсы для знакомства с дизайном модели.",
+    "initialModelIndex": 2,
+    "programmes": [
+      {
+        "id": "installment",
+        "label": "Рассрочка (0%)",
+        "defaults": {
+          "downPaymentPercent": 60,
+          "termMonths": 12
+        }
+      },
+      {
+        "id": "credit",
+        "label": "Автокредит",
+        "defaults": {
+          "downPaymentPercent": 45,
+          "termMonths": 36
+        }
+      }
+    ],
+    "banks": [
+      {
+        "id": "kapital",
+        "name": "Kapital Bank"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "individual",
+        "name": "Условия кредитования для физических лиц"
+      }
+    ],
+    "ctas": [
+      {
+        "action": "contactUs",
+        "text": "Связаться с нами",
+        "modalTitle": "Связаться с нами",
+        "modalButtonText": "Отправить"
+      }
+    ],
+    "models": [
+      {
+        "name": "Camry",
+        "subLabel": "Hybrid",
+        "thumbnail": {
+          "image": "/site-assets/uzbekistan-promo/home/calculator/model-camry.avif",
+          "imageAlt": "Toyota Camry Hybrid спереди на тёмном фоне"
+        },
+        "nameImage": {
+          "image": "/site-assets/uzbekistan-promo/home/calculator/lockup-camry.avif",
+          "imageAlt": "Toyota Camry Hybrid",
+          "aspectRatio": "1344/212",
+          "width": "46%"
+        },
+        "variants": [
+          {
+            "name": "Престиж Гибрид",
+            "price": 662100000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-camry.avif",
+              "imageAlt": "Белая Toyota Camry Hybrid на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/camry-prestige-hybrid-front.avif",
+                "imageAlt": "Toyota Camry Hybrid Престиж Гибрид спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/camry-prestige-hybrid-rear.avif",
+                "imageAlt": "Toyota Camry Hybrid Престиж Гибрид сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6],
+            "rates": [[0], [0], [0]]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [6.91, 13.71, 16.22, 17.52, null, null, null],
+              [5.74, 13.07, 15.77, 17.17, null, null, null],
+              [4.37, 12.31, 15.24, 16.77, 18.32, 19.11, 19.59],
+              [2.75, 11.42, 14.62, 16.28, 17.98, 18.85, 19.36],
+              [0, 8.88, 12.41, 14.24, 16.11, 17.07, 17.64],
+              [0, 5.91, 10.34, 12.64, 14.99, 16.19, 16.9],
+              [0, 0.91, 6.84, 9.93, 13.1, 14.7, 15.67]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prado",
+        "subLabel": "PETROL",
+        "thumbnail": {
+          "image": "/site-assets/uzbekistan-promo/home/calculator/model-prado.avif",
+          "imageAlt": "Toyota Land Cruiser Prado 250 спереди на тёмном фоне"
+        },
+        "nameImage": {
+          "image": "/site-assets/uzbekistan-promo/home/calculator/lockup-prado.avif",
+          "imageAlt": "Toyota Land Cruiser Prado",
+          "aspectRatio": "1344/136",
+          "width": "50%"
+        },
+        "variants": [
+          {
+            "name": "Адванс",
+            "price": 970200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/prado-advance-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Адванс спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/prado-advance-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Адванс сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Комфорт",
+            "price": 1080200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/prado-comfort-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Комфорт спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/prado-comfort-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Комфорт сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Престиж",
+            "price": 1068200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/prado-prestige-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Престиж спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/prado-prestige-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Престиж сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Люкс",
+            "price": 1114200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/prado-luxury-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Люкс спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/prado-luxury-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Люкс сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6, 12],
+            "rates": [
+              [0, 0],
+              [0, 0],
+              [0, 0]
+            ]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [0, 7.11, 11.61, 13.95, null, null, null],
+              [0, 5.94, 10.79, 13.32, null, null, null],
+              [0, 4.56, 9.83, 12.57, 15.38, 16.8, 17.65],
+              [0, 2.93, 8.69, 11.69, 14.76, 16.31, 17.25],
+              [0, 0, 5.89, 9.19, 12.58, 14.3, 15.33],
+              [0, 0, 2.08, 6.24, 10.52, 12.68, 13.99],
+              [0, 0, 0, 1.21, 6.99, 9.93, 11.69]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Land Cruiser 300",
+        "subLabel": "Petrol/Hybrid",
+        "thumbnail": {
+          "image": "/site-assets/uzbekistan-promo/home/calculator/model-land-cruiser-300.avif",
+          "imageAlt": "Toyota Land Cruiser 300 спереди на тёмном фоне"
+        },
+        "nameImage": {
+          "image": "/site-assets/uzbekistan-promo/home/calculator/lockup-land-cruiser-300.avif",
+          "imageAlt": "Toyota Land Cruiser 300 Hybrid",
+          "aspectRatio": "1273/218",
+          "width": "44%"
+        },
+        "variants": [
+          {
+            "name": "Элеганс",
+            "price": 1206200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-elegance-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Элеганс спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-elegance-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Элеганс сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Престиж",
+            "price": 1381200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-prestige-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Престиж спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-prestige-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Престиж сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Люкс",
+            "price": 1531200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-luxury-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Люкс спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-luxury-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Люкс сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "GR Sport",
+            "price": 1449200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-gr-sport-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 GR Sport спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-gr-sport-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 GR Sport сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Премиум",
+            "price": 1531200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-premium-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Премиум спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-premium-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Премиум сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Гибрид",
+            "price": 1562200000,
+            "hero": {
+              "image": "/site-assets/uzbekistan-promo/home/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на городской улице Ташкента"
+            },
+            "images": [
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-hybrid-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Гибрид спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/uzbekistan-promo/home/calculator/lc300-hybrid-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Гибрид сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Серый металлик",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Тёмно-красный мика",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Драгоценный белый",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Чёрный мика",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Тёмно-синий мика",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Серебристый металлик",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6, 12],
+            "rates": [
+              [0, 0],
+              [0, 0],
+              [0, 0]
+            ]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [0, 7.11, 11.61, 13.95, null, null, null],
+              [0, 5.94, 10.79, 13.32, null, null, null],
+              [0, 4.56, 9.83, 12.57, 15.38, 16.8, 17.65],
+              [0, 2.93, 8.69, 11.69, 14.76, 16.31, 17.25],
+              [0, 0, 5.89, 9.19, 12.58, 14.3, 15.33],
+              [0, 0, 2.08, 6.24, 10.52, 12.68, 13.99],
+              [0, 0, 0, 1.21, 6.99, 9.93, 11.69]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

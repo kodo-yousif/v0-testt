@@ -1,0 +1,142 @@
+{
+  "hero": {
+    "id": "hero",
+    "title": "Служба клиентской поддержки",
+    "titleAccent": "TOYOTA",
+    "subtitle": "Официальный дистрибьютор в Средней Азии",
+    "image": "/site-assets/uzbekistan/support/hero-desktop.avif",
+    "mobileImage": "/site-assets/uzbekistan/support/hero-mobile.avif",
+    "imageAlt": "Клиентка ждёт в зоне отдыха дилерского центра Toyota, пока техник обслуживает автомобиль",
+    "primaryCta": {
+      "action": "contactUs",
+      "text": "Связаться с нами",
+      "modalTitle": "Связаться с нами",
+      "modalButtonText": "Отправить"
+    },
+    "secondaryCta": {
+      "action": "url",
+      "text": "Записаться на сервис",
+      "url": "/service#booking"
+    }
+  },
+  "faq": {
+    "id": "faq",
+    "title": "Часто задаваемые вопросы <span class='text-primary'>(FAQ)</span>",
+    "items": [
+      {
+        "title": "Как часто нужно <strong>обслуживать</strong> автомобиль?",
+        "description": "Мы рекомендуем проходить обслуживание каждые 10 000–15 000 км или минимум раз в год, в зависимости от условий эксплуатации и рекомендаций производителя. Регулярное обслуживание помогает избежать непредвиденных неисправностей и поддерживает эффективную работу автомобиля."
+      },
+      {
+        "title": "Сколько действует <strong>гарантия</strong>?",
+        "description": "Срок гарантии зависит от автомобиля и выбранного пакета — как правило, от 1 до 5 лет. Также могут быть доступны программы расширенной гарантии — для дополнительной защиты и вашего спокойствия."
+      },
+      {
+        "title": "Можно ли пройти <strong>тест-драйв</strong> перед покупкой?",
+        "description": "Конечно, мы рекомендуем тест-драйв, чтобы вы были уверены в своём выборе. Это лучший способ лично оценить характеристики, комфорт и возможности автомобиля."
+      },
+      {
+        "title": "Какие варианты <strong>финансирования</strong> доступны?",
+        "description": "Мы предлагаем гибкие программы финансирования: банковские кредиты, лизинг и собственные программы рассрочки. Наша команда поможет выбрать вариант, который лучше всего подходит вашему бюджету и финансовым целям."
+      },
+      {
+        "title": "Предлагаете ли вы <strong>индивидуальные</strong> комплектации?",
+        "description": "Да, мы предлагаем ряд опций персонализации — в зависимости от модели и наличия. Вы можете подобрать цвет кузова, отделку салона и дополнительные пакеты оснащения под свои предпочтения."
+      }
+    ],
+    "toggle": {
+      "moreText": "Смотреть больше",
+      "lessText": "Свернуть"
+    }
+  },
+  "brochure": {
+    "id": "brochure",
+    "title": "Скачать брошюру<br />и другие материалы",
+    "description": "Вся необходимая информация об автомобилях и полезные материалы — в одном удобном месте. Скачивайте подробные документы в любое время, чтобы быть в курсе и принимать уверенные решения.",
+    "image": "/site-assets/uzbekistan/support/brochure-book.avif",
+    "imageAlt": "Закрытый бренд-бук Toyota с красной обложкой и повторяющимися логотипами Toyota",
+    "imageAspectRatio": "2230/2123",
+    "tags": [
+      {
+        "label": "Каталоги",
+        "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+      },
+      {
+        "label": "Прайс-листы",
+        "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+      },
+      {
+        "label": "Руководства",
+        "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+      }
+    ],
+    "cta": {
+      "action": "url",
+      "text": "Скачать",
+      "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    },
+    "socials": [
+      {
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/toyota-central-asia/"
+      },
+      {
+        "platform": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/tca_CAC"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/officialtoyotauz/"
+      },
+      {
+        "platform": "whatsapp",
+        "label": "WhatsApp",
+        "url": "https://wa.me/998917851420"
+      }
+    ]
+  },
+  "form": {
+    "id": "support-form",
+    "title": "<p>СЛУЖБА КЛИЕНТСКОЙ ПОДДЕРЖКИ</p>",
+    "description": "<p>Вы можете обратиться в нашу службу поддержки через следующую форму:</p>",
+    "contacts": [
+      {
+        "icon": "/site-assets/uzbekistan/support/contact-phone.avif",
+        "text": "+998 78 122 20 00",
+        "href": "tel:+998781222000"
+      },
+      {
+        "icon": "/site-assets/uzbekistan/support/contact-email.avif",
+        "text": "info@toyota-centralasia.com",
+        "href": "mailto:info@toyota-centralasia.com"
+      },
+      {
+        "icon": "/site-assets/uzbekistan/support/contact-hours.avif",
+        "text": "09:00 – 18:00"
+      }
+    ],
+    "note": "<p>Обратите внимание: форма предназначена только для обращений и отзывов клиентов Toyota. Рекламные сообщения не рассматриваются.</p><p><br></p><p>Спасибо за ваше обращение!</p>",
+    "introVariant": "compact",
+    "formTitle": "Заполните форму",
+    "formSubtitle": "Наши специалисты из CR отдела свяжутся с вами",
+    "formDescription": "Отправляя эту форму, вы соглашаетесь на обработку ваших персональных данных в соответствии с нашей Политикой конфиденциальности <span style=\"color:#C10E0F\">*</span>",
+    "formButtonText": "Отправить заявку",
+    "ctas": [
+      {
+        "action": "testDrive",
+        "text": "Тест-драйв",
+        "modalTitle": "Тест-драйв",
+        "modalButtonText": "Отправить заявку"
+      },
+      {
+        "action": "consultation",
+        "text": "Выбрать дилера",
+        "modalTitle": "Получить консультацию",
+        "modalButtonText": "Отправить звонок"
+      }
+    ]
+  }
+}

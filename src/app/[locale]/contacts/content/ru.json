@@ -1,0 +1,95 @@
+{
+  "hero": {
+    "title": "<p>Свяжитесь с <span class='sm:hidden'>Toyota</span></p><p><span class='extra-title'>TOYOTA</span></p>",
+    "subtitle": "<p>Официальный дистрибьютор в Средней Азии</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12345678qwertyuiasdfghj222 (c3e28c40-2283-40b4-a5bd-7b42adff0c10) (554a3c75-8013-445d-8cb1-a3959f3cf5dc).avif?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=EZvJmrfMozhQKWpIwRl4RAwFoCwq%2FQPNRjJGP5xoGI4%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner-mobile (8e869bac-3b4b-4113-8a88-d518253e209a) (ce8000cc-a4c1-4967-892f-7e8a12df4e19) (9ab83818-8c12-4eb7-a1d9-5ea4cbdf945e).avif?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=%2FATRTk7ZdgRAnsu%2BdBC%2F4gA%2F6Mc%2FYyJjjIX90deXqGI%3D",
+    "cta": {
+      "action": "contactUs",
+      "text": "Получить консультацию",
+      "modalTitle": "Свяжитесь с нами",
+      "modalButtonText": "Отправить"
+    }
+  },
+  "details": {
+    "title": "<p>Toyota <span class='text-primary'>Academy</span> Central Asia</p>",
+    "description": "<p>Toyota Academy Central Asia — это современный учебный центр в Ташкенте, созданный для развития профессиональных навыков и стандартов сервиса специалистов Toyota в Центральной Азии, повышая уровень обслуживания и технической экспертизы в регионе.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12345678qwertyuiasdfghj222 (c3e28c40-2283-40b4-a5bd-7b42adff0c10) (8bc0e0c0-98f0-4ff2-ade4-c00e098d3fef).avif?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=DmI7PCAftWZQZJ1Wfwou9HTgwrIgCcNaWArJi%2Bthguo%3D"
+  },
+  "cards": {
+    "title": "<p>Партнёрские и медиаконтакты <span class='text-primary'>Toyota</span></p>",
+    "description": "<p>Toyota Central Asia обеспечивает прозрачную и открытую коммуникацию со средствами массовой информации, корпоративными клиентами и коммерческими партнёрами региона. Здесь вы можете направить запросы по вопросам сотрудничества, публикаций и деловых инициатив.</p>",
+    "items": [
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12123513 3 copy (b68d3064-8e74-42b2-a421-ae4d5c4b09c5).avif?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=OdL71FPeFsD2lh%2BN66NRRBEO1%2BUoafUHajnEBrPlEHc%3D",
+        "title": "<p>Медиа-запросы</p>",
+        "icons": [
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-1-1 (effde707-6fc3-4f90-9a6b-07d5e5aa2bfd).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=U0TNy2%2FGxiNqkhKXDy1FV7qWGFJl74ZcIQr2h6hB7e8%3D",
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-1-2 (eda2b9ea-8e71-4aeb-8f52-310310aa4e66).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=%2FbLKqFtYCJ%2BhgdQvBNA%2FPYVqAZKy1T6PkRW2arEqOWE%3D",
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-1-3 (8f1905ef-61b3-4fd6-a2dc-22232bfc7d59).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=OqRpqwQLUxpcfxWuHoUKlMISDq7l%2BlPzpYtT7yIdlKs%3D"
+        ],
+        "description": "<p>Официальные комментарии, пресс-релизы, интервью и подтверждённая информация о деятельности Toyota в Центральной Азии.</p>",
+        "cta": {
+          "action": "contactUs",
+          "text": "Оставить заявку",
+          "modalTitle": "Получить консультацию",
+          "modalButtonText": "Отправить"
+        }
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12123513 11 copy (b8441f92-e18c-419b-ac9a-f45cce366edd).avif?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=LAhxeQAGeUlBHl%2FNrAkpGOZWkVJdJv6m7WCJXmi5McY%3D",
+        "title": "<p>B2B и партнёрства</p>",
+        "icons": [
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-2-1 (6390e4d4-6254-4406-93db-9ac908a2feb0).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=Ef3PSKtgtgw%2B7UW4RQ9QPjRM7O1lQBldT2MzH6D9J5M%3D",
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-2-2 (484cae37-e83e-4cfa-87aa-cefd24001c82).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=OoZZ67KHrs59IksFPT8%2B0RgcVXxcQsrRM%2BRzL9tS8Qc%3D",
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-2-3 (3c86fd77-bceb-40b3-ac3e-700cf00ee3d5).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=q4ttxGj2HHAckUkURpobc%2BRKkpv3PMbiONUVXfdWRr4%3D"
+        ],
+        "description": "<p>Предложения по корпоративным закупкам, развитию дилерской сети и совместным проектам.</p>",
+        "cta": {
+          "action": "contactUs",
+          "text": "Оставить заявку",
+          "modalTitle": "Получить консультацию",
+          "modalButtonText": "Отправить"
+        }
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12123513 2 copy2 (547ecd2f-aedf-4749-b1ab-3a1302192c70).avif?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=lBfPQINp4UPcN6YqWiwkCidMQwqOTHpn0n9tw%2B02noI%3D",
+        "title": "<p>Коммерческие запросы</p>",
+        "icons": [
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-3-1 (a4d46211-7892-4fe6-a6aa-d170c0cbb7d5).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=Do4owjZyhHSz3NWTHyIZTA%2BcdPGGrmxvnSZxd4O9Kmg%3D",
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-3-2 (60e1b7f9-f4d9-4040-9dfa-753f3dde454e).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=a%2FIYcbCp2FNn6k3aZjVc94teeiEHJl1R6akjY5xlO8A%3D",
+          "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-3-3 (b4c772d8-4c91-4449-a59d-44892b2d611d).webp?sv=2026-06-06&se=2094-07-30T19%3A54%3A59Z&sr=b&sp=r&sig=76wVaJkAJGq4WUMZWXh2wgLWCsdaT7QXUXouawALUHY%3D"
+        ],
+        "description": "<p>Для поставщиков и партнёров по закупкам — вопросы, связанные с тендерами, логистикой и коммерческими предложениями.</p>",
+        "cta": {
+          "action": "contactUs",
+          "text": "Оставить заявку",
+          "modalTitle": "Получить консультацию",
+          "modalButtonText": "Отправить"
+        }
+      }
+    ]
+  },
+  "form": {
+    "title": "<p>СЛУЖБА КЛИЕНТСКОЙ ПОДДЕРЖКИ</p>",
+    "description": "<p>Вы можете обратиться в нашу службу поддержки через следующую форму.</p><p><br></p><p>Для более быстрого и точного ответа, пожалуйста, укажите подробности вашего обращения: дилера, дату визита, суть вопроса или проблемы, а также, при необходимости, сотрудников, с которыми вы взаимодействовали.</p><p><br></p><p>Обратите внимание: форма предназначена только для обращений и отзывов клиентов Toyota. Рекламные сообщения не рассматриваются.</p><p><br></p><p>Спасибо за ваше обращение!</p>",
+    "formTitle": "Заполните форму",
+    "formSubtitle": "Наши специалисты из СR отдела свяжуться с вами ",
+    "formDescription": "Отправляя эту форму, вы соглашаетесь на обработку ваших персональных данных в соответствии с нашей Политикой конфиденциальности <span style=\"color:#C10E0F\">*</span>",
+    "formButtonText": "Отправить заявку",
+    "ctas": [
+      {
+        "action": "testDrive",
+        "text": "Тест-драйв",
+        "modalTitle": "Тест-драйв",
+        "modalButtonText": "Отправить заявку"
+      },
+      {
+        "action": "consultation",
+        "text": "Выбрать дилера",
+        "modalTitle": "Получить консультацию",
+        "modalButtonText": "Оставить заявку"
+      }
+    ]
+  }
+}

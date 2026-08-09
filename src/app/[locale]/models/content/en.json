@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "cta": {
+      "action": "url",
+      "text": "Read more",
+      "url": "#models-list"
+    }
+  },
+  "list": {
+    "id": "models-list",
+    "title": "<p>Model <span class='text-primary'>Range</span></p>"
+  },
+  "detail": {
+    "title": "<p>learn more about <span class='text-primary'>models</span> and <span class='text-primary'>prices</span></p>",
+    "cta": {
+      "action": "consultation",
+      "text": "Get Consultation",
+      "modalTitle": "Get Consultation",
+      "modalButtonText": "Submit"
+    },
+    "description": "To receive detailed information about available models, their availability, and current prices, please contact our specialists. We will provide a complete list of vehicles available for order and consult you on all matters of interest. Our managers will help you choose the right configuration and inform you about current promotions and special offers.",
+    "items": [
+      {
+        "title": "Uzbekistan",
+        "subTitle": "Official Dealer Centers: 5",
+        "url": "https://uzbekistan.toyota-centralasia.com/ru",
+        "icon": "/models-page/assets/c-1-i.avif",
+        "image": "/models-page/assets/c-1.avif"
+      },
+      {
+        "title": "Tajikistan",
+        "subTitle": "Official Dealer Centers: 2",
+        "url": "/soon",
+        "icon": "/models-page/assets/c-2-i.avif",
+        "image": "/models-page/assets/c-2.avif"
+      },
+      {
+        "title": "Turkmenistan",
+        "subTitle": "Official Dealer Centers: 3",
+        "url": "/soon",
+        "icon": "/models-page/assets/c-3-i.avif",
+        "image": "/models-page/assets/c-3.avif"
+      }
+    ]
+  },
+  "contactForm": {
+    "formTitle": "Fill out the form",
+    "formSubtitle": "Our specialists will contact you",
+    "formButtonText": "Request a Call"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "id": "hero",
+    "title": "<p>TOYOTA IN TAJIKISTAN</p>",
+    "description": "<p>From first steps to regional automotive market leader — we grow together with you.</p>",
+    "image": "/site-assets/tajikistan/about/hero-desktop.avif",
+    "mobileImage": "/site-assets/tajikistan/about/hero-mobile.avif",
+    "imageAlt": "Toyota RAV4 driving along a city highway",
+    "cta": {
+      "action": "url",
+      "text": "Learn more",
+      "url": "#timeline"
+    }
+  },
+  "timeline": {
+    "id": "timeline",
+    "title": "<p>History of Toyota <span class='text-primary'>in Tajikistan</span></p>"
+  },
+  "story": {
+    "id": "story",
+    "title": "<p>Founding of Toyota Central Asia (<span class='text-primary'>TCA</span>)</p>",
+    "items": [
+      {
+        "description": "<p>Toyota Central Asia is the official regional distribution company for Toyota vehicles, spare parts and accessories. The company supplies vehicles, develops the dealer network and supports customers in Uzbekistan, Tajikistan and Turkmenistan.</p>",
+        "image": "/site-assets/tajikistan/about/news-toyota-academy.avif",
+        "mobileImage": "/site-assets/tajikistan/about/news-toyota-academy.avif"
+      },
+      {
+        "description": "<p>Toyota Central Asia strengthens the region's automotive industry by expanding the dealer network, introducing modern service standards and creating new jobs. We grow together with the country and its people.</p>",
+        "image": "/site-assets/tajikistan/about/dealers-card.avif",
+        "mobileImage": "/site-assets/tajikistan/about/dealers-card.avif"
+      }
+    ]
+  },
+  "events": {
+    "id": "events",
+    "title": "<p>Landmark <span class='text-primary'>events</span></p>",
+    "description": "<p>A collection of historic and landmark photographs — from the earliest launches to large-scale events with customers and partners — traces the company's journey from its founding to the present day.</p>"
+  },
+  "news": {
+    "id": "news",
+    "title": "<span>News </span><span class='text-primary'>and articles</span>"
+  }
+}

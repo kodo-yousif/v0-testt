@@ -1,0 +1,208 @@
+{
+  "hero": {
+    "title": "<p>Люди <span class='text-primary'>Toyota</span>. </br><span class='text-primary'>Наша </span>энергия. <span class='text-primary'>жизнь</span>.</p>",
+    "subtitle": "<p>Всё, что мы создаём — результат командной работы, </br>искренней увлечённости и веры в общие ценности.</p>",
+    "images": [
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/TK (afee93d0-afe5-40e5-a21b-844bb1f71af5).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=x4jJcIV2W921CVCBjpAQ8DgsASpXKHLqMUlrSK1rXCc%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/T-S 22 vert (10660d87-41ae-4190-b135-6aacfbfdf12f).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=OuNLMbL8CHEB%2BekeC%2BOeh24lCOV382PPr1uPaSdj9dE%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/S3 (0800b421-53c0-4528-83ec-986befb1e163).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=fSe6m9aKtDt4o%2FlAV0qyDgHcJmySiM7h98v6u3vzgBo%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/К (a9708b01-6a6a-42df-ad9d-7ea3c854ef1b).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=jTO4AHacen%2B4qxbmtRa2nczX4CPKqrYfGuHSZv2%2BeDs%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/A2 (c0058098-9036-46cf-b0a4-d42eb9a28523).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=VMzPxTnk7IaoR4wPVYA6jksVjouc%2ByW%2BPpX8l5IRBQg%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/Koiwai (4fef044f-5c71-4447-aae8-0d2c41fba6d1).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=ABVJpAoxemTwbW3aN2saywUgN4m7ClVgBqFwDjBdWco%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/SHUK (df843e8e-fc82-4f1e-a025-b79682eb1131).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=GjN2IJL1UKNRiqUjyzdgS3bkOqJTTRX0WgQtrZTADcA%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/G (4ff4425e-4986-4ae8-85a3-8287a61e281b).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=CLd1jE7dPSj9YwQpxW%2Fwm3i3H6Z5%2Fcclb%2F7YJuPQ%2B38%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/vertical Ohashi1 (233adaf5-aeaa-4ffd-bb23-8db87d65d856).avif?sv=2026-06-06&se=2094-08-25T19%3A50%3A06Z&sr=b&sp=r&sig=%2FNMqs9%2BOv0ZC1PaVmE4fx9LFlH3z9Qlm61LpJRGkW2A%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/Nih (9f1336d3-75c7-4fb0-92bf-10e6ccc773e6).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=zFdBYypB8suGrxBkpQzJFD46yqTIVxUKYoBUkkB25gM%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/Enver (de2981e8-5cf3-4046-967a-771b29d22520).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=v9w4WoOSIM3RD3mkLdMZ0n5Oj0G4u6UbD8lO5bxC2qo%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/Dil (15482af6-e223-4001-87f1-704618f5bed4).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=c4o6vt3KgKc1v2t%2B4FzYx2oDxJ6%2BHCAtNm9UMkixyp4%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/N (b279e07f-f144-4f8f-8ee1-8b8773b5ec91).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=oOGddWRhJbYmr%2FVtzYX5x9CMlf8t4YrpQVHXxshqfeU%3D"
+    ]
+  },
+  "values": {
+    "title": "<p>Мы в <strong>Toyota Central Asia </strong>верим что успех компании начинается с людей.</p>",
+    "description": "<p>Каждый день мы объединяем усилия, знания и энтузиазм, чтобы не просто продавать автомобили, а создавать лучшее будущее для наших клиентов и нашего региона.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/toyota-people (b6841d0e-12e9-43b0-bd21-fd1eafedb318).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=xs%2Fve5OLdIVmPlPHQa4uNV4kHWA%2BH0O%2B%2FQ8V4xJGA2w%3D",
+    "items": [
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-1 (bdec57a7-6576-429e-9b3a-93f3d9f92aa3).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=mp2UGVOC8RfoFr6ZZXxN%2B3%2Fza3%2B%2B2e7YflU8wZ6sBmI%3D",
+        "title": "<p>Знания</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-2 (638e7f1b-a507-41a6-8b3b-cfe25800e33a).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=qSdUjG%2FxdFMVWoG8zlAuSseocHhWCMOeFgQDXTK13ZE%3D",
+        "title": "<p>Усилия</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-3 (6464aee5-ea15-4b27-9792-46fa2ba7a0c4).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=9P9TW8KO0LQfDV10A53Zfarw4maSt8krvK2O84GNRW8%3D",
+        "title": "<p>Энтузиазм</p>"
+      }
+    ]
+  },
+  "managers": {
+    "title": "<p>лица <span class='text-primary'>toyota</span></p>",
+    "description": "<p>Каждый день мы объединяем усилия, знания и энтузиазм, чтобы не просто продавать автомобили, а создавать лучшее будущее для наших клиентов и нашего региона.</p>",
+    "groupHeadings": [
+      {
+        "match": "Руководители отделов Toyota Central Asia в Ташкенте.",
+        "html": "<p>Руководители отделов <span class=\"text-primary\">Toyota Central Asia</span> в Ташкенте.</p>"
+      }
+    ]
+  },
+  "milestones": {
+    "title": "<p>лица <span class='text-primary'>toyota</span></p>",
+    "description": "<p>Каждый день мы объединяем усилия, знания и энтузиазм, чтобы не просто продавать автомобили, а создавать лучшее будущее для наших клиентов и нашего региона.</p>",
+    "items": [
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-c-1 (31d8caf1-746b-47e3-862b-047d1d38dd33) копия (7a594ac5-5959-40de-a998-d13e14ab6f46).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=kqLjeJ%2BjOE9jSqYn9PeklKEznRe6GYjbsLjsjPpJmCM%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-i-1 (90ac6d22-f313-4214-a14c-c3ea4f3d4c94) (cd207747-7b54-43ba-9edc-8d22fc98b7e0).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=jlia9EShJLGCR%2FaI4nJRtfDS0PmDQ4p6%2BjAYDXIyL8U%3D",
+        "title": "<p>Совещания</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/124151351 (0ea30fbe-275c-4300-9976-3ad075344449).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=j89v6Z0dHrBP%2FcmZTw1m1WaW%2F4u7ZhBicyDoUllUafU%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/153326262 (49acee2f-56ee-432a-afc0-e771de891a4a).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=3J0ut%2Fo4SzZFHZ7JBo88H7Uawa8FrXvkcUJa0xehhy0%3D",
+        "title": "<p>Переговоры</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-c-1 (31d8caf1-746b-47e3-862b-047d1d23632638dd33) копия (1f49dab4-3a22-43be-b808-b6164341da1b).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=D%2BOLvURKg3%2B2HJptkKg3lVSQGxc9zEpOtj90Ra5zRSA%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-i-1 13616-f313-4214-a14c-c3ea4f3d4c94) (df717640-bb85-4a46-956e-5a3f43c9d567).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=G0GVzoIe5MBnHX0OJeC%2B%2BbMMQOL6u3y4tg8l%2FCtrXWA%3D",
+        "title": "<p>Презентации</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-c-1 (31d8caf1-746b-47e3-246426047d1d38dd33) копия (3ed267b7-54b5-4ab8-8c67-ed5123ae1fe4).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=SMRf0ZDGV5T2EKD6SbG5Dnz0LwkhqfzOHAHroXuyqBE%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-i-1 (90a246246246c6d22-f313-4214-a14c-c3ea4f3d4c94) (2dddf75b-f310-46e1-ab59-e359efadc685).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=ujZvYsYDGoi%2BBc2LnM3mGdW2376i%2FRx8yvRSIjbMGLM%3D",
+        "title": "<p>Тест-Драйвы</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/1252462562 (9cf2d9d3-b6ac-4813-add9-ebf813cd4426).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=Ck4RPC%2Buu3kgellOzbIbooXnGJpRNkP4PYmurudR%2FSA%3D",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-i-1 (90ac6d2213513-f313-4214-a14c-c3ea4f3d4c94) (4b075195-5523-4fa7-9921-315e3fb13120).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=loYD6Qq8qFEUfWoHzkdYw9OzTGstgxz0YnQ441jj8VA%3D",
+        "title": "<p>Логистика</p>"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "<p>жизнь вне <span class='text-primary'>офиса</span></p>",
+    "description": "<p>Мы растём и развиваемся вместе, разделяя не только рабочие достижения, но и важные профессиональные события, образовательные инициативы, спортивные активности и социальные проекты. </br>Эти встречи и мероприятия отражают наши ценности, стремление к развитию и вклад в общество.</p>",
+    "comments": [
+      "<p>Открытия образовательных проектов и тренинговых программ для развития команды.</p>",
+      "<p>Тест-драйвы и отраслевые мероприятия, где технологии встречаются с опытом.</p>",
+      "<p>Награждения и конкурсы профессионального мастерства, объединяющие лучших специалистов.</p>",
+      "<p>Социальные и экологические инициативы, включая детские конкурсы и проекты поддержки местных сообществ.</p>",
+      "<p>Ежегодные дилерские конференции и встречи с представителями головного офиса.</p>"
+    ]
+  },
+  "benefits": {
+    "title": "<p>что нас <span class='text-primary'>объединяет</span></p>",
+    "description": "",
+    "items": [
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/cc-1 (e730e176-5322-49dc-88a7-2773c178f680).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=5Z26kkuAgHekRDYes9bEJnspNMbZpxOOFC%2BhcbfbkpA%3D",
+        "title": "<p>Уважение к людям</p>",
+        "description": "<p>Мы ценим каждого сотрудника, клиента и партнёра, строя отношения на доверии, поддержке и взаимном уважении.</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/cc-2 (e8df176a-5806-4946-a15c-a9419aebad90).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=CR7B8D1NMamKETrOsPAKlqhZKxDi32Xzoj%2FYZPBn3pQ%3D",
+        "title": "<p>Стремление к совершенству</p>",
+        "description": "<p>Мы постоянно развиваемся, ищем лучшие решения и стремимся превзойти ожидания во всём, что делаем</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/cc-3 (6caa98ba-f6b1-4989-ae24-010a78f9daad).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=k5yysX4Wgykkip%2BSrIFX5YJZd2yxzngKuqvcucwxu8I%3D",
+        "title": "<p>Ответственность за будущее</p>",
+        "description": "<p>Мы заботимся об окружающей среде, обществе и создаём устойчивые решения для следующих поколений.</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/cc-4 (043291fa-dede-4f0a-85ac-6f9e1bd93e8d).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=BDMM%2BWHUCYjbAlnRTtrbkB0AZtq0MWRrehg4OLfQADY%3D",
+        "title": "<p>Командный дух</p>",
+        "description": "<p>Мы верим, что сила Toyota — в единстве. Поддерживая друг друга, делясь опытом и идеями, мы достигаем большего вместе</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/cc-5 (d2daf35c-b3dc-4027-ac24-9513568a88c7).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=PDW%2FzMvbPw6QbvvlPBCyd3rEBYP61kKlXcatAY9eajo%3D",
+        "title": "<p>Прозрачность и честность</p>",
+        "description": "<p>Мы действуем открыто, соблюдаем принципы честности и всегда держим слово перед клиентами и коллегами.</p>"
+      },
+      {
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/cc-6 (2a8b11af-14e9-49d7-8dda-38cb09d80109).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=CYQ7ZKyb0q9JvoXO0nn2KP1BXT7MCJypm03qx4RZP9c%3D",
+        "title": "<p>Открытость к инновациям</p>",
+        "description": "<p>Мы принимаем новые идеи, технологии и подходы, чтобы двигаться вперёд и создавать будущее вместе.</p>"
+      }
+    ]
+  },
+  "profiles": {
+    "title": "<p>что говорят <span class='text-primary'>наши коллеги</span></p>",
+    "description": "",
+    "profiles": [
+      {
+        "title": "<p>Хироки Шукуя</p>",
+        "subtitle": "<p>Генеральный Директор</p>",
+        "description": "<p>Toyota в Центральной Азии — это только начало большого пути, и я вижу огромный потенциал для роста, развития и новых возможностей в этом регионе.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/SHUK (b6569563-7cc1-4923-8ee3-8cfb16b2bd95).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=%2BN6AQ7A2FnBpO20U2TVkVSNwflr3qTJL313OqVVw%2F%2FU%3D"
+      },
+      {
+        "title": "<p>Тимур Хакимов</p>",
+        "subtitle": "<p>Заместитель Исполнительного Директора, Дирекция развития дилерской сети</p>",
+        "description": "<p>Мы как семья. Нас объединяет не только работа, но и общие цели.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/TK (ca4aba93-1a29-4e44-b5fe-e680947f2370).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=RPbPPEctjjy7aq1W1Y9j6s7ai5j4VuM57TPNoDIRkw4%3D"
+      },
+      {
+        "title": "<p>Анастасия Колединская</p>",
+        "subtitle": "<p>Заместитель начальника управления по работе с клиентами и развитию дополнительных сервисов</p>",
+        "description": "<p>Мы хотим, чтобы каждый покупатель чувствовал: Toyota слышит и понимает его. Наша коммуникация — это мост, который соединяет технологии и человеческие ценности</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/ANN__2 (ccad3692-9b33-48c7-9d70-bdb74edbeaee).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=%2B%2BqJKJc1EQIlpxNh4GP5axjOcYHsy8by%2B5AVEFzcvUo%3D"
+      },
+      {
+        "title": "<p>Джеральд Форстер</p>",
+        "subtitle": "<p>Исполнительный советник</p>",
+        "description": "<p>С Toyota рынок Центральной Азии обретает нового лидера. Лидера, которому доверяют миллионы</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/G (0698f03c-d66f-40e1-a2ba-77e30554b36d).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=bXFoEhemAPnhQarC%2BPlJrIKEVQ3%2BVreLhN8iGAo70PU%3D"
+      },
+      {
+        "title": "<p>Никита Баранов</p>",
+        "subtitle": "<p>Заместитель начальника управления по цифровой трансформации</p>",
+        "description": "<p>Я верю в её будущее. Toyota — это не просто машины, это новый стандарт жизни в Центральной Азии</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/N (039482f3-0575-4442-b5a3-e300617548af).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=rNM3qk0iIBNvYqFtKezJsi5IvgOiQZ2cc3fuV6qWixg%3D"
+      },
+      {
+        "title": "<p>Алишер Юлдашев</p>",
+        "subtitle": "<p>Старший специалист по работе с корпоративными клиентами</p>",
+        "description": "<p>Мы не гонимся за количеством продаж ради цифр. Наша философия — продавать не автомобили, а эмоции, уверенность и безопасность. И рост продаж — это лишь естественное следствие правильного подхода к клиенту</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/Alish (4c0d1e32-db51-489a-ad79-c978426d116a).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=PVmqozJOBvxfTkxzRtRiM13M6BVZFqHtKI5CatMRnSI%3D"
+      },
+      {
+        "title": "<p>Энвер Смаилов</p>",
+        "subtitle": "<p>Менеджер отдела маркетинга</p>",
+        "description": "<p>Я работаю здесь, чтобы быть частью команды, которая ясно доносит ценность и укрепляет связь бренда с клиентами.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/Enver (4cbe6b2d-575c-47b5-811a-94d3746f90f6).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=oND7rytfR%2ByOGPKwitCqyAwAhkPgGzlfdolwUIVVLp0%3D"
+      },
+      {
+        "title": "<p>Алла Абдурахманова</p>",
+        "subtitle": "<p>Заместитель начальника управления по работе с персоналом, административно-хозяйственным вопросам и устойчивому развитию</p>",
+        "description": "<p>Я работаю здесь, потому что верю в создание среды, где люди могут развиваться, чувствовать свою ценность и вносить вклад в культуру постоянного совершенствования.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/A2___ (b2f78633-0904-4696-b56d-5d48ef6e0824).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=RSwyDtRKDzhUMIhW1ZcfrXD%2F6tyMwZ7099QHDEkuaJk%3D"
+      },
+      {
+        "title": "<p>Юта Коиваи</p>",
+        "subtitle": "<p>Управляющий Директор управления продаж</p>",
+        "description": "<p>В Toyota мы стремимся создать в Центральной Азии полноценную экосистему и выстроить идеальную систему продаж автомобилей, которая задаст новые стандарты качества и доверия в регионе.</p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/Koiwai (f1455eb4-5f2e-433f-b80f-e1ca182f235e).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=qQkn61WSaifeXbehBIdDWE1W5QV7ftSD4RYa%2FkaYy3M%3D"
+      }
+    ]
+  },
+  "showcase": {
+    "title": "<p>Toyota — <b>это о людях и смысле движения</b></p>",
+    "description": "<p>Наша жизнь — это не только автомобили. Это люди, смыслы и развитие. Если вы разделяете наши ценности — возможно, мы ищем именно вас.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/our-life-e-s (d8779fd7-a10e-416f-9f3c-3da12db7d890).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=v4x6spJfAZyCY03rEJtr05kUqHqIUr32GssV41H3Vvg%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/our-life-e-s-mobile (9b566060-20d0-4e0c-b1c2-f6f50810ed2c).avif?sv=2026-06-06&se=2094-07-30T18%3A24%3A26Z&sr=b&sp=r&sig=d1TpblQL%2F0wDHv%2FSOY7wNxyJtw2BrKjCPev39MU%2FuWs%3D",
+    "ctas": [
+      {
+        "text": "Присоединиться к команде",
+        "url": "/vacancies?#resume-form"
+      },
+      {
+        "text": "Посмотреть ",
+        "url": "https://www.linkedin.com/company/toyota-central-asia/?originalSubdomain=uz"
+      },
+      {
+        "text": "Узнать больше о нашей миссии",
+        "url": "/vacancies?#working-at-toyota"
+      }
+    ]
+  }
+}

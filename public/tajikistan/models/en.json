@@ -1,0 +1,3060 @@
+{
+  "models": [
+    {
+      "slug": "camry",
+      "name": "Camry",
+      "id": "2",
+      "code": "CAMRY",
+      "modelName": "CAMRY",
+      "displayName": "Camry",
+      "category": "Sedan",
+      "categoryDisplayOrder": 1,
+      "displayOrder": 2,
+      "headline": "Camry",
+      "tagline": "Camry",
+      "description": "The Camry offers more than driving pleasure, safety, and technology — it appeals to all five senses and must be seen, felt, and experienced.",
+      "priceDescription": "Explore available Camry versions and their pricing in Tajikistan.",
+      "isNew": true,
+      "icon": [
+        {
+          "Name": "camryy_copy_1_1x (f2f3d3b5-98b9-4797-b97a-9d4b7f43fd05).avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/camryy_copy_1_1x (f2f3d3b5-98b9-4797-b97a-9d4b7f43fd05) (d250e054-e351-4872-beb1-b6b645082f9e).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/camryy_copy_1_1x (f2f3d3b5-98b9-4797-b97a-9d4b7f43fd05) (d250e054-e351-4872-beb1-b6b645082f9e).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=xAj%2B1AK%2BwmAWhNUwjkw%2F6Y5XOaor7RsmUESaBEl%2B%2F0Y%3D",
+          "ContentType": "image/avif",
+          "Size": 21142,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "image": [],
+      "heroImage": [
+        {
+          "Name": "main models camry125364.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/main models camry125364 (e5827e6c-e940-416d-b912-a7975b85f620).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/main models camry125364 (e5827e6c-e940-416d-b912-a7975b85f620).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=BlM6JxoDdAwWwMe63cFe4PBymraNgOi%2FLO%2FEWcK6qHo%3D",
+          "ContentType": "image/avif",
+          "Size": 1153934,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "main models camry125364mob.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/main models camry125364mob (2d2f86a3-a54f-4fee-9985-8f238b027a63).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/main models camry125364mob (2d2f86a3-a54f-4fee-9985-8f238b027a63).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=0J6tlmTUuCfY2CboamBmuLmheTrSo%2BmPHruAX6eceCE%3D",
+          "ContentType": "image/avif",
+          "Size": 101398,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "additionalImages": [
+        {
+          "Name": "xcvbnm2345.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/xcvbnm2345 (da8cd11a-6851-4632-a63b-ad8a9d717a73).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/xcvbnm2345 (da8cd11a-6851-4632-a63b-ad8a9d717a73).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=y5IhYPtYFyxyAoKRPVa0U8XipbeR1YM2crVMZr3zDzk%3D",
+          "ContentType": "image/avif",
+          "Size": 208732,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "2024_toyota_land_cruiser_005_1.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/2024_toyota_land_cruiser_005_1 (cc4b0a5d-de12-4c55-9a4c-421622e55e91).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_toyota_land_cruiser_005_1 (cc4b0a5d-de12-4c55-9a4c-421622e55e91).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=%2BIitCOB%2FY5vlZrrtdYV%2BzQqvzjv%2FsYRyHBUVvP%2FqZ6o%3D",
+          "ContentType": "image/avif",
+          "Size": 59949,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "vdfniuw345.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/vdfniuw345 (7f8a5a73-85b1-4fbe-ab6c-6efcc0d4b537).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/vdfniuw345 (7f8a5a73-85b1-4fbe-ab6c-6efcc0d4b537).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=GoUHyWN6WkhninqbeKsU1ltjPlXEVJkZ0fie%2F66I6dw%3D",
+          "ContentType": "image/avif",
+          "Size": 180158,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3).avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) (0d9f3c91-3537-4f8a-b499-b638897fc82b).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) (0d9f3c91-3537-4f8a-b499-b638897fc82b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=j7G5u5f6voz2PYst7w2f77hDMNYMMHN5UDZf154BlFk%3D",
+          "ContentType": "image/avif",
+          "Size": 284166,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "interior": {
+        "title": "Interior",
+        "description": "The interior of the Camry blends modern elegance, comfort, and advanced technology within a refined and driver-focused cabin. Premium materials, precise craftsmanship, and intuitive controls create a sophisticated yet welcoming atmosphere for both driver and passengers. The spacious layout, enhanced connectivity features, and advanced safety systems ensure a smooth and confident driving experience. Designed for everyday practicality and long-distance comfort alike, the Camry delivers a balanced combination of style, innovation, and reliability on every journey.",
+        "features": [
+          {
+            "title": "Steering Wheel",
+            "description": "Leather-wrapped multifunction steering wheel\nPower tilt and telescopic adjustment\nCruise control\nColor Head-Up Display",
+            "image": [
+              {
+                "Name": "2024_new_camry_executive_bronze_interior_006_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2024_new_camry_executive_bronze_interior_006_1_1x (9eab18a1-4302-4ded-a78b-09fa9e5e21fb).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_new_camry_executive_bronze_interior_006_1_1x (9eab18a1-4302-4ded-a78b-09fa9e5e21fb).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=Kkka1ZaTbzmKCNvoJnB4rCeZAt6F0gZujB%2BipvaNb1c%3D",
+                "ContentType": "image/avif",
+                "Size": 66387,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Digital Cluster",
+            "description": "12.3\" color multifunction TFT display\nActive safety systems information display\nIntegration with CY’19 multimedia system\nClear digital graphics and intuitive layout",
+            "image": [
+              {
+                "Name": "2024_new_camry_executive_bronze_interior_007_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2024_new_camry_executive_bronze_interior_007_1_1x (653c7b28-e647-4ab4-8835-0eee51897479).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_new_camry_executive_bronze_interior_007_1_1x (653c7b28-e647-4ab4-8835-0eee51897479).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=11LlFIAphItk%2FHzQ2dV3thh6TNRHBsz%2BAQ4ELYi9u28%3D",
+                "ContentType": "image/avif",
+                "Size": 22610,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Multimedia System",
+            "description": "12.3\" multimedia display\nApple CarPlay© and Android Auto© support\nPremium JBL audio system (9 speakers)\nRear-view camera with washer",
+            "image": [
+              {
+                "Name": "2024_new_camry_executive_bronze_interior_003_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2024_new_camry_executive_bronze_interior_003_1_1x (e2abaed6-4fe2-4193-a22c-1037faf960f3).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_new_camry_executive_bronze_interior_003_1_1x (e2abaed6-4fe2-4193-a22c-1037faf960f3).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=CxSmonDatTch1yuFHMunxcOI3ihdAuRvxEb6MjBKYWE%3D",
+                "ContentType": "image/avif",
+                "Size": 106445,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Rear Seats",
+            "description": "Heated second-row seats\nRear armrest with cup holders\nAdditional air vents for rear passengers\nPower-adjustable rear seats",
+            "image": [
+              {
+                "Name": "2024_new_camry_executive_bronze_interior_005_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2024_new_camry_executive_bronze_interior_005_1_1x (e25ff108-ef2d-495e-be6f-8a9d4dc2965f).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_new_camry_executive_bronze_interior_005_1_1x (e25ff108-ef2d-495e-be6f-8a9d4dc2965f).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=%2BzG34%2F9c93akt9ngodF4CxOivUNsU2lw6IL0Q1G3KIE%3D",
+                "ContentType": "image/avif",
+                "Size": 31643,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          }
+        ]
+      },
+      "features": [],
+      "variants": [
+        {
+          "slug": "prestige",
+          "name": "PRESTIGE",
+          "id": "10",
+          "modelId": "2",
+          "katashikiId": 9,
+          "sfx": "P2",
+          "variantCode": "AXVA80L-AEZGBW-P2-218-20",
+          "class": "Sedan",
+          "bodyType": "Sedan",
+          "engine": "i4",
+          "engineType": "Gasoline",
+          "cylinders": "4",
+          "lightHeavyType": null,
+          "doors": "4",
+          "fuel": "Petrol, 91 or more",
+          "transmission": "8AT",
+          "tankCap": "60",
+          "side": null,
+          "style": null,
+          "displayName": "PRESTIGE",
+          "headline": "Camry",
+          "tagline": "PRESTIGE",
+          "description": "A higher petrol trim with enhanced comfort, premium touches, and extra features. Ideal for drivers seeking a more refined and sophisticated driving experience, with advanced convenience and safety options. Available in Tajikistan and Turkmenistan.",
+          "displayOrder": 12,
+          "isNew": true,
+          "isAvailableForTestDrive": true,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (3ea474b4-affc-4eb2-a06c-4f08fdc2d532).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (3ea474b4-affc-4eb2-a06c-4f08fdc2d532).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=OPqaEXJyhdE40ap7WuPefU4%2FXwKdQRqgWBvdX57oopM%3D",
+              "ContentType": "image/avif",
+              "Size": 203391,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (6fb9568c-649e-46c7-a52f-30ab19f0d74f).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (6fb9568c-649e-46c7-a52f-30ab19f0d74f).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=Z0lvncf7YzIcZFhQWIZY1kzxWbSLZGbvWChPbi0qb3o%3D",
+              "ContentType": "image/avif",
+              "Size": 117025,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (1006560a-d20d-4769-9ae5-8a4202d43a68).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (1006560a-d20d-4769-9ae5-8a4202d43a68).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=o2FHumwnxrinWKYFabi%2BO8rrXjfoyrvdKgrxoLwdYeo%3D",
+              "ContentType": "image/avif",
+              "Size": 193864,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (e152bd58-7a57-45d8-89e2-47c1c1e49754).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (e152bd58-7a57-45d8-89e2-47c1c1e49754).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=hc9%2FgGqq46UcaE7V0O8PFyfdGFs6b%2Bd%2BtbEn7YAp7KA%3D",
+              "ContentType": "image/avif",
+              "Size": 106137,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (3fcc3b62-de07-4c23-bbbf-fe3ed96de433).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (3fcc3b62-de07-4c23-bbbf-fe3ed96de433).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=mi2pPYJqe%2FZN0XGToo%2FVTCYSMKdQViSmVTr2BzRP5qs%3D",
+              "ContentType": "image/avif",
+              "Size": 191879,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (7920c081-2abc-4448-a4b3-4917d3ea2cb3).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (7920c081-2abc-4448-a4b3-4917d3ea2cb3).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=qz4K3D1NS%2B%2FSgxjM1sWXO8IHbr1o0wSqNOQjzViWSS4%3D",
+              "ContentType": "image/avif",
+              "Size": 146424,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (c0bad1a9-9a89-44ee-a7f7-cc60fce78c62).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (c0bad1a9-9a89-44ee-a7f7-cc60fce78c62).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=IMFUkt0L7FLu87PvAR%2B7UIwxu2JV%2B2o7fiuEj2v%2BBKw%3D",
+              "ContentType": "image/avif",
+              "Size": 201514,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (b6780d91-7d9a-4532-9de9-719fff9ed695).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (b6780d91-7d9a-4532-9de9-719fff9ed695).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=OVxkT3Ocu1kpKWBQO1Q7D6NQlVSpLuXEzfSlYTtixBg%3D",
+              "ContentType": "image/avif",
+              "Size": 107414,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$42.000",
+          "features": "A higher petrol trim with enhanced comfort, premium touches, and extra features. Ideal for drivers seeking a more refined and sophisticated driving experience, with advanced convenience and safety options. Available in Tajikistan and Turkmenistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (3ea474b4-affc-4eb2-a06c-4f08fdc2d532).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=OPqaEXJyhdE40ap7WuPefU4%2FXwKdQRqgWBvdX57oopM%3D",
+          "imageAlt": "Toyota Camry in the PRESTIGE trim",
+          "specs": {
+            "engine": "i4",
+            "engineType": "Gasoline",
+            "cylinders": "4",
+            "transmission": "8AT",
+            "fuel": "Petrol, 91 or more",
+            "fuelTank": "60 L",
+            "doors": "4",
+            "bodyType": "Sedan",
+            "class": "Sedan"
+          }
+        }
+      ],
+      "hero": {
+        "id": "hero",
+        "subtitle": "",
+        "title": "Camry",
+        "description": "The Camry offers more than driving pleasure, safety, and technology — it appeals to all five senses and must be seen, felt, and experienced.",
+        "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/main models camry125364 (e5827e6c-e940-416d-b912-a7975b85f620).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=BlM6JxoDdAwWwMe63cFe4PBymraNgOi%2FLO%2FEWcK6qHo%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/main models camry125364mob (2d2f86a3-a54f-4fee-9985-8f238b027a63).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=0J6tlmTUuCfY2CboamBmuLmheTrSo%2BmPHruAX6eceCE%3D",
+        "imageAlt": "Toyota Camry on the road",
+        "cta": {
+          "action": "url",
+          "text": "Read more",
+          "url": "#specs"
+        }
+      },
+      "formImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) (0d9f3c91-3537-4f8a-b499-b638897fc82b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=j7G5u5f6voz2PYst7w2f77hDMNYMMHN5UDZf154BlFk%3D",
+      "formImageAlt": "Toyota Camry"
+    },
+    {
+      "slug": "camry-hev",
+      "name": "Camry HEV",
+      "id": "14",
+      "code": "CAMRY HEV",
+      "modelName": "CAMRY HEV",
+      "displayName": "Camry HEV",
+      "category": "Sedan",
+      "categoryDisplayOrder": 1,
+      "displayOrder": 3,
+      "headline": "Camry <br/>HEV",
+      "tagline": "Camry HEV",
+      "description": "Meet the Camry HEV. <br/>\nA smart hybrid sedan that blends <br/>\nefficiency, smooth performance, and style.",
+      "priceDescription": "Learn about Toyota Camry HEV pricing and trim options available in Tajikistan.",
+      "isNew": null,
+      "icon": [
+        {
+          "Name": "camryy_copy_1_1x.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/camryy_copy_1_1x (f2f3d3b5-98b9-4797-b97a-9d4b7f43fd05).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/camryy_copy_1_1x (f2f3d3b5-98b9-4797-b97a-9d4b7f43fd05).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=zrY5O7pryr6%2FOK6RPeeUZ7npYJleSLp2PSaDymTyW0c%3D",
+          "ContentType": "image/avif",
+          "Size": 21142,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "image": [],
+      "heroImage": [
+        {
+          "Name": "main models camry_hev.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/main models camry_hev (b7f56e2a-4ead-4720-b6e1-470461aed8a6).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/main models camry_hev (b7f56e2a-4ead-4720-b6e1-470461aed8a6).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=TpTwfGR5Q0%2B6Fj2YUszr9WrxBOatTKE1tKvd9tf47Xw%3D",
+          "ContentType": "image/avif",
+          "Size": 930213,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "main models camry_hev_mob.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/main models camry_hev_mob (02786089-4ae8-48a2-9c5e-e33d2f7ca53c).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/main models camry_hev_mob (02786089-4ae8-48a2-9c5e-e33d2f7ca53c).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=4utq29xU98laM0xA5mPtV4sqMNgrskare9ZKyu7aQic%3D",
+          "ContentType": "image/avif",
+          "Size": 217719,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "additionalImages": [
+        {
+          "Name": "image_1687348489.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/image_1687348489 (6255656a-450d-4dde-bb0f-8addbf309764).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/image_1687348489 (6255656a-450d-4dde-bb0f-8addbf309764).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=t6lV7Btl77qHYtn%2FrOH1yajlaHJe%2BWPtA%2F4WydmkI2g%3D",
+          "ContentType": "image/avif",
+          "Size": 76093,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "22222 (61d30c85-6828-46df-8411-c29864101001) copy.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/22222 (61d30c85-6828-46df-8411-c29864101001) copy (2eb5e6c9-2b5c-4897-8064-c1e104ace676).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/22222 (61d30c85-6828-46df-8411-c29864101001) copy (2eb5e6c9-2b5c-4897-8064-c1e104ace676).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=Tz8iJ5qwcdzeySxI7Z9zZK0LbtFYQkRwesTPDXMPne4%3D",
+          "ContentType": "image/avif",
+          "Size": 61773,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "image_1687348487.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/image_1687348487 (1ed7e3c0-34f1-4fcc-9191-add445d898e2).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/image_1687348487 (1ed7e3c0-34f1-4fcc-9191-add445d898e2).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=Q9daVlmAhOLzq7E0QyOLhQz8%2F%2FhzgrJf65N6wKVZQIQ%3D",
+          "ContentType": "image/avif",
+          "Size": 79626,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "23rw4tq3t4rfawdzeg.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/23rw4tq3t4rfawdzeg (291bef60-c414-43be-8310-42535b48e3a1).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/23rw4tq3t4rfawdzeg (291bef60-c414-43be-8310-42535b48e3a1).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=EtePG0VX3H4Nqu21mgPf9ypkl74R%2Fsy%2F0nlOfTmR5Ok%3D",
+          "ContentType": "image/avif",
+          "Size": 340616,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "interior": {
+        "title": "Interior",
+        "description": "The interior of the Camry HEV combines modern elegance, comfort, and advanced hybrid technology in a refined, driver-focused cabin. Premium materials and intuitive controls create a calm and comfortable space, enhanced by the quiet and smooth performance of the hybrid system. With a spacious layout, smart connectivity features, and advanced safety systems, the Camry HEV ensures a confident and efficient drive—perfect for both daily use and longer journeys.",
+        "features": [
+          {
+            "title": "Steering Wheel",
+            "description": "Leather-wrapped multifunction steering wheel\nPower tilt and telescopic adjustment\nCruise control\nColor Head-Up Display",
+            "image": [
+              {
+                "Name": "2024_new_camry_executive_bronze_interior_006_1_1x (9eab18a1-4302-4ded-a78b-09fa9e5e21fb).avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2024_new_camry_executive_bronze_interior_006_1_1x (9eab18a1-4302-4ded-a78b-09fa9e5e21fb) (c4272f0b-f7ea-435c-94fa-d081fd16c006).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_new_camry_executive_bronze_interior_006_1_1x (9eab18a1-4302-4ded-a78b-09fa9e5e21fb) (c4272f0b-f7ea-435c-94fa-d081fd16c006).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=tU1BYdGHJ6yHdR5ELCyXL4RcHuBAYfElqvyshkzy8CE%3D",
+                "ContentType": "image/avif",
+                "Size": 66387,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Digital Cluster",
+            "description": "12.3\" color multifunction TFT display\nActive safety systems information display\nIntegration with CY’19 multimedia system\nClear digital graphics and intuitive layout",
+            "image": [
+              {
+                "Name": "2024_new_camry_executive_bronze_interior_007_1_1x (653c7b28-e647-4ab4-8835-0eee51897479).avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2024_new_camry_executive_bronze_interior_007_1_1x (653c7b28-e647-4ab4-8835-0eee51897479) (8cf743c1-a415-4275-844d-1464c060a8d9).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_new_camry_executive_bronze_interior_007_1_1x (653c7b28-e647-4ab4-8835-0eee51897479) (8cf743c1-a415-4275-844d-1464c060a8d9).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=N4eYRar5t3FV8occ78jg77yeIv3xR1i2ycXSsyigQnI%3D",
+                "ContentType": "image/avif",
+                "Size": 22610,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Multimedia System",
+            "description": "12.3\" multimedia display\nApple CarPlay© and Android Auto© support\nPremium JBL audio system (9 speakers)\nRear-view camera with washer",
+            "image": [
+              {
+                "Name": "2024_new_camry_executive_bronze_interior_003_1_1x (e2abaed6-4fe2-4193-a22c-1037faf960f3).avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2024_new_camry_executive_bronze_interior_003_1_1x (e2abaed6-4fe2-4193-a22c-1037faf960f3) (3414f1e8-927f-486c-8697-76c55d4958b2).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_new_camry_executive_bronze_interior_003_1_1x (e2abaed6-4fe2-4193-a22c-1037faf960f3) (3414f1e8-927f-486c-8697-76c55d4958b2).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=7dgXIoWAi%2F7BrwtlK%2BW4e6JAE1xdMWmlUzzxP%2BHsfaU%3D",
+                "ContentType": "image/avif",
+                "Size": 106445,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Rear Seats",
+            "description": "Heated second-row seats\nRear armrest with cup holders\nAdditional air vents for rear passengers\nPower-adjustable rear seats",
+            "image": [
+              {
+                "Name": "2024_new_camry_executive_bronze_interior_005_1_1x (e25ff108-ef2d-495e-be6f-8a9d4dc2965f).avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2024_new_camry_executive_bronze_interior_005_1_1x (e25ff108-ef2d-495e-be6f-8a9d4dc2965f) (2d9b179a-86c6-43b4-9367-222b9f45f7b1).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_new_camry_executive_bronze_interior_005_1_1x (e25ff108-ef2d-495e-be6f-8a9d4dc2965f) (2d9b179a-86c6-43b4-9367-222b9f45f7b1).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=HZ%2B6QyQ8p%2B0M%2BGOkMK2XkAmYlBqy4givW0J4nKO45rQ%3D",
+                "ContentType": "image/avif",
+                "Size": 31643,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          }
+        ]
+      },
+      "features": [],
+      "variants": [
+        {
+          "slug": "elegance-hev",
+          "name": "ELEGANCE HEV",
+          "id": "11",
+          "modelId": "14",
+          "katashikiId": 11,
+          "sfx": "H0",
+          "variantCode": "AXVH80L-AEXGBW-H0-218-20",
+          "class": "Sedan",
+          "bodyType": "Sedan",
+          "engine": "i4",
+          "engineType": "Hybrid",
+          "cylinders": "4",
+          "lightHeavyType": null,
+          "doors": "4",
+          "fuel": "Hybrid",
+          "transmission": "CVT",
+          "tankCap": "50",
+          "side": null,
+          "style": null,
+          "displayName": "ELEGANCE HEV",
+          "headline": "Camry",
+          "tagline": "ELEGANCE HEV",
+          "description": "The hybrid version of Elegance, focusing on efficiency, smooth driving, and reduced fuel consumption. Maintains the core comfort and safety features while offering the benefits of hybrid technology for a quieter, eco-friendly ride. Available in Tajikistan and Turkmenistan.",
+          "displayOrder": null,
+          "isNew": true,
+          "isAvailableForTestDrive": true,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (efe4680c-dbf7-472a-a8b4-cf1b3fbe1bbe).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (efe4680c-dbf7-472a-a8b4-cf1b3fbe1bbe).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=TBCYMCsusxKACDM3A9AC7ziJ942E5WqmItX%2BHmQf6H4%3D",
+              "ContentType": "image/avif",
+              "Size": 209657,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (f2b1ea74-1ed5-4e69-a50a-f85caa5de8e5).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (f2b1ea74-1ed5-4e69-a50a-f85caa5de8e5).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=PbAfIqQkl%2BF7nynMuIZTlTktznBvA6KoxkiYmBrChQg%3D",
+              "ContentType": "image/avif",
+              "Size": 69293,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (188b4f45-f84c-4619-ab0b-d2cc50fd2fef).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (188b4f45-f84c-4619-ab0b-d2cc50fd2fef).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=eiYSy55M%2Fpr66AviHffRPs4yEkJIgHbJZqF6gIJ59z0%3D",
+              "ContentType": "image/avif",
+              "Size": 207907,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (eda51e1b-aef2-4199-8c6b-619bbbbd4e40).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (eda51e1b-aef2-4199-8c6b-619bbbbd4e40).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=WLXT8mXoMQQOaWHcetH5nzix%2BMcAUwJm2RFlbwAW6gY%3D",
+              "ContentType": "image/avif",
+              "Size": 69593,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (95a1213a-0a0b-4805-a2ea-fe97e6448cb8).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (95a1213a-0a0b-4805-a2ea-fe97e6448cb8).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=uVg7SrGtdLWqDB4R1LLBB%2FI6QqIZ5VobYC79qGqSLNM%3D",
+              "ContentType": "image/avif",
+              "Size": 78212,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (eee3b96e-e455-4fc7-bdfc-034ee7131736).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (eee3b96e-e455-4fc7-bdfc-034ee7131736).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=bJFwajGXgaX09xRShlY4QGkORI2%2FIn%2FE60TfVI3SVYE%3D",
+              "ContentType": "image/avif",
+              "Size": 58479,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7 (dcd668f5-cc32-4e7f-a0e2-173c9eccba25) copy.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (dcd668f5-cc32-4e7f-a0e2-173c9eccba25) copy (0702180a-c742-485a-9123-4e1f6b1f73b0).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (dcd668f5-cc32-4e7f-a0e2-173c9eccba25) copy (0702180a-c742-485a-9123-4e1f6b1f73b0).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=5Ct%2FDk3EyxXIR2NB6G5l1F9GVZ%2BGSD7CinmbbircpqY%3D",
+              "ContentType": "image/avif",
+              "Size": 102440,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (51cb17f5-538d-49a2-a5ec-8cbca4fc8e62).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (51cb17f5-538d-49a2-a5ec-8cbca4fc8e62).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=yMI3VVZJseTul3KBibN61bmPMbVHiVT0zC8f3tXZ%2FzY%3D",
+              "ContentType": "image/avif",
+              "Size": 79276,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$46.000",
+          "features": "The hybrid version of Elegance, focusing on efficiency, smooth driving, and reduced fuel consumption. Maintains the core comfort and safety features while offering the benefits of hybrid technology for a quieter, eco-friendly ride. Available in Tajikistan and Turkmenistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (efe4680c-dbf7-472a-a8b4-cf1b3fbe1bbe).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=TBCYMCsusxKACDM3A9AC7ziJ942E5WqmItX%2BHmQf6H4%3D",
+          "imageAlt": "Toyota Camry HEV in the ELEGANCE HEV trim",
+          "specs": {
+            "engine": "i4",
+            "engineType": "Hybrid",
+            "cylinders": "4",
+            "transmission": "CVT",
+            "fuel": "Hybrid",
+            "fuelTank": "50 L",
+            "doors": "4",
+            "bodyType": "Sedan",
+            "class": "Sedan"
+          }
+        },
+        {
+          "slug": "prestige-hev",
+          "name": "PRESTIGE HEV",
+          "id": "12",
+          "modelId": "14",
+          "katashikiId": 2,
+          "sfx": "H1",
+          "variantCode": "AXVH80L-AEXGBV-H1-218-20",
+          "class": "Sedan",
+          "bodyType": "Sedan",
+          "engine": "i4",
+          "engineType": "Hybrid",
+          "cylinders": "4",
+          "lightHeavyType": null,
+          "doors": "4",
+          "fuel": "Hybrid",
+          "transmission": "CVT",
+          "tankCap": "50",
+          "side": null,
+          "style": null,
+          "displayName": "PRESTIGE HEV",
+          "headline": "Camry",
+          "tagline": "PRESTIGE HEV",
+          "description": "The top hybrid trim in the lineup, combining maximum comfort, advanced technology, and premium features. Offers an efficient hybrid system from Toyota, delivering smooth, quiet, and economical performance while elevating the driving experience to a more luxurious level. Available in Uzbekistan, Tajikistan, and Turkmenistan.",
+          "displayOrder": null,
+          "isNew": true,
+          "isAvailableForTestDrive": true,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (c11154f8-8518-404c-9558-f5a55891c10a).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (c11154f8-8518-404c-9558-f5a55891c10a).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=XpDtctJKHPJ4%2FPvelakhsLkD3xRqt25M23amTJYS3DQ%3D",
+              "ContentType": "image/avif",
+              "Size": 209657,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (4b011397-026a-421a-91ab-a9260a7844e1).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (4b011397-026a-421a-91ab-a9260a7844e1).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=1zu%2B5M6ppSLcXB8vy%2FUks3vGrmjEV3hwML8Uj2Zf3Xc%3D",
+              "ContentType": "image/avif",
+              "Size": 69293,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (c8e3fc8b-29d9-45f5-92e5-2a7934e57246).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (c8e3fc8b-29d9-45f5-92e5-2a7934e57246).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=4UP%2BzcM7N3TCT56tBM3GxZOAoaCNblzuxzWG7ghsjAk%3D",
+              "ContentType": "image/avif",
+              "Size": 207907,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (94610278-fe74-400e-adc5-3c894ba3a94b).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (94610278-fe74-400e-adc5-3c894ba3a94b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=bc1lQmtU5%2FA0ixk9sMRbwTOxrjHnu767Ar7p%2BxR%2FPBw%3D",
+              "ContentType": "image/avif",
+              "Size": 69593,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (6a6cc513-3328-4a81-a10e-cb81e94f0cde).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (6a6cc513-3328-4a81-a10e-cb81e94f0cde).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=lJ9MtKE%2FOTfIL6T3qY9bnZ3bqi3ZrUwDMmR9vrHnq5Q%3D",
+              "ContentType": "image/avif",
+              "Size": 78212,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (df607caf-7cd0-4cd3-9525-4ce54b63632f).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (df607caf-7cd0-4cd3-9525-4ce54b63632f).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=HUYED4JoOEVlZZG9L1BmsBmC0RvWOwpSp7Xy9xI2FDw%3D",
+              "ContentType": "image/avif",
+              "Size": 58479,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7 (dcd668f5-cc32-4e7f-a0e2-173c9eccba25) copy.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (dcd668f5-cc32-4e7f-a0e2-173c9eccba25) copy (c67eb255-3352-4dd5-8eb8-bfa8eaa492c5).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (dcd668f5-cc32-4e7f-a0e2-173c9eccba25) copy (c67eb255-3352-4dd5-8eb8-bfa8eaa492c5).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=B2QfDaFC3nb%2B3CSvnn8BVx0Z6S8aWB3WtZAQKM%2Fl%2F1c%3D",
+              "ContentType": "image/avif",
+              "Size": 102440,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (d8b40647-2789-48b7-a537-adc8f82fa707).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (d8b40647-2789-48b7-a537-adc8f82fa707).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=IJcjjjcRoxMwz0d4YQ%2B0RRYK%2BaPXMtx0iPplXq0L%2B5M%3D",
+              "ContentType": "image/avif",
+              "Size": 79276,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$51.000",
+          "features": "The top hybrid trim in the lineup, combining maximum comfort, advanced technology, and premium features. Offers an efficient hybrid system from Toyota, delivering smooth, quiet, and economical performance while elevating the driving experience to a more luxurious level. Available in Uzbekistan, Tajikistan, and Turkmenistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (c11154f8-8518-404c-9558-f5a55891c10a).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=XpDtctJKHPJ4%2FPvelakhsLkD3xRqt25M23amTJYS3DQ%3D",
+          "imageAlt": "Toyota Camry HEV in the PRESTIGE HEV trim",
+          "specs": {
+            "engine": "i4",
+            "engineType": "Hybrid",
+            "cylinders": "4",
+            "transmission": "CVT",
+            "fuel": "Hybrid",
+            "fuelTank": "50 L",
+            "doors": "4",
+            "bodyType": "Sedan",
+            "class": "Sedan"
+          }
+        }
+      ],
+      "hero": {
+        "id": "hero",
+        "subtitle": "",
+        "title": "Camry <br/>HEV",
+        "description": "Meet the Camry HEV. <br/>\nA smart hybrid sedan that blends <br/>\nefficiency, smooth performance, and style.",
+        "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/main models camry_hev (b7f56e2a-4ead-4720-b6e1-470461aed8a6).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=TpTwfGR5Q0%2B6Fj2YUszr9WrxBOatTKE1tKvd9tf47Xw%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/main models camry_hev_mob (02786089-4ae8-48a2-9c5e-e33d2f7ca53c).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=4utq29xU98laM0xA5mPtV4sqMNgrskare9ZKyu7aQic%3D",
+        "imageAlt": "Toyota Camry HEV on the road",
+        "cta": {
+          "action": "url",
+          "text": "Read more",
+          "url": "#specs"
+        }
+      },
+      "formImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/23rw4tq3t4rfawdzeg (291bef60-c414-43be-8310-42535b48e3a1).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=EtePG0VX3H4Nqu21mgPf9ypkl74R%2Fsy%2F0nlOfTmR5Ok%3D",
+      "formImageAlt": "Toyota Camry HEV"
+    },
+    {
+      "slug": "prado",
+      "name": "Land Cruiser Prado",
+      "id": "3",
+      "code": "L.CRUISER PRADO",
+      "modelName": "L.CRUISER PRADO",
+      "displayName": "Land Cruiser Prado",
+      "category": "SUV",
+      "categoryDisplayOrder": 2,
+      "displayOrder": 3,
+      "headline": "Land Cruiser <br/>Prado",
+      "tagline": "Land Cruiser Prado",
+      "description": "Toyota Land Cruiser Prado is the evolution of an icon. <br/>It blends retro aesthetics, advanced technology, and legendary reliability.",
+      "priceDescription": "Check Toyota Land Cruiser Prado prices and trim options in Tajikistan.",
+      "isNew": null,
+      "icon": [
+        {
+          "Name": "tyt_lc250prado_website_variantimage_2773x1548px_03_copy_1_1x.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/tyt_lc250prado_website_variantimage_2773x1548px_03_copy_1_1x (ee305adc-faac-4b0a-9e43-3c0a92fbdf00).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/tyt_lc250prado_website_variantimage_2773x1548px_03_copy_1_1x (ee305adc-faac-4b0a-9e43-3c0a92fbdf00).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=78W6kt4TdcxyEX19RF57HZ3NtBf4x97jOoeQyYXawZ0%3D",
+          "ContentType": "image/avif",
+          "Size": 22691,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "image": [],
+      "heroImage": [
+        {
+          "Name": "_250_2_1x (5a5d3eec-2c91-4247-86d3-f2bddd63d13e).avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/_250_2_1x (5a5d3eec-2c91-4247-86d3-f2bddd63d13e) (4318dd43-64e2-4288-b86f-9d1df938c02d).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/_250_2_1x (5a5d3eec-2c91-4247-86d3-f2bddd63d13e) (4318dd43-64e2-4288-b86f-9d1df938c02d).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=LWcBgTU923FV%2BkDPhC%2FfNJrV3%2Bcq2MrE6pLpTfiE%2FOI%3D",
+          "ContentType": "image/avif",
+          "Size": 1626510,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "prado_copy2_1_1x.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/prado_copy2_1_1x (997948c5-1a37-46a0-a52f-fceea8248d7f).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/prado_copy2_1_1x (997948c5-1a37-46a0-a52f-fceea8248d7f).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=djLMMvQTog5LnMQFwEzfSekNKBGbAO5OdUicGnsWbs8%3D",
+          "ContentType": "image/avif",
+          "Size": 199108,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "additionalImages": [
+        {
+          "Name": "3121341.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/3121341 (289bb61d-226a-46b8-b6e1-1463f96d010c).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3121341 (289bb61d-226a-46b8-b6e1-1463f96d010c).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=1cv8%2FQwGbahWnpR8L4NqqJfsAFBMN4nEnKDHP5RZN5w%3D",
+          "ContentType": "image/avif",
+          "Size": 362267,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "2024_toyota_land_cruiser_002_1_1x (28b2843b-4400-43cb-b119-3a0f8cf1a675).avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/2024_toyota_land_cruiser_002_1_1x (28b2843b-4400-43cb-b119-3a0f8cf1a675) (6111c7df-aeb9-4f0c-aa89-a815f6aafcb6).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2024_toyota_land_cruiser_002_1_1x (28b2843b-4400-43cb-b119-3a0f8cf1a675) (6111c7df-aeb9-4f0c-aa89-a815f6aafcb6).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=0KHzKuqlwfdMyCvmSuOf4c%2FcyGTcar7wVo%2BmyQhK4bw%3D",
+          "ContentType": "image/avif",
+          "Size": 302612,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "23t453w4tsgxse4wd.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/23t453w4tsgxse4wd (fa68ff91-9ae8-4508-be20-19dbcbc30241).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/23t453w4tsgxse4wd (fa68ff91-9ae8-4508-be20-19dbcbc30241).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=JWVU2MkuZQv75ZtGuCFAFmqLV99%2FpRHjMjrG7rbldf0%3D",
+          "ContentType": "image/avif",
+          "Size": 383464,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) copy.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) copy (f7ad60f7-8ae8-4eba-b9ed-3b8c92396321).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) copy (f7ad60f7-8ae8-4eba-b9ed-3b8c92396321).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=wttnjlcqALggTztO3gCJulQx3E5BnfmkRIT7nDd4SKE%3D",
+          "ContentType": "image/avif",
+          "Size": 967905,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "2.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/2 (55def010-e7c1-4415-856e-bfe4ed21e5ad).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (55def010-e7c1-4415-856e-bfe4ed21e5ad).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=Zg4GCOQzF9NarcwlSVYKNEEwpymp9LKuUKKuEyUzVCY%3D",
+          "ContentType": "image/avif",
+          "Size": 446998,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "123456 sadfgh.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/123456 sadfgh (f68b55c0-2789-4014-a143-66c020fa950d).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/123456 sadfgh (f68b55c0-2789-4014-a143-66c020fa950d).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=ctqAom8jrp6Ugl0FgrWICl38HyNPUE9BB47eLnTI6%2Fs%3D",
+          "ContentType": "image/avif",
+          "Size": 379531,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "interior": {
+        "title": "Interior",
+        "description": "The interior of the Toyota Land Cruiser Prado combines modern design, practicality, and true off-road functionality, while offering the level of comfort and technology expected from today’s premium SUVs. The cabin is thoughtfully engineered to provide convenience and comfort for both daily driving and long-distance journeys. Compared to previous generations, the atmosphere feels more contemporary and technologically advanced, with generous space, well-considered ergonomics, and high-quality materials that create a strong sense of durability, reliability, and everyday practicality.",
+        "features": [
+          {
+            "title": "Driver’s Area",
+            "description": "Multifunction steering wheel\nTilt and telescopic steering column adjustment\nCombination meter with TFT display and color Head-up Display\nMultimedia system with 9.0\" or 12.3\" display",
+            "image": [
+              {
+                "Name": "landcruiser_01_19_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/landcruiser_01_19_1_1x (9d3f8b2a-189a-4b76-af72-73b3b8dc59cf).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/landcruiser_01_19_1_1x (9d3f8b2a-189a-4b76-af72-73b3b8dc59cf).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=dLbd%2FYJpxIJXGmNe7qvbZFFB4DLYXqWs3MBQ3wV2IJE%3D",
+                "ContentType": "image/avif",
+                "Size": 61807,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Climate Control",
+            "description": "3-zone automatic air conditioning\nPhysical control buttons for key functions\nSmart Entry & Push Start system\nGlove box with key and illumination",
+            "image": [
+              {
+                "Name": "landcruiser_01_21_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/landcruiser_01_21_1_1x (0f0d4429-62e2-4a40-9792-8ba5dfdaebf6).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/landcruiser_01_21_1_1x (0f0d4429-62e2-4a40-9792-8ba5dfdaebf6).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=RRndXN4DXV4aUHhPMMHRrM5Pdqf3RroZUl6YQTDu%2Boc%3D",
+                "ContentType": "image/avif",
+                "Size": 68997,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Center Console",
+            "description": "Leather gear shift knob\nWireless charger\nOff-road assist systems including Crawl Control and Multi-Terrain Select\n12V power outlet for front passengers",
+            "image": [
+              {
+                "Name": "landcruiser_01_23_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/landcruiser_01_23_1_1x (bfb564f9-3c5e-43dc-840c-6cc143643105).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/landcruiser_01_23_1_1x (bfb564f9-3c5e-43dc-840c-6cc143643105).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=i1XfiimRqPvRRbuZsoKJuQMdSPiHDyfYhbDCK5lZ2kQ%3D",
+                "ContentType": "image/avif",
+                "Size": 79696,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Rear Seats",
+            "description": "60:40 split-folding second row seats\n50:50 split-folding third row seats\nSeat heating and ventilation\nArmrests with cup holders",
+            "image": [
+              {
+                "Name": "landcruiser_01_24_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/landcruiser_01_24_1_1x (086f6652-6eef-4c30-92f8-ddf89fdecfdc).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/landcruiser_01_24_1_1x (086f6652-6eef-4c30-92f8-ddf89fdecfdc).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=gI9%2Fp1TszP0RZvke5cJgyIfWNyybbiJtkVmRDfXoMX4%3D",
+                "ContentType": "image/avif",
+                "Size": 25891,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          }
+        ]
+      },
+      "features": [],
+      "variants": [
+        {
+          "slug": "advance",
+          "name": "ADVANCE",
+          "id": "16",
+          "modelId": "3",
+          "katashikiId": 17,
+          "sfx": "A0",
+          "variantCode": "TJA250L-GNZAZX-A0-218-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "i4",
+          "engineType": "Gasoline",
+          "cylinders": "4",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "8AT",
+          "tankCap": "110",
+          "side": null,
+          "style": null,
+          "displayName": "ADVANCE",
+          "headline": "LC Prado",
+          "tagline": "ADVANCE",
+          "description": "Toyota Land Cruiser Prado Advance adds a panoramic view monitor, power tailgate, larger multimedia display, and rear differential lock. Enhanced terrain modes and upgraded technology make it more versatile for both city and off-road driving.",
+          "displayOrder": null,
+          "isNew": null,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (5686de9c-0595-40cf-bbc8-ab9bbd98bcf8).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (5686de9c-0595-40cf-bbc8-ab9bbd98bcf8).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=c2ICG7%2FwcZ2q6TgZmdpN7Eh6PzU02kWVhIZaK9W%2Fg%2BI%3D",
+              "ContentType": "image/avif",
+              "Size": 178102,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (7be23356-fab8-47ab-9f8b-80e4bf8a3c8a).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (7be23356-fab8-47ab-9f8b-80e4bf8a3c8a).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=FCwqtwFxmc4bC7SknInPLdmP0caJ3T2xZPEcSETfYow%3D",
+              "ContentType": "image/avif",
+              "Size": 66997,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (79b891ae-85de-41da-823c-126d27268524).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (79b891ae-85de-41da-823c-126d27268524).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=juKuNsLLbb4enpQTl8N2IfHD2AKiz4qvlSRZc%2FIbKz4%3D",
+              "ContentType": "image/avif",
+              "Size": 92365,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (988f13ea-aebe-4e0c-8074-39fe3a600716).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (988f13ea-aebe-4e0c-8074-39fe3a600716).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=yFa4p8teve7B3QnUW6v9Q5kL9IzcxbzGd%2FL25XDUCC4%3D",
+              "ContentType": "image/avif",
+              "Size": 71826,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (f9f5b59c-3b27-4341-9166-3bde1b41cd9d).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (f9f5b59c-3b27-4341-9166-3bde1b41cd9d).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=vIyp9OgaSBlrtoR6Abm8IaOpGtkl8eRnYQlPm%2BJ4Pmw%3D",
+              "ContentType": "image/avif",
+              "Size": 90659,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (9a5c88bb-0006-4420-810e-9f7a005d79ff).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (9a5c88bb-0006-4420-810e-9f7a005d79ff).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=27JkUBfK4FVaUH4d%2B9qANLKDGrCWvTIrHtrKzBulS9c%3D",
+              "ContentType": "image/avif",
+              "Size": 144525,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (d5128fe1-b2a5-4b30-a1b8-6461b68f6196).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (d5128fe1-b2a5-4b30-a1b8-6461b68f6196).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=GU9svOzXbLG9hxNF1OzOm7%2BZVZLVGi%2FxxwamKcatc%2Fs%3D",
+              "ContentType": "image/avif",
+              "Size": 165119,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (f6f38df6-0a02-4791-bb34-f58de264791c).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (f6f38df6-0a02-4791-bb34-f58de264791c).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=9ompLF9q2qYNq3OrK2D9Hw4WMdxzHc6ZVc7qFZpSvnA%3D",
+              "ContentType": "image/avif",
+              "Size": 155915,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$88.000",
+          "features": "Toyota Land Cruiser Prado Advance adds a panoramic view monitor, power tailgate, larger multimedia display, and rear differential lock. Enhanced terrain modes and upgraded technology make it more versatile for both city and off-road driving.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (5686de9c-0595-40cf-bbc8-ab9bbd98bcf8).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=c2ICG7%2FwcZ2q6TgZmdpN7Eh6PzU02kWVhIZaK9W%2Fg%2BI%3D",
+          "imageAlt": "Toyota Land Cruiser Prado in the ADVANCE trim",
+          "specs": {
+            "engine": "i4",
+            "engineType": "Gasoline",
+            "cylinders": "4",
+            "transmission": "8AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        },
+        {
+          "slug": "comfort",
+          "name": "COMFORT",
+          "id": "13",
+          "modelId": "3",
+          "katashikiId": 16,
+          "sfx": "R0",
+          "variantCode": "TJA250L-GNZRZX-R0-218-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "i4",
+          "engineType": "Gasoline",
+          "cylinders": "4",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "8AT",
+          "tankCap": "110",
+          "side": null,
+          "style": null,
+          "displayName": "COMFORT",
+          "headline": "LC Prado",
+          "tagline": "COMFORT",
+          "description": "Toyota Land Cruiser Prado Comfort is a 7-seat SUV with full-time four-wheel drive, 205 mm ground clearance, LED lighting, 18-inch alloy wheels, and a multimedia system with rear-view camera. It delivers essential off-road capability and everyday practicality in a well-balanced configuration.",
+          "displayOrder": null,
+          "isNew": null,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (6fe130bf-985b-49d8-9227-5350d2ee8855).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (6fe130bf-985b-49d8-9227-5350d2ee8855).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=QYo50zAdyW1MHhoDcxhgBdQct2kReEsJNK0BACVFiS0%3D",
+              "ContentType": "image/avif",
+              "Size": 207206,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (de37eb7b-e3a2-4060-9c89-518047871bb5).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (de37eb7b-e3a2-4060-9c89-518047871bb5).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=XoBl4xhozJ7vneWdczN2HjR3ttLqiVcPQiBbNQCrGug%3D",
+              "ContentType": "image/avif",
+              "Size": 212821,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (fa60512b-fe72-44cc-bba9-980770ac6791).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (fa60512b-fe72-44cc-bba9-980770ac6791).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=d%2FnEctsRdSPzAPVxllhWcZF9gzywcf%2FJ9fvk9ogiBpI%3D",
+              "ContentType": "image/avif",
+              "Size": 207996,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (7ec7c248-6903-44d6-889d-52da5c1432e3).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (7ec7c248-6903-44d6-889d-52da5c1432e3).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=qw7wMr%2Bzp3B1aE93WM%2BKjVto90ERV5V37DdmXuqaSxc%3D",
+              "ContentType": "image/avif",
+              "Size": 184306,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (650848ce-e26d-4317-becc-bfebdc15f34a).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (650848ce-e26d-4317-becc-bfebdc15f34a).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=uZcYYeVi%2BJbP2Pe3FYlLciVzIskPwlm%2Byh%2BLKuWy6RU%3D",
+              "ContentType": "image/avif",
+              "Size": 206582,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (869dbdea-5c27-423a-8ecf-8d226427630b).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (869dbdea-5c27-423a-8ecf-8d226427630b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=UVex1rCZ9PTVo1CHb%2BiIrrQJsuxwG0y7hSvaTljZddI%3D",
+              "ContentType": "image/avif",
+              "Size": 177081,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (06c9e4c8-bd99-4b09-ba56-e646e5c6acc8).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (06c9e4c8-bd99-4b09-ba56-e646e5c6acc8).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=B5W9Y0LACf3S5rQHg0h3C8GNxbWItOzx7saou8a5d%2Bo%3D",
+              "ContentType": "image/avif",
+              "Size": 164761,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (08f59f9d-b06f-4ace-b0f6-6ae5a37a88ea).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (08f59f9d-b06f-4ace-b0f6-6ae5a37a88ea).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=0wWwJ5b%2FG%2FjanBSsPoIQERqcu2sKNcbQMPaDh8iddtU%3D",
+              "ContentType": "image/avif",
+              "Size": 186024,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$82.000",
+          "features": "Toyota Land Cruiser Prado Comfort is a 7-seat SUV with full-time four-wheel drive, 205 mm ground clearance, LED lighting, 18-inch alloy wheels, and a multimedia system with rear-view camera. It delivers essential off-road capability and everyday practicality in a well-balanced configuration.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (6fe130bf-985b-49d8-9227-5350d2ee8855).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=QYo50zAdyW1MHhoDcxhgBdQct2kReEsJNK0BACVFiS0%3D",
+          "imageAlt": "Toyota Land Cruiser Prado in the COMFORT trim",
+          "specs": {
+            "engine": "i4",
+            "engineType": "Gasoline",
+            "cylinders": "4",
+            "transmission": "8AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        },
+        {
+          "slug": "prestige",
+          "name": "PRESTIGE",
+          "id": "18",
+          "modelId": "3",
+          "katashikiId": 17,
+          "sfx": "D3",
+          "variantCode": "TJA250L-GNZAZX-D3-218-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "i4",
+          "engineType": "Gasoline",
+          "cylinders": "4",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "8AT",
+          "tankCap": "110",
+          "side": null,
+          "style": null,
+          "displayName": "PRESTIGE",
+          "headline": "LC Prado",
+          "tagline": "PRESTIGE",
+          "description": "Toyota Land Cruiser Prado Prestige stands out with 215 mm ground clearance, 20-inch wheels, advanced LED headlamps, and an under-vehicle terrain view system. It combines a stronger visual presence with expanded off-road technologies.",
+          "displayOrder": null,
+          "isNew": null,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (ca1960c4-22f9-46bb-942c-084048572b56).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (ca1960c4-22f9-46bb-942c-084048572b56).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=IjlbPvyHgLO1zUYDKGKmP7wpGG%2FFy5zRMZQfBsrZncM%3D",
+              "ContentType": "image/avif",
+              "Size": 184496,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (9d6feee3-c6d1-4ef9-9d23-f27127063c20).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (9d6feee3-c6d1-4ef9-9d23-f27127063c20).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=%2FHhWwaX9y%2F9wXrWdioli2XJiN2iArAxmsuFWIkBtMms%3D",
+              "ContentType": "image/avif",
+              "Size": 66997,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (fa1b482c-cfa2-4ae5-8042-a234c9f065fb).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (fa1b482c-cfa2-4ae5-8042-a234c9f065fb).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=GlSkULyZKXTk9p0q9MMA5mzU%2BfHeXJX%2FSY4JHiWVeGs%3D",
+              "ContentType": "image/avif",
+              "Size": 98055,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (1cb32cbc-316b-4fa2-8e74-202e9c741a5d).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (1cb32cbc-316b-4fa2-8e74-202e9c741a5d).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=MeYsCl%2Fo5g4TsY6VeUfTbJ6RiIO6UyZPfy%2BFTGc0rTQ%3D",
+              "ContentType": "image/avif",
+              "Size": 76901,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (073d4de5-9e47-493d-8e23-4b60f1dae2f4).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (073d4de5-9e47-493d-8e23-4b60f1dae2f4).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=vYKLW05snUsuiwY3JajGvyQS61ti0yg10dUwRzbq%2Fj8%3D",
+              "ContentType": "image/avif",
+              "Size": 93998,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (24d610f3-d1a8-4631-95ee-7a1e243ae83b).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (24d610f3-d1a8-4631-95ee-7a1e243ae83b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=CiPxTeG2bJ94o8sp0jtWVYTdDLZUm3uU0wMMYYfD5tE%3D",
+              "ContentType": "image/avif",
+              "Size": 144525,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (2210b80d-4ec6-4ce6-89af-7b83a03654f1).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (2210b80d-4ec6-4ce6-89af-7b83a03654f1).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=o54Pc5hriC%2FPqjDI9nAkry4ql%2BvmHBiHnkzyOln8L%2Bs%3D",
+              "ContentType": "image/avif",
+              "Size": 168106,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (a4c5376f-5710-4000-99f1-026bbfd3e9bb).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (a4c5376f-5710-4000-99f1-026bbfd3e9bb).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=Nb0DC8PaZIDZoarhcl7nntIP4c2ZdP%2FZ6tWyG8c73Wk%3D",
+              "ContentType": "image/avif",
+              "Size": 164401,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$99.000",
+          "features": "Toyota Land Cruiser Prado Prestige stands out with 215 mm ground clearance, 20-inch wheels, advanced LED headlamps, and an under-vehicle terrain view system. It combines a stronger visual presence with expanded off-road technologies.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (ca1960c4-22f9-46bb-942c-084048572b56).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=IjlbPvyHgLO1zUYDKGKmP7wpGG%2FFy5zRMZQfBsrZncM%3D",
+          "imageAlt": "Toyota Land Cruiser Prado in the PRESTIGE trim",
+          "specs": {
+            "engine": "i4",
+            "engineType": "Gasoline",
+            "cylinders": "4",
+            "transmission": "8AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        },
+        {
+          "slug": "luxury",
+          "name": "LUXURY",
+          "id": "19",
+          "modelId": "3",
+          "katashikiId": 18,
+          "sfx": "L1",
+          "variantCode": "TJA250L-GNZLZX-L1-089-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "i4",
+          "engineType": "Gasoline",
+          "cylinders": "4",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "8AT",
+          "tankCap": "110",
+          "side": null,
+          "style": null,
+          "displayName": "LUXURY",
+          "headline": "LC Prado",
+          "tagline": "LUXURY",
+          "description": "Toyota Land Cruiser Prado Luxury is the top-grade version featuring a panoramic roof, hands-free power tailgate, black exterior accents, and the most comprehensive off-road assistance systems. It offers the highest level of technology and refinement in the lineup.",
+          "displayOrder": null,
+          "isNew": true,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (582fb845-3e8a-4ff2-84ae-57568926734e).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (582fb845-3e8a-4ff2-84ae-57568926734e).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=qWmunBfxTvfYSxjEYlydQt3XRXa%2BGvleoDq2%2FvchyTU%3D",
+              "ContentType": "image/avif",
+              "Size": 91795,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (6a31541a-2e02-45b8-9383-87cc9c2d0feb).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (6a31541a-2e02-45b8-9383-87cc9c2d0feb).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=yMSz06lFg9Yoswkpf%2FU5frUaN9ptWAmcgTA16S6OSlY%3D",
+              "ContentType": "image/avif",
+              "Size": 59934,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (c695380d-ba95-4a6e-bd4b-8e935700be34).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (c695380d-ba95-4a6e-bd4b-8e935700be34).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=gief4Wp1%2B6G4yJ0RwWJMWGrLNikwCoIYIMSwhxrO5HE%3D",
+              "ContentType": "image/avif",
+              "Size": 89395,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (13536a9a-1a06-47c9-9983-2705b4841e3d).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (13536a9a-1a06-47c9-9983-2705b4841e3d).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=elIrEXBp0MKihDni0XozXQLlKYZCFka8adj8b5dGmzU%3D",
+              "ContentType": "image/avif",
+              "Size": 69226,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (c7ba11e4-203d-4051-b7b3-564bafc173b2).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (c7ba11e4-203d-4051-b7b3-564bafc173b2).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=WlcXq0xSJTR4ZVkmutE5hr7wGptPYjlmMcE4eTvk7x0%3D",
+              "ContentType": "image/avif",
+              "Size": 79549,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (e9bd1e39-74a8-4601-be57-6c029c07bae4).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (e9bd1e39-74a8-4601-be57-6c029c07bae4).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=F1gA1xUvd6N7w%2FRml4GhgscW4amoiyBgbIzEoA0lUhY%3D",
+              "ContentType": "image/avif",
+              "Size": 53471,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (e55d6615-7f85-41dc-bea5-26d4846c9173).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (e55d6615-7f85-41dc-bea5-26d4846c9173).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=85%2BnKVn%2BTDpN4ILal5usBksqgj1jTyztSHkaGsHHFso%3D",
+              "ContentType": "image/avif",
+              "Size": 78489,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (2e475d7d-6733-418a-8967-13cb7e3c468b).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (2e475d7d-6733-418a-8967-13cb7e3c468b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=DxaavILcyUY0i9VvOVGUu5kRach5XoSg1Mt0%2Fr2vLBg%3D",
+              "ContentType": "image/avif",
+              "Size": 71270,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$115.000",
+          "features": "Toyota Land Cruiser Prado Luxury is the top-grade version featuring a panoramic roof, hands-free power tailgate, black exterior accents, and the most comprehensive off-road assistance systems. It offers the highest level of technology and refinement in the lineup.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (582fb845-3e8a-4ff2-84ae-57568926734e).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=qWmunBfxTvfYSxjEYlydQt3XRXa%2BGvleoDq2%2FvchyTU%3D",
+          "imageAlt": "Toyota Land Cruiser Prado in the LUXURY trim",
+          "specs": {
+            "engine": "i4",
+            "engineType": "Gasoline",
+            "cylinders": "4",
+            "transmission": "8AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        }
+      ],
+      "hero": {
+        "id": "hero",
+        "subtitle": "",
+        "title": "Land Cruiser <br/>Prado",
+        "description": "Toyota Land Cruiser Prado is the evolution of an icon. <br/>It blends retro aesthetics, advanced technology, and legendary reliability.",
+        "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/_250_2_1x (5a5d3eec-2c91-4247-86d3-f2bddd63d13e) (4318dd43-64e2-4288-b86f-9d1df938c02d).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=LWcBgTU923FV%2BkDPhC%2FfNJrV3%2Bcq2MrE6pLpTfiE%2FOI%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/prado_copy2_1_1x (997948c5-1a37-46a0-a52f-fceea8248d7f).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=djLMMvQTog5LnMQFwEzfSekNKBGbAO5OdUicGnsWbs8%3D",
+        "imageAlt": "Toyota Land Cruiser Prado on the road",
+        "cta": {
+          "action": "url",
+          "text": "Read more",
+          "url": "#specs"
+        }
+      },
+      "formImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) copy (f7ad60f7-8ae8-4eba-b9ed-3b8c92396321).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=wttnjlcqALggTztO3gCJulQx3E5BnfmkRIT7nDd4SKE%3D",
+      "formImageAlt": "Toyota Land Cruiser Prado"
+    },
+    {
+      "slug": "rav4-hev",
+      "name": "RAV4 HEV",
+      "id": "16",
+      "code": "RAV4 HEV",
+      "modelName": "RAV4 HEV",
+      "displayName": "RAV4 HEV",
+      "category": "SUV",
+      "categoryDisplayOrder": 2,
+      "displayOrder": 2,
+      "headline": "RAV4 HEV",
+      "tagline": "RAV4 HEV",
+      "description": "Toyota RAV4 HEV is a refined and stylish hybrid SUV that blends modern design with smooth, quiet performance and an eco-friendly character.",
+      "priceDescription": "Learn more about the RAV4 Hybrid range and how it is positioned in Tajikistan.",
+      "isNew": null,
+      "icon": [
+        {
+          "Name": "040_09_3_copy_3.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/040_09_3_copy_3 (fb7d024f-c6af-48f9-8539-77501c8d1ec3).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/040_09_3_copy_3 (fb7d024f-c6af-48f9-8539-77501c8d1ec3).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=lvVHz0hs40TPlNf9t5y9weuxlENwxkQ%2FQNK8c%2Bs%2BbT0%3D",
+          "ContentType": "image/avif",
+          "Size": 34168,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "image": [],
+      "heroImage": [
+        {
+          "Name": "image_1687348513 (bde7cc7a-bfa5-4a8a-a0e2-6f03ed5deaf4) 2222222.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/image_1687348513 (bde7cc7a-bfa5-4a8a-a0e2-6f03ed5deaf4) 2222222 (8ac9f764-12b8-4733-b8ff-d885884ca32e).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/image_1687348513 (bde7cc7a-bfa5-4a8a-a0e2-6f03ed5deaf4) 2222222 (8ac9f764-12b8-4733-b8ff-d885884ca32e).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=%2FwhBs7DKcXM5VQ02ID9sww6ZGNucUh6vO7QmMeiC3gY%3D",
+          "ContentType": "image/avif",
+          "Size": 1152161,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "152362452 копия (f666c559-8091-41b7-b7e1-add8756224ea) 22222222.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/152362452 копия (f666c559-8091-41b7-b7e1-add8756224ea) 22222222 (d9d99641-6e7d-4cad-b016-ae4a2c0992d8).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/152362452 копия (f666c559-8091-41b7-b7e1-add8756224ea) 22222222 (d9d99641-6e7d-4cad-b016-ae4a2c0992d8).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=ZL0X5lcpK3svE4HkHN1HSoc5oCn9mnqOK2sV35rSTAU%3D",
+          "ContentType": "image/avif",
+          "Size": 260187,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "additionalImages": [
+        {
+          "Name": "14125.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/14125 (e3095da4-fe15-402d-86b0-842309623292).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/14125 (e3095da4-fe15-402d-86b0-842309623292).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=lbc7H5u618CNN34oxprf7ZAT3dBZZFFatqyAp16qLS8%3D",
+          "ContentType": "image/avif",
+          "Size": 232858,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "141242.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/141242 (cfd3ecd6-4f73-4c83-ae67-0c25739c8a2a).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/141242 (cfd3ecd6-4f73-4c83-ae67-0c25739c8a2a).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=LBMIZWxsNSlfcw8PvZKt1hVBVhprWZK1%2FqYQn4mE6ww%3D",
+          "ContentType": "image/avif",
+          "Size": 302088,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "freepik_0001_1.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/freepik_0001_1 (a6052171-b63a-4a8d-81f1-16d3275c7a26).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/freepik_0001_1 (a6052171-b63a-4a8d-81f1-16d3275c7a26).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=I1NnoDsZnHKkLDEgDLZ5qbZEjxPvZaoSVVXL%2FwJ9YiA%3D",
+          "ContentType": "image/avif",
+          "Size": 70175,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "e-s (9a2c0663-d186-4549-aec2-8f6f98d725ea) копия.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/e-s (9a2c0663-d186-4549-aec2-8f6f98d725ea) копия (05f72a61-ff99-4891-9866-56fa4d714173).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/e-s (9a2c0663-d186-4549-aec2-8f6f98d725ea) копия (05f72a61-ff99-4891-9866-56fa4d714173).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=1W9GUzbwZsdyWvWIDasg2AtgPvdfko7hC%2B5MSmut%2Fpk%3D",
+          "ContentType": "image/avif",
+          "Size": 2185332,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "interior": {
+        "title": "Interior",
+        "description": "The interior of the RAV4 Hybrid Electric Vehicle is designed to combine modern comfort, advanced technology, and everyday practicality. The cabin feels spacious and driver-focused, with high-quality materials, thoughtful ergonomics, and a strong emphasis on convenience. Soft-touch surfaces, ambient lighting elements, and intuitive controls create a premium yet functional atmosphere suitable for both city driving and long-distance travel.",
+        "features": [
+          {
+            "title": "Steering Wheel",
+            "description": "Leather multifunction steering wheel with a comfortable grip\nTilt & telescopic adjustment for personalized positioning\nIntegrated cruise control for long-distance comfort\nConvenient controls for multimedia and vehicle functions",
+            "image": [
+              {
+                "Name": "2026_all_newrav4_interior_005_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2026_all_newrav4_interior_005_1_1x (00bcd838-18e5-4102-b743-1edb53f0d4e7).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2026_all_newrav4_interior_005_1_1x (00bcd838-18e5-4102-b743-1edb53f0d4e7).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=5%2F2yxQYVDTURaMlkOGTWkLTCk%2ByjoKCRdyhLvsbP5Pg%3D",
+                "ContentType": "image/avif",
+                "Size": 67488,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Multi media",
+            "description": "12.9-inch touchscreen with intuitive interface\nApple CarPlay & Android Auto integration\nWireless charger for added convenience\n6-speaker audio system with clear sound",
+            "image": [
+              {
+                "Name": "2026_all_newrav4_interior_006_1.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2026_all_newrav4_interior_006_1 (02906908-16b1-4513-9309-ce727821586b).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2026_all_newrav4_interior_006_1 (02906908-16b1-4513-9309-ce727821586b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=oJEv1RuGGfI%2F3JSv0lZ9OuXVCn%2FSXbFSHjOgCPYjQ%2Fw%3D",
+                "ContentType": "image/avif",
+                "Size": 41038,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Digital Cluster",
+            "description": "12.3-inch multi-information display\nHigh-quality, easy-to-read graphics\nReal-time vehicle and driving data\nHeads-Up Display for key information",
+            "image": [
+              {
+                "Name": "2026_all_newrav4_interior_004_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2026_all_newrav4_interior_004_1_1x (e978fc2d-aa43-42a9-956b-0e4b07f13dc6).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2026_all_newrav4_interior_004_1_1x (e978fc2d-aa43-42a9-956b-0e4b07f13dc6).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=ixDtTMnRXKV4FRC7tkBljqFjZ0mn2FqDUkVlJAIoJHw%3D",
+                "ContentType": "image/avif",
+                "Size": 28961,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Seats",
+            "description": "Power-adjustable front seats for personalized comfort\nVentilation and heating for all-season use\nHeated rear seats with armrest and cup holders\n60:40 split-folding rear seats for added practicality",
+            "image": [
+              {
+                "Name": "2026_all_newrav4_interior_011_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/2026_all_newrav4_interior_011_1_1x (6ff7d13c-d850-46a6-9047-2c2d7f3074f2).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2026_all_newrav4_interior_011_1_1x (6ff7d13c-d850-46a6-9047-2c2d7f3074f2).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=L0HiKupuWZrx5tC5KTnn5oFmaEROjCcS3jGUOT99LGE%3D",
+                "ContentType": "image/avif",
+                "Size": 59998,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          }
+        ]
+      },
+      "features": [],
+      "variants": [
+        {
+          "slug": "premium-hev",
+          "name": "PREMIUM HEV",
+          "id": "37",
+          "modelId": "16",
+          "katashikiId": 25,
+          "sfx": "40",
+          "variantCode": "AXAL64L-ANXGB-40-089-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "i4",
+          "engineType": "Hybrid",
+          "cylinders": "4",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Hybrid",
+          "transmission": "e-CVT",
+          "tankCap": "55",
+          "side": null,
+          "style": null,
+          "displayName": "PREMIUM HEV",
+          "headline": "PREMIUM HEV",
+          "tagline": "PREMIUM HEV",
+          "description": "The latest-generation RAV4 Hybrid, featuring a striking contemporary design, a sophisticated hybrid electric system, and next-generation safety technologies, is now officially on the market in Uzbekistan, Tajikistan, and Turkmenistan.",
+          "displayOrder": null,
+          "isNew": null,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (87529f86-f09b-4484-9ee8-fdef09529636).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (87529f86-f09b-4484-9ee8-fdef09529636).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=1KJCHrZdkGtSKEvjMJKdFFdv%2Bp3ZNVo81KQIE0YDL9M%3D",
+              "ContentType": "image/avif",
+              "Size": 199427,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (140b9c9d-1c17-4a47-9833-6a4c72df9384).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (140b9c9d-1c17-4a47-9833-6a4c72df9384).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=QpLrH6MdLBdqPaF5JUhf%2Fspg%2FWxnKULA1KcDwZjQ9Ts%3D",
+              "ContentType": "image/avif",
+              "Size": 83844,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (88f8ac87-8903-4834-b0c7-dec60a7f555e).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (88f8ac87-8903-4834-b0c7-dec60a7f555e).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=2pC55NheNOIQ0iszz%2FFAxQ7UbCCCH%2FqR4p7DM0XNgZM%3D",
+              "ContentType": "image/avif",
+              "Size": 196080,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (853d25bd-a32e-45e2-9cd6-0bb7c34e7f23).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (853d25bd-a32e-45e2-9cd6-0bb7c34e7f23).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=vul7l12gKmvVWhD9cKIKgt6JU41PPJIi7maCqCDdFRw%3D",
+              "ContentType": "image/avif",
+              "Size": 169266,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (19e355d1-471b-4ebd-a0f4-ffc6659ced4f).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (19e355d1-471b-4ebd-a0f4-ffc6659ced4f).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=4b1zyKAI%2BjhNwEWjDD7bi6SgValmGsSxg6U3g3iRwyQ%3D",
+              "ContentType": "image/avif",
+              "Size": 159285,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (9adc09d2-2aad-416e-8fb9-171fa20decd1).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (9adc09d2-2aad-416e-8fb9-171fa20decd1).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=oqdC9UFwj2PgbWr3xa74zOrgU4GZI2R2rZ124xXRF9w%3D",
+              "ContentType": "image/avif",
+              "Size": 119424,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (d187a0ca-ddf1-4d00-9aa2-be16097bdda5).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (d187a0ca-ddf1-4d00-9aa2-be16097bdda5).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=i0Yg3gLJAcPI9lqxiodxCmDe8rFCMy%2FkeRTXoDZPnPU%3D",
+              "ContentType": "image/avif",
+              "Size": 163346,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (1307146d-a259-4481-9cbd-94590cb80336).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (1307146d-a259-4481-9cbd-94590cb80336).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=C3p2HlLPgX3VlClYbTBxT9Gk8KQW5hJzP5TDRoAQ4gI%3D",
+              "ContentType": "image/avif",
+              "Size": 170908,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$58.000",
+          "features": "The latest-generation RAV4 Hybrid, featuring a striking contemporary design, a sophisticated hybrid electric system, and next-generation safety technologies, is now officially on the market in Uzbekistan, Tajikistan, and Turkmenistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (87529f86-f09b-4484-9ee8-fdef09529636).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=1KJCHrZdkGtSKEvjMJKdFFdv%2Bp3ZNVo81KQIE0YDL9M%3D",
+          "imageAlt": "Toyota RAV4 HEV in the PREMIUM HEV trim",
+          "specs": {
+            "engine": "i4",
+            "engineType": "Hybrid",
+            "cylinders": "4",
+            "transmission": "e-CVT",
+            "fuel": "Hybrid",
+            "fuelTank": "55 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        }
+      ],
+      "hero": {
+        "id": "hero",
+        "subtitle": "",
+        "title": "RAV4 HEV",
+        "description": "Toyota RAV4 HEV is a refined and stylish hybrid SUV that blends modern design with smooth, quiet performance and an eco-friendly character.",
+        "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/image_1687348513 (bde7cc7a-bfa5-4a8a-a0e2-6f03ed5deaf4) 2222222 (8ac9f764-12b8-4733-b8ff-d885884ca32e).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=%2FwhBs7DKcXM5VQ02ID9sww6ZGNucUh6vO7QmMeiC3gY%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/152362452 копия (f666c559-8091-41b7-b7e1-add8756224ea) 22222222 (d9d99641-6e7d-4cad-b016-ae4a2c0992d8).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=ZL0X5lcpK3svE4HkHN1HSoc5oCn9mnqOK2sV35rSTAU%3D",
+        "imageAlt": "Toyota RAV4 HEV on the road",
+        "cta": {
+          "action": "url",
+          "text": "Read more",
+          "url": "#specs"
+        }
+      },
+      "formImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/e-s (9a2c0663-d186-4549-aec2-8f6f98d725ea) копия (05f72a61-ff99-4891-9866-56fa4d714173).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=1W9GUzbwZsdyWvWIDasg2AtgPvdfko7hC%2B5MSmut%2Fpk%3D",
+      "formImageAlt": "Toyota RAV4 HEV"
+    },
+    {
+      "slug": "lc300",
+      "name": "Land Cruiser 300",
+      "id": "1",
+      "code": "L.CRUISER 300",
+      "modelName": "L.CRUISER 300",
+      "displayName": "Land Cruiser 300",
+      "category": "SUV",
+      "categoryDisplayOrder": 2,
+      "displayOrder": 4,
+      "headline": "LAND CRUISER <br/>300",
+      "tagline": "LAND CRUISER 300",
+      "description": "Introducing the all-new Land Cruiser 300. <br/>An innovative vehicle designed to redefine <br/>automotive excellence.",
+      "priceDescription": "Learn more about Land Cruiser 300 variants and their pricing in the Tajik market.",
+      "isNew": true,
+      "icon": [
+        {
+          "Name": "040_09_3_1x.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/040_09_3_1x (68d795fc-6409-4d76-b883-312ac3580d22).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/040_09_3_1x (68d795fc-6409-4d76-b883-312ac3580d22).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=JQU6wQsOMiG93s5V9PVSGECLCSfdEWSq%2FpYC2sWqyKU%3D",
+          "ContentType": "image/avif",
+          "Size": 23590,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "image": [],
+      "heroImage": [
+        {
+          "Name": "_300_11111232copy22.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/_300_11111232copy22 (3080b18d-966d-4204-b352-85b77589dfc9).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/_300_11111232copy22 (3080b18d-966d-4204-b352-85b77589dfc9).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=bteXsWowTi4Z1dLlyxteXW8%2B0KHgMknVhTl81MhBZSk%3D",
+          "ContentType": "image/avif",
+          "Size": 468947,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "_300_11111232mob2_1_1x.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/_300_11111232mob2_1_1x (e7ac988d-7f7a-4f6a-84fb-df429493094d).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/_300_11111232mob2_1_1x (e7ac988d-7f7a-4f6a-84fb-df429493094d).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=OvI4YvjCbTb1u3zcPQpmRBTVfmCruDQXexJ2AUFQn48%3D",
+          "ContentType": "image/avif",
+          "Size": 74360,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "additionalImages": [
+        {
+          "Name": "pr2 (e8dced42-ecf4-45ce-a4a6-fc85b2c4261444).avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/pr2 (e8dced42-ecf4-45ce-a4a6-fc85b2c4261444) (05463318-208f-43ae-8acb-3ba771d993d2).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/pr2 (e8dced42-ecf4-45ce-a4a6-fc85b2c4261444) (05463318-208f-43ae-8acb-3ba771d993d2).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=SSNw%2Fa5n8XlDoAoJayPbVxFl4%2BLdmgJ%2FYHoGuMvsU90%3D",
+          "ContentType": "image/avif",
+          "Size": 445562,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "image_1687348492.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/image_1687348492 (32ab1f03-dbca-4d78-85a1-6d5fa7effdea).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/image_1687348492 (32ab1f03-dbca-4d78-85a1-6d5fa7effdea).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=4q4xtdA1HoNauBNoOszJflnnJOQ5LA9tiIJFpsBvOP4%3D",
+          "ContentType": "image/avif",
+          "Size": 242969,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "pr1_2.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/pr1_2 (edd89ba6-6416-416b-84af-0e84737cf088).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/pr1_2 (edd89ba6-6416-416b-84af-0e84737cf088).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=bVsmn555FwCWMacTJdaxXVTPrKCp2ZWakqYWjJa7ZIk%3D",
+          "ContentType": "image/avif",
+          "Size": 122054,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) copy.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) copy (144993c6-ba34-4705-beb4-01fd26c0d74c).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) copy (144993c6-ba34-4705-beb4-01fd26c0d74c).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=KxITCysLZa9pTS7op0pYHeFoHhbsUHrxitlNqolVGGk%3D",
+          "ContentType": "image/avif",
+          "Size": 1295828,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "interior": {
+        "title": "Interior",
+        "description": "The interior of the Land Cruiser 300 combines luxury, comfort, and advanced technology in a spacious and refined cabin. High-quality materials, thoughtful ergonomics, and a harmonious design create a premium atmosphere for both driver and passengers. The cabin is designed to provide a sense of openness and sophistication, ensuring a comfortable and enjoyable experience on both city roads and off-road adventures.",
+        "features": [
+          {
+            "title": "Multimedia",
+            "description": "Bright high-contrast display\nApple CarPlay and Android Auto support\nIntuitive control of navigation, audio, and vehicle settings\nEasy access to surround-view cameras and driver-assist systems",
+            "image": [
+              {
+                "Name": "lc_me_2412_101_v_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/lc_me_2412_101_v_1_1x (c53388fa-7712-4505-949d-45378f929f62).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/lc_me_2412_101_v_1_1x (c53388fa-7712-4505-949d-45378f929f62).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=5DBOHbKcXakIW0gy%2BPEtJGetolBtb4bTUH0v67AvKbc%3D",
+                "ContentType": "image/avif",
+                "Size": 81573,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Steering Wheel",
+            "description": "Integrated control buttons\nWoodgrain decorative inserts\nTilt and telescopic adjustment\nErgonomic design for long drives",
+            "image": [
+              {
+                "Name": "lc_me_2412_801_4_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/lc_me_2412_801_4_1x (f7f16022-b1a5-45da-91de-dde2de6ab4d9).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/lc_me_2412_801_4_1x (f7f16022-b1a5-45da-91de-dde2de6ab4d9).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=nxumq46g8LorlHo1y3xzS44%2F7JYmwAxMIg8e8edg1bY%3D",
+                "ContentType": "image/avif",
+                "Size": 38635,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Gear Selector",
+            "description": "Intuitive placement on the center console\nPrecise gear positions\nIntegration with drive mode system\nReliable performance off-road",
+            "image": [
+              {
+                "Name": "lc_me_2412_301_2_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/lc_me_2412_301_2_1x (0ec86052-d9a2-4ac4-a396-c3b6e731db8b).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/lc_me_2412_301_2_1x (0ec86052-d9a2-4ac4-a396-c3b6e731db8b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=d6EGIUdl4UgTAa1vL%2Fr%2Bf3E0MiP2y5%2FKXwE3mvIcPiY%3D",
+                "ContentType": "image/avif",
+                "Size": 65397,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Leather Seats",
+            "description": "Premium leather upholstery\nPower adjustment for front seats\nThoughtful lateral support\nSpacious second-row seating",
+            "image": [
+              {
+                "Name": "lc_me_2412_102_1_1x.avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/lc_me_2412_102_1_1x (d2a71286-e9b0-4a14-8d07-7796da724225).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/lc_me_2412_102_1_1x (d2a71286-e9b0-4a14-8d07-7796da724225).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=NuM3biiYeHFBkjuCEyrp8HHGqz3l12Kfm%2F7cPyRxQQo%3D",
+                "ContentType": "image/avif",
+                "Size": 53223,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          }
+        ]
+      },
+      "features": [],
+      "variants": [
+        {
+          "slug": "elegance",
+          "name": "ELEGANCE",
+          "id": "1",
+          "modelId": "1",
+          "katashikiId": 3,
+          "sfx": "A3",
+          "variantCode": "GRJ300L-GNTAKV-A3-218-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "V6",
+          "engineType": "Gasoline",
+          "cylinders": "6",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "6AT",
+          "tankCap": "110L",
+          "side": null,
+          "style": null,
+          "displayName": "ELEGANCE",
+          "headline": "LC 300",
+          "tagline": "ELEGANCE",
+          "description": "The Toyota Land Cruiser 300 Elegance is a well-balanced trim focused on comfort and practicality, offering modern infotainment, enhanced safety features, and strong all-terrain capability for daily use. Available in Uzbekistan and Tajikistan.",
+          "displayOrder": null,
+          "isNew": true,
+          "isAvailableForTestDrive": true,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "3 копия.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 копия (abcc65b0-ee1e-4de2-be26-79515e75ddba).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 копия (abcc65b0-ee1e-4de2-be26-79515e75ddba).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=nN1d7XBZuFCK%2B8oqWoVy%2FenDxSvLvt94PqvosR5e8qU%3D",
+              "ContentType": "image/avif",
+              "Size": 125304,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4 копия.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 копия (2cdf13cb-8fa2-4ca0-a8c9-54c4e1955899).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 копия (2cdf13cb-8fa2-4ca0-a8c9-54c4e1955899).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=rF2I7MMOe1upo9Fsd%2FeWtIxIszVc9YxZiBF8s%2Fvq01I%3D",
+              "ContentType": "image/avif",
+              "Size": 89337,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5 копия.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 копия (b3efc7a9-3928-4ed7-a205-6303fa3491b3).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 копия (b3efc7a9-3928-4ed7-a205-6303fa3491b3).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=Qu2b70ADTBdVqf0FxvywZQxwOCrselJEcW8ZQTzPan0%3D",
+              "ContentType": "image/avif",
+              "Size": 125663,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6 копия (80e71fe9-2aa6-4996-bcdf-3d7bf7ad3aa7) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 копия (80e71fe9-2aa6-4996-bcdf-3d7bf7ad3aa7) 2222 (d2432a82-2aec-487e-bff4-b5403079a512).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 копия (80e71fe9-2aa6-4996-bcdf-3d7bf7ad3aa7) 2222 (d2432a82-2aec-487e-bff4-b5403079a512).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=C6PL3eb%2B4ROAlzAfZV5iElutNiibLkFJ0gENRP95%2FGs%3D",
+              "ContentType": "image/avif",
+              "Size": 102904,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7 копия (805b454f-e2ca-4ca4-9a45-6c784ec276cb) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 копия (805b454f-e2ca-4ca4-9a45-6c784ec276cb) 2222 (33b954c3-ea94-4db0-8864-c41801d9d660).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 копия (805b454f-e2ca-4ca4-9a45-6c784ec276cb) 2222 (33b954c3-ea94-4db0-8864-c41801d9d660).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=eFHsZMg0WTN5JouGBJMGrat5XxBMNJC%2F5KxFXsalaoY%3D",
+              "ContentType": "image/avif",
+              "Size": 141748,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8 копия (55c32c7c-cb9e-4a0c-8f88-9286f305b7a6) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 копия (55c32c7c-cb9e-4a0c-8f88-9286f305b7a6) 2222 (81614046-6c3a-45f6-bf48-379aee6cb142).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 копия (55c32c7c-cb9e-4a0c-8f88-9286f305b7a6) 2222 (81614046-6c3a-45f6-bf48-379aee6cb142).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=ECAsrCiypmk2bCps1VyI0IOGWWRwlIpmy4li1%2FI12r0%3D",
+              "ContentType": "image/avif",
+              "Size": 135475,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "1 копия (9e98c12c-7c4f-4a0e-8548-a62089e1e524) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 копия (9e98c12c-7c4f-4a0e-8548-a62089e1e524) 2222 (f1101e3e-636a-4f88-a9ae-b008cda950be).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 копия (9e98c12c-7c4f-4a0e-8548-a62089e1e524) 2222 (f1101e3e-636a-4f88-a9ae-b008cda950be).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=unLEseBfBNbFa8rDax8phGyl5sytVeJlQPN%2FNQVeRrE%3D",
+              "ContentType": "image/avif",
+              "Size": 143162,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2 копия (196b238d-c915-455f-abef-44e6c48cddc5) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 копия (196b238d-c915-455f-abef-44e6c48cddc5) 2222 (0eac0dcb-d316-48f5-bc61-67a1c712b9a0).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 копия (196b238d-c915-455f-abef-44e6c48cddc5) 2222 (0eac0dcb-d316-48f5-bc61-67a1c712b9a0).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=qBAqKl6SCKcmYP%2FcjeNLmHXhd%2Fd6kZqDE6T4rniej7g%3D",
+              "ContentType": "image/avif",
+              "Size": 105005,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$150.000",
+          "features": "The Toyota Land Cruiser 300 Elegance is a well-balanced trim focused on comfort and practicality, offering modern infotainment, enhanced safety features, and strong all-terrain capability for daily use. Available in Uzbekistan and Tajikistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 копия (abcc65b0-ee1e-4de2-be26-79515e75ddba).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=nN1d7XBZuFCK%2B8oqWoVy%2FenDxSvLvt94PqvosR5e8qU%3D",
+          "imageAlt": "Toyota Land Cruiser 300 in the ELEGANCE trim",
+          "specs": {
+            "engine": "V6",
+            "engineType": "Gasoline",
+            "cylinders": "6",
+            "transmission": "6AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        },
+        {
+          "slug": "prestige",
+          "name": "PRESTIGE",
+          "id": "3",
+          "modelId": "1",
+          "katashikiId": 6,
+          "sfx": "V7",
+          "variantCode": "GRJ300L-GNTVKV-V7-218-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "V6",
+          "engineType": "Gasoline",
+          "cylinders": "6",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "6AT",
+          "tankCap": "110L",
+          "side": null,
+          "style": null,
+          "displayName": "PRESTIGE",
+          "headline": "LC 300",
+          "tagline": "PRESTIGE",
+          "description": "The Toyota Land Cruiser 300 Prestige is a functional trim built on a solid technical foundation, featuring full-time 4WD and essential technology for confident driving in all conditions. Available in Uzbekistan and Tajikistan.",
+          "displayOrder": null,
+          "isNew": null,
+          "isAvailableForTestDrive": true,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (2721b3d1-1758-4235-b4ad-f07e7bd81cf3).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (2721b3d1-1758-4235-b4ad-f07e7bd81cf3).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=JdUn8FzE0%2BZ2sZBZyniwYC%2F3ywXITMz33K%2BNDSWRY2c%3D",
+              "ContentType": "image/avif",
+              "Size": 126799,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (29ef8c0e-f42d-43bc-a765-c4dd6fc58ed1).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (29ef8c0e-f42d-43bc-a765-c4dd6fc58ed1).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=r6eAuIA5lQYRWmWcGJPY0ut%2FiNmfAo%2F%2F1%2BxDjUatF6s%3D",
+              "ContentType": "image/avif",
+              "Size": 86393,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (43d5f29a-1b7b-413d-861c-5907d0560f44).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (43d5f29a-1b7b-413d-861c-5907d0560f44).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=J6i35bAoigt1FjUya4EHAzlNP5SwSmCoqXqiG0hmsLM%3D",
+              "ContentType": "image/avif",
+              "Size": 128368,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3 (d262f04d-5bcf-4da5-816d-53df597912b8) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (d262f04d-5bcf-4da5-816d-53df597912b8) 2222 (8ca11115-8729-4aaf-9971-0445c8fbce7b).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (d262f04d-5bcf-4da5-816d-53df597912b8) 2222 (8ca11115-8729-4aaf-9971-0445c8fbce7b).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=x9Mg9X%2B8rpfCNJ4EsFSnzJcefjbLA4HdL8b2%2BwRQ0gM%3D",
+              "ContentType": "image/avif",
+              "Size": 105766,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4 (aed88b98-5570-4a83-8228-c8dbade7bc20) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (aed88b98-5570-4a83-8228-c8dbade7bc20) 2222 (34bf5a48-fc22-408f-8ebb-0fb7e6ec379c).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (aed88b98-5570-4a83-8228-c8dbade7bc20) 2222 (34bf5a48-fc22-408f-8ebb-0fb7e6ec379c).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=iUrCWzR9aDlURlb5NoTvORTWuvfAnMdRgNsG0yOtEcw%3D",
+              "ContentType": "image/avif",
+              "Size": 143109,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5 (c287b9df-06a5-4404-840e-bca9edb5aa66) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (c287b9df-06a5-4404-840e-bca9edb5aa66) 2222 (b7952b67-73a1-467d-a104-37e8d0b62f42).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (c287b9df-06a5-4404-840e-bca9edb5aa66) 2222 (b7952b67-73a1-467d-a104-37e8d0b62f42).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=FcWuj6HCYvhu4rs5rZuUHmkTLwRbFrlQVEqMJmMQoD0%3D",
+              "ContentType": "image/avif",
+              "Size": 122488,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6 (463dc708-7f01-44b8-9c9d-6544cc3b4144) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (463dc708-7f01-44b8-9c9d-6544cc3b4144) 2222 (2f4b07aa-8cdd-44dc-b2b5-ac6f6d9eb069).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (463dc708-7f01-44b8-9c9d-6544cc3b4144) 2222 (2f4b07aa-8cdd-44dc-b2b5-ac6f6d9eb069).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=HXxTRbn39KswuVZOhacYBcZhhN2cyOMeEZY0uBEZZ1o%3D",
+              "ContentType": "image/avif",
+              "Size": 145306,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7 (f26b0ab2-3359-4674-afcd-551e7eb4337e) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (f26b0ab2-3359-4674-afcd-551e7eb4337e) 22222 (b567caac-aecb-49dc-a84a-40f049ec7193).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (f26b0ab2-3359-4674-afcd-551e7eb4337e) 22222 (b567caac-aecb-49dc-a84a-40f049ec7193).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=rRnOJAvNSmMaD%2BpQOc01xneBtX1INluXT%2BxcQDudm%2Fc%3D",
+              "ContentType": "image/avif",
+              "Size": 103715,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$150.000",
+          "features": "The Toyota Land Cruiser 300 Prestige is a functional trim built on a solid technical foundation, featuring full-time 4WD and essential technology for confident driving in all conditions. Available in Uzbekistan and Tajikistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (2721b3d1-1758-4235-b4ad-f07e7bd81cf3).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=JdUn8FzE0%2BZ2sZBZyniwYC%2F3ywXITMz33K%2BNDSWRY2c%3D",
+          "imageAlt": "Toyota Land Cruiser 300 in the PRESTIGE trim",
+          "specs": {
+            "engine": "V6",
+            "engineType": "Gasoline",
+            "cylinders": "6",
+            "transmission": "6AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        },
+        {
+          "slug": "luxury",
+          "name": "LUXURY",
+          "id": "4",
+          "modelId": "1",
+          "katashikiId": 1,
+          "sfx": "X1",
+          "variantCode": "VJA300L-GNUVZW-X1-218-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "V6",
+          "engineType": "Gasoline",
+          "cylinders": "6",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "10AT",
+          "tankCap": "110L",
+          "side": null,
+          "style": null,
+          "displayName": "LUXURY",
+          "headline": "LC 300",
+          "tagline": "LUXURY",
+          "description": "The Toyota Land Cruiser 300 Luxury offers premium interior materials, enhanced cabin insulation, advanced comfort options, and refined technology for a superior passenger experience. Available in Uzbekistan, Turkmenistan, and Tajikistan.",
+          "displayOrder": null,
+          "isNew": true,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (46ceb2d9-01db-4ef0-97d1-fb74af229c55).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (46ceb2d9-01db-4ef0-97d1-fb74af229c55).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=GLkqUHihDlYiQBGMetdqqtsld%2FVUOElTw6720%2FIzmrU%3D",
+              "ContentType": "image/avif",
+              "Size": 126799,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (d59d6899-178e-4502-be16-69a08dca1d48).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (d59d6899-178e-4502-be16-69a08dca1d48).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=VCKaZ46%2BoimV4kzQBh7VfbHduvJek3hJWdTu8rKRCxU%3D",
+              "ContentType": "image/avif",
+              "Size": 86393,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (3fc9bda8-9a7d-48e1-9311-93927966ed08).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (3fc9bda8-9a7d-48e1-9311-93927966ed08).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=g5of%2BuGUi1aWd6qEyVe5XQX7lEyC3LsVFox8c5SsgIo%3D",
+              "ContentType": "image/avif",
+              "Size": 128368,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3 (d262f04d-5bcf-4da5-816d-53df597912b8) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (d262f04d-5bcf-4da5-816d-53df597912b8) 2222 (d5e7c3af-cea3-4581-ad76-de408d85f22c).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (d262f04d-5bcf-4da5-816d-53df597912b8) 2222 (d5e7c3af-cea3-4581-ad76-de408d85f22c).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=D%2BPBL03ISlE0E6R%2BwfciWLaHbWyocK9iKXMWunFBTwU%3D",
+              "ContentType": "image/avif",
+              "Size": 105766,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4 (aed88b98-5570-4a83-8228-c8dbade7bc20) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (aed88b98-5570-4a83-8228-c8dbade7bc20) 2222 (c6327db4-7930-49d9-916b-4c086db7a1ba).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (aed88b98-5570-4a83-8228-c8dbade7bc20) 2222 (c6327db4-7930-49d9-916b-4c086db7a1ba).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=J8xIqXWTYzVk3N8z%2BA6Y2t2lQ0YD2McDfCW%2FRsuikC4%3D",
+              "ContentType": "image/avif",
+              "Size": 143109,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5 (c287b9df-06a5-4404-840e-bca9edb5aa66) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (c287b9df-06a5-4404-840e-bca9edb5aa66) 2222 (ee32d6d0-b5cb-494d-b6b9-03661f1dd9a9).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (c287b9df-06a5-4404-840e-bca9edb5aa66) 2222 (ee32d6d0-b5cb-494d-b6b9-03661f1dd9a9).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=TcrKH8bUK%2BYPtB7GnThuzLlW2u1kGgREUdLG%2BCQI0ww%3D",
+              "ContentType": "image/avif",
+              "Size": 122488,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6 (463dc708-7f01-44b8-9c9d-6544cc3b4144) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (463dc708-7f01-44b8-9c9d-6544cc3b4144) 2222 (e207f4d4-d3c9-4627-aa45-8090827685cf).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (463dc708-7f01-44b8-9c9d-6544cc3b4144) 2222 (e207f4d4-d3c9-4627-aa45-8090827685cf).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=zh6twN1itr1ZMG%2FW7Z0ek8LOigEek9rV7xmpYC%2F5j8U%3D",
+              "ContentType": "image/avif",
+              "Size": 145306,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7 (f26b0ab2-3359-4674-afcd-551e7eb4337e) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (f26b0ab2-3359-4674-afcd-551e7eb4337e) 22222 (840ba4bd-46f3-42b7-b66c-8e15bbc199ea).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (f26b0ab2-3359-4674-afcd-551e7eb4337e) 22222 (840ba4bd-46f3-42b7-b66c-8e15bbc199ea).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=iqS8rXCy%2ByWsnEj3ptDi9CEPZRwAlT%2FjCLsQT2KqbqQ%3D",
+              "ContentType": "image/avif",
+              "Size": 103715,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$150.000",
+          "features": "The Toyota Land Cruiser 300 Luxury offers premium interior materials, enhanced cabin insulation, advanced comfort options, and refined technology for a superior passenger experience. Available in Uzbekistan, Turkmenistan, and Tajikistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (46ceb2d9-01db-4ef0-97d1-fb74af229c55).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=GLkqUHihDlYiQBGMetdqqtsld%2FVUOElTw6720%2FIzmrU%3D",
+          "imageAlt": "Toyota Land Cruiser 300 in the LUXURY trim",
+          "specs": {
+            "engine": "V6",
+            "engineType": "Gasoline",
+            "cylinders": "6",
+            "transmission": "10AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        },
+        {
+          "slug": "gr-sport",
+          "name": "GR SPORT",
+          "id": "7",
+          "modelId": "1",
+          "katashikiId": 7,
+          "sfx": "G2",
+          "variantCode": "VJA300L-GMUSZW-G2-218-21",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "V6",
+          "engineType": "Gasoline",
+          "cylinders": "6",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "10AT",
+          "tankCap": "110L",
+          "side": null,
+          "style": null,
+          "displayName": "GR SPORT",
+          "headline": "LC 300",
+          "tagline": "GR SPORT",
+          "description": "The Toyota Land Cruiser 300 GR Sport is a performance-focused version with reinforced suspension, distinctive styling, and tuning designed for more dynamic and aggressive off-road driving. Available in Uzbekistan and Tajikistan.",
+          "displayOrder": null,
+          "isNew": null,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (7de50058-956d-4ec9-85d6-3f6494e9bf28).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (7de50058-956d-4ec9-85d6-3f6494e9bf28).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=n5eLIF6zSkkALuh89hy98WjzowMkZdY78U3lN3qEt%2F4%3D",
+              "ContentType": "image/avif",
+              "Size": 121891,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (5568dcb4-a6ea-4a3c-a768-84b033f4afa3).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (5568dcb4-a6ea-4a3c-a768-84b033f4afa3).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=BwajhUAblvTHd6JbEB9t4t151j65QQGwwF2q3jR31xQ%3D",
+              "ContentType": "image/avif",
+              "Size": 94833,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (1fa455f1-056f-4682-a83e-7046e4e270c0).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (1fa455f1-056f-4682-a83e-7046e4e270c0).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=J0ltc0u2735wZI85bfwvxeLnl4R4KhytxzVQ8D%2FwtBI%3D",
+              "ContentType": "image/avif",
+              "Size": 123441,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4 (81814acd-4e41-443c-a4f1-d1f5e6109527) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (81814acd-4e41-443c-a4f1-d1f5e6109527) 22222 (0e2b79b4-ad47-45a9-85ca-06e666952659).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (81814acd-4e41-443c-a4f1-d1f5e6109527) 22222 (0e2b79b4-ad47-45a9-85ca-06e666952659).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=HAEPxwCDHDhp63R8jxQiPCHphvatyu90NKIAiMis9F0%3D",
+              "ContentType": "image/avif",
+              "Size": 96860,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5 (1461919d-1af9-403d-a5ac-a9f725e3ac07) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (1461919d-1af9-403d-a5ac-a9f725e3ac07) 22222 (441daa58-7dbc-46d7-a433-10b57dfde554).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (1461919d-1af9-403d-a5ac-a9f725e3ac07) 22222 (441daa58-7dbc-46d7-a433-10b57dfde554).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=Gc2sS44fW9FI4wxz2GRAYJygYyFzCCd2tP96%2BGPwi6s%3D",
+              "ContentType": "image/avif",
+              "Size": 136922,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6 (7ad84c6f-e3bc-4b7e-ba0f-481f8f6b32b6) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (7ad84c6f-e3bc-4b7e-ba0f-481f8f6b32b6) 22222 (119dda1e-4709-4f00-8f87-cf369c1a75c7).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (7ad84c6f-e3bc-4b7e-ba0f-481f8f6b32b6) 22222 (119dda1e-4709-4f00-8f87-cf369c1a75c7).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=PZqNQuI%2BGW9HAN0%2B4OcwoSOiWjE2Dzi6qcwTogWwt7E%3D",
+              "ContentType": "image/avif",
+              "Size": 136651,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7 (b3abb792-29a7-409b-8ed8-8e8fc71ff9ef) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (b3abb792-29a7-409b-8ed8-8e8fc71ff9ef) 22222 (342c71f3-7019-447d-9a59-85b21eaaed97).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (b3abb792-29a7-409b-8ed8-8e8fc71ff9ef) 22222 (342c71f3-7019-447d-9a59-85b21eaaed97).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=LOI8%2BqcuLVRHQAc9WVvyRZoWz4WiSEqlxbskFQedRbE%3D",
+              "ContentType": "image/avif",
+              "Size": 140625,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8 (4087c01d-9a1a-42eb-8430-8c0e250251d7) 2222222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (4087c01d-9a1a-42eb-8430-8c0e250251d7) 2222222 (be86a62e-1710-436f-9080-a4e08cfbf216).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (4087c01d-9a1a-42eb-8430-8c0e250251d7) 2222222 (be86a62e-1710-436f-9080-a4e08cfbf216).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=ZK0%2BEvUPSn2w0gdRMP19hSXBA6VyRuXE0gWqQ0o3EYg%3D",
+              "ContentType": "image/avif",
+              "Size": 98028,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$150.000",
+          "features": "The Toyota Land Cruiser 300 GR Sport is a performance-focused version with reinforced suspension, distinctive styling, and tuning designed for more dynamic and aggressive off-road driving. Available in Uzbekistan and Tajikistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (7de50058-956d-4ec9-85d6-3f6494e9bf28).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A25Z&sr=b&sp=r&sig=n5eLIF6zSkkALuh89hy98WjzowMkZdY78U3lN3qEt%2F4%3D",
+          "imageAlt": "Toyota Land Cruiser 300 in the GR SPORT trim",
+          "specs": {
+            "engine": "V6",
+            "engineType": "Gasoline",
+            "cylinders": "6",
+            "transmission": "10AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        },
+        {
+          "slug": "premium",
+          "name": "PREMIUM",
+          "id": "8",
+          "modelId": "1",
+          "katashikiId": 8,
+          "sfx": "Z3",
+          "variantCode": "VJA300L-GMUZZW-Z3-218-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "V6",
+          "engineType": "Gasoline",
+          "cylinders": "6",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Petrol, 95 or more",
+          "transmission": "10AT",
+          "tankCap": "110L",
+          "side": null,
+          "style": null,
+          "displayName": "PREMIUM",
+          "headline": "LC 300",
+          "tagline": "PREMIUM",
+          "description": "The Toyota Land Cruiser 300 Premium features upgraded interior finishes, extended equipment, and additional technology that elevates overall comfort and prestige. Available in Uzbekistan, Turkmenistan, and Tajikistan.",
+          "displayOrder": null,
+          "isNew": null,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "8.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (c06c7da9-f32d-43fa-adb1-ed35c423130c).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (c06c7da9-f32d-43fa-adb1-ed35c423130c).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=WeS2jll23ogmXTm8kkxwTQKbJIWTl4c%2Fi%2FB0y5DOnB0%3D",
+              "ContentType": "image/avif",
+              "Size": 129005,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (76ce4e01-304c-46a9-908a-318072ec0cac).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (76ce4e01-304c-46a9-908a-318072ec0cac).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=edGr5alIeEjEsDicOh6GSmJMJ2p%2B8IX%2BFsxy3uRRV3Y%3D",
+              "ContentType": "image/avif",
+              "Size": 93882,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "1.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (dacf97ad-ad7c-4da1-927b-c515615bf84d).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (dacf97ad-ad7c-4da1-927b-c515615bf84d).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=dOA0szh30ZjUm9Lp6lnlr52H%2BS8IAMsW5qwXuRK7ZKE%3D",
+              "ContentType": "image/avif",
+              "Size": 134087,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3 (ddeea2f0-4956-4687-86c8-baf7eace0f5e) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (ddeea2f0-4956-4687-86c8-baf7eace0f5e) 22222 (f9d0e66a-c9f3-4068-a79b-94b9924bab05).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (ddeea2f0-4956-4687-86c8-baf7eace0f5e) 22222 (f9d0e66a-c9f3-4068-a79b-94b9924bab05).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=kp5rUtobW5o57bft2RX0238CILGtki1OI616EkXx73I%3D",
+              "ContentType": "image/avif",
+              "Size": 107875,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4 (4f145277-600d-4077-a448-488bd7165cbc) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (4f145277-600d-4077-a448-488bd7165cbc) 22222 (1de31aea-d874-4814-ad41-66265d878681).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (4f145277-600d-4077-a448-488bd7165cbc) 22222 (1de31aea-d874-4814-ad41-66265d878681).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=kKwiZymZHXEjsRTGCvx%2Baoc7BCNlkLJCgDW0K0g%2BW9s%3D",
+              "ContentType": "image/avif",
+              "Size": 147575,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5 (7b41f7fb-599d-42e5-8c90-6c6dd3f155ec) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 (7b41f7fb-599d-42e5-8c90-6c6dd3f155ec) 22222 (3ef38f90-b07a-4851-bf6b-9cfd62c9d9ef).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 (7b41f7fb-599d-42e5-8c90-6c6dd3f155ec) 22222 (3ef38f90-b07a-4851-bf6b-9cfd62c9d9ef).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=KDsdDTzuLg8yNsPzbi8btl8uJMbolkJTDHoLCRCYdOs%3D",
+              "ContentType": "image/avif",
+              "Size": 141495,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6 (3c4ee484-c08c-4ae6-8c6e-b565b7e90b1a) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (3c4ee484-c08c-4ae6-8c6e-b565b7e90b1a) 22222 (e5c17132-4dcd-4056-a526-930f97f55941).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (3c4ee484-c08c-4ae6-8c6e-b565b7e90b1a) 22222 (e5c17132-4dcd-4056-a526-930f97f55941).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=8zIJddnvO9YYDW2mg7arhIXqcuN6zMawYT27CexKBXs%3D",
+              "ContentType": "image/avif",
+              "Size": 147844,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "7 (f40f05e9-9069-44d8-aa79-ec35482c1241) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/7 (f40f05e9-9069-44d8-aa79-ec35482c1241) 22222 (ea13c3bf-8c86-4f5d-8f5b-6409c4026614).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/7 (f40f05e9-9069-44d8-aa79-ec35482c1241) 22222 (ea13c3bf-8c86-4f5d-8f5b-6409c4026614).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=yZepEmTYcb%2FGP5Wzv%2Bhaqz1q%2F%2FOCCToeK4E94BSMYq0%3D",
+              "ContentType": "image/avif",
+              "Size": 106944,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$165.000",
+          "features": "The Toyota Land Cruiser 300 Premium features upgraded interior finishes, extended equipment, and additional technology that elevates overall comfort and prestige. Available in Uzbekistan, Turkmenistan, and Tajikistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (c06c7da9-f32d-43fa-adb1-ed35c423130c).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=WeS2jll23ogmXTm8kkxwTQKbJIWTl4c%2Fi%2FB0y5DOnB0%3D",
+          "imageAlt": "Toyota Land Cruiser 300 in the PREMIUM trim",
+          "specs": {
+            "engine": "V6",
+            "engineType": "Gasoline",
+            "cylinders": "6",
+            "transmission": "10AT",
+            "fuel": "Petrol, 95 or more",
+            "fuelTank": "110 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        }
+      ],
+      "hero": {
+        "id": "hero",
+        "subtitle": "<p>Yangi</p>",
+        "title": "<p>LAND</p><p>CRUISER 300</p>",
+        "description": "<p>Yangi Land Cruiser 300 1HEV taqdimoti.</p><p>Avtomobilsozlik mukammalligini qayta belgilashga qaratilgan innovatsion avtomobil</p>",
+        "image": "/site-assets/tajikistan/models/hero-desktop.avif",
+        "mobileImage": "/site-assets/tajikistan/models/hero-mobile.avif",
+        "imageAlt": "White Toyota Land Cruiser 300 driving on a city overpass beneath a bridge",
+        "cta": {
+          "action": "url",
+          "text": "Learn more",
+          "url": "#specs"
+        }
+      },
+      "formImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/12323ц32132 (3642e8d8-e969-4d7f-84b5-f91199f87331) копия (d61981ad-a260-4fac-bb07-d70da590e8c3) copy (144993c6-ba34-4705-beb4-01fd26c0d74c).avif?sv=2026-06-06&se=2094-08-24T18%3A33%3A24Z&sr=b&sp=r&sig=KxITCysLZa9pTS7op0pYHeFoHhbsUHrxitlNqolVGGk%3D",
+      "formImageAlt": "Toyota Land Cruiser 300"
+    },
+    {
+      "slug": "lc300-hev",
+      "name": "Land Cruiser 300 HEV",
+      "id": "15",
+      "code": "L.CRUISER 300 1M-HEV",
+      "modelName": "L.CRUISER 300 1M-HEV",
+      "displayName": "Land Cruiser 300 HEV",
+      "category": "SUV",
+      "categoryDisplayOrder": 2,
+      "displayOrder": 5,
+      "headline": "Land Cruiser <br/>300 HEV",
+      "tagline": "Land Cruiser 300 HEV",
+      "description": "Introducing the Land Cruiser 300 HEV. <br/>\nWhere legendary capability meets <br/>\nthe future of hybrid performance.",
+      "priceDescription": "Learn more about Land Cruiser 300 Hybrid trims and pricing available in Tajikistan.",
+      "isNew": null,
+      "icon": [
+        {
+          "Name": "040_09_3_1x_68d795fc_6409_4d76_b883_312ac3580d22_copy_1.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/040_09_3_1x_68d795fc_6409_4d76_b883_312ac3580d22_copy_1 (ba7eccb4-756a-4280-ae6e-17edbaeebf55).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/040_09_3_1x_68d795fc_6409_4d76_b883_312ac3580d22_copy_1 (ba7eccb4-756a-4280-ae6e-17edbaeebf55).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=EpJ22tVkEgpSkrgA6Z8JE%2FF7ht47Rnw2%2F572mj6ZAoo%3D",
+          "ContentType": "image/avif",
+          "Size": 27830,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "image": [],
+      "heroImage": [
+        {
+          "Name": "_300_22 (bbf27549-e9e4-4244-a49b-af06293e111a).avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/_300_22 (bbf27549-e9e4-4244-a49b-af06293e111a) (9438151c-0dd0-455b-b715-de065eed291b).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/_300_22 (bbf27549-e9e4-4244-a49b-af06293e111a) (9438151c-0dd0-455b-b715-de065eed291b).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=sB%2FchzxlevW5xuNZSDkQ8HRk5JGng2%2BGx%2FV5zUpXqw8%3D",
+          "ContentType": "image/avif",
+          "Size": 454706,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "_300_22 copy12345 (c009e3a3-4814-41a5-a3b2-15f4b8c4ecae).avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/_300_22 copy12345 (c009e3a3-4814-41a5-a3b2-15f4b8c4ecae) (668a5c44-3927-4ff6-8f73-c30b1d2bf56f).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/_300_22 copy12345 (c009e3a3-4814-41a5-a3b2-15f4b8c4ecae) (668a5c44-3927-4ff6-8f73-c30b1d2bf56f).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=PfiPjt5TjyqEgLqhjsaWcfiOHEZ3FrbuFbbxe2vCm9E%3D",
+          "ContentType": "image/avif",
+          "Size": 93103,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "additionalImages": [
+        {
+          "Name": "3121341 копия (2c24c818-0d92-4054-a97f-fdc7d9137ecd) copy2345y.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/3121341 копия (2c24c818-0d92-4054-a97f-fdc7d9137ecd) copy2345y (661d39e8-6dd3-4027-ad70-129f63e702b5).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3121341 копия (2c24c818-0d92-4054-a97f-fdc7d9137ecd) copy2345y (661d39e8-6dd3-4027-ad70-129f63e702b5).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=kyvBWKm%2F6kQmPOhAbZkauJTg4MSDKug%2F8YGFv0lv42U%3D",
+          "ContentType": "image/avif",
+          "Size": 360820,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "312134141 копия.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/312134141 копия (ec1fb303-7478-4254-b567-7df0fbe31988).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/312134141 копия (ec1fb303-7478-4254-b567-7df0fbe31988).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=RQb1Esuf5AzWqMALZegKnXRgDcqrVTdQdtGRiBMhEnY%3D",
+          "ContentType": "image/avif",
+          "Size": 357817,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "3121341 копия (2c24c818-0d92-4054-a97f-fdc7d9137ecd) copy.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/3121341 копия (2c24c818-0d92-4054-a97f-fdc7d9137ecd) copy (d1c99d3c-287d-4063-a3b9-01c37dc14b63).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3121341 копия (2c24c818-0d92-4054-a97f-fdc7d9137ecd) copy (d1c99d3c-287d-4063-a3b9-01c37dc14b63).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=m2F%2BGHl4%2FPJOYDnjpo%2FulgZgzkLD9DakVDIHHe4Tn6g%3D",
+          "ContentType": "image/avif",
+          "Size": 180487,
+          "Width": null,
+          "Height": null
+        },
+        {
+          "Name": "132r5324wt3.avif",
+          "AccountName": "adpstoragev2",
+          "ContainerName": "vehicles",
+          "Blob": "Uploads/132r5324wt3 (37462ad2-52b2-4a23-aca2-92d64a483736).avif",
+          "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/132r5324wt3 (37462ad2-52b2-4a23-aca2-92d64a483736).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=wUeaOwjIMFu5xKKNqxSPsn4XJAl0ZDhyYVsQmWh0SG0%3D",
+          "ContentType": "image/avif",
+          "Size": 2737584,
+          "Width": null,
+          "Height": null
+        }
+      ],
+      "interior": {
+        "title": "Interior",
+        "description": "The interior of the Land Cruiser 300 HEV combines luxury, comfort, and advanced hybrid technology in a spacious, refined cabin. Premium materials and thoughtful ergonomics create a comfortable and premium feel for both driver and passengers. With a quieter and smoother ride thanks to the hybrid system, along with modern connectivity and safety features, it offers confidence and comfort both in the city and off-road.",
+        "features": [
+          {
+            "title": "Multimedia",
+            "description": "Bright high-contrast display\nApple CarPlay and Android Auto support\nIntuitive control of navigation, audio, and vehicle settings\nEasy access to surround-view cameras and driver-assist systems",
+            "image": [
+              {
+                "Name": "lc_me_2412_101_v_1_1x (c53388fa-7712-4505-949d-45378f929f62).avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/lc_me_2412_101_v_1_1x (c53388fa-7712-4505-949d-45378f929f62) (e4820ba2-4668-4a78-bbc8-899bb54e33e9).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/lc_me_2412_101_v_1_1x (c53388fa-7712-4505-949d-45378f929f62) (e4820ba2-4668-4a78-bbc8-899bb54e33e9).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=Mejuh2fD9mdZ%2BRLwR6FKqHpK0UtO4OapdQ9D5AIamEY%3D",
+                "ContentType": "image/avif",
+                "Size": 81573,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Steering Wheel",
+            "description": "Integrated control buttons\nWoodgrain decorative inserts\nTilt and telescopic adjustment\nErgonomic design for long drives",
+            "image": [
+              {
+                "Name": "lc_me_2412_801_4_1x (f7f16022-b1a5-45da-91de-dde2de6ab4d9).avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/lc_me_2412_801_4_1x (f7f16022-b1a5-45da-91de-dde2de6ab4d9) (fc15b347-7853-4475-8d30-d34c1b9b63cd).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/lc_me_2412_801_4_1x (f7f16022-b1a5-45da-91de-dde2de6ab4d9) (fc15b347-7853-4475-8d30-d34c1b9b63cd).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=GdibfsPQuMJ9vwP3HSDlbUrzyHtBN9FciW6GVpRAzMg%3D",
+                "ContentType": "image/avif",
+                "Size": 38635,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Gear Selector",
+            "description": "Intuitive placement on the center console\nPrecise gear positions\nIntegration with drive mode system\nReliable performance off-road",
+            "image": [
+              {
+                "Name": "lc_me_2412_301_2_1x (0ec86052-d9a2-4ac4-a396-c3b6e731db8b).avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/lc_me_2412_301_2_1x (0ec86052-d9a2-4ac4-a396-c3b6e731db8b) (3aa8fd9e-700f-4fe6-a055-64b4c5368274).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/lc_me_2412_301_2_1x (0ec86052-d9a2-4ac4-a396-c3b6e731db8b) (3aa8fd9e-700f-4fe6-a055-64b4c5368274).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=RSfhbCrnriXxqlYmqKqxqP%2FLdgjuHO1Qpzn%2F6xUNruw%3D",
+                "ContentType": "image/avif",
+                "Size": 65397,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          },
+          {
+            "title": "Leather Seats",
+            "description": "Premium leather upholstery\nPower adjustment for front seats\nThoughtful lateral support\nSpacious second-row seating",
+            "image": [
+              {
+                "Name": "lc_me_2412_102_1_1x (d2a71286-e9b0-4a14-8d07-7796da724225).avif",
+                "AccountName": "adpstoragev2",
+                "ContainerName": "vehicles",
+                "Blob": "Uploads/lc_me_2412_102_1_1x (d2a71286-e9b0-4a14-8d07-7796da724225) (d4c2730f-351e-4b15-8715-7def2445f81d).avif",
+                "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/lc_me_2412_102_1_1x (d2a71286-e9b0-4a14-8d07-7796da724225) (d4c2730f-351e-4b15-8715-7def2445f81d).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=aYgcqa5s4CkcVyzfJRB3m9fsdTdloc%2F39mX5qUvKrNE%3D",
+                "ContentType": "image/avif",
+                "Size": 53223,
+                "Width": null,
+                "Height": null
+              }
+            ]
+          }
+        ]
+      },
+      "features": [],
+      "hero": {
+        "id": "hero",
+        "subtitle": "",
+        "title": "Land Cruiser <br/>300 HEV",
+        "description": "Introducing the Land Cruiser 300 HEV. <br/>\nWhere legendary capability meets <br/>\nthe future of hybrid performance.",
+        "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/_300_22 (bbf27549-e9e4-4244-a49b-af06293e111a) (9438151c-0dd0-455b-b715-de065eed291b).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=sB%2FchzxlevW5xuNZSDkQ8HRk5JGng2%2BGx%2FV5zUpXqw8%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/_300_22 copy12345 (c009e3a3-4814-41a5-a3b2-15f4b8c4ecae) (668a5c44-3927-4ff6-8f73-c30b1d2bf56f).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=PfiPjt5TjyqEgLqhjsaWcfiOHEZ3FrbuFbbxe2vCm9E%3D",
+        "imageAlt": "Toyota Land Cruiser 300 HEV on the road",
+        "cta": {
+          "action": "url",
+          "text": "Read more",
+          "url": "#specs"
+        }
+      },
+      "variants": [
+        {
+          "slug": "premium-hev",
+          "name": "PREMIUM HEV",
+          "id": "9",
+          "modelId": "15",
+          "katashikiId": 4,
+          "sfx": "M1",
+          "variantCode": "VJH300L-GNVZZV-M1-218-20",
+          "class": "SUV",
+          "bodyType": "SUV",
+          "engine": "V6",
+          "engineType": "Hybrid",
+          "cylinders": "6",
+          "lightHeavyType": null,
+          "doors": "5",
+          "fuel": "Hybrid",
+          "transmission": "10AT",
+          "tankCap": "98L",
+          "side": null,
+          "style": null,
+          "displayName": "PREMIUM HEV",
+          "headline": "LC 300 HEV",
+          "tagline": "PREMIUM HEV",
+          "description": "The Toyota Land Cruiser 300 Premium Hybrid is a premium hybrid LC300 with full-time 4WD, a powerful hybrid engine, upgraded interior, infotainment, and advanced safety features. Available in Uzbekistan, Turkmenistan, and Tajikistan.",
+          "displayOrder": null,
+          "isNew": null,
+          "isAvailableForTestDrive": null,
+          "documents": [],
+          "showcaseImages": [
+            {
+              "Name": "1 (6bfd2db3-73bd-4e60-853a-1b888356dcb1)22.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/1 (6bfd2db3-73bd-4e60-853a-1b888356dcb1)22 (38b088e5-cd6e-477f-969e-ac3c6bd6f98e).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (6bfd2db3-73bd-4e60-853a-1b888356dcb1)22 (38b088e5-cd6e-477f-969e-ac3c6bd6f98e).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=RMtpOMqgOuShQLxY6I5d7V9ufw2jteKZsnz4d1ol8P8%3D",
+              "ContentType": "image/avif",
+              "Size": 237339,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "2.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/2 (fdfd605d-5354-4015-9eb1-ddab7d842d90).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/2 (fdfd605d-5354-4015-9eb1-ddab7d842d90).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=gQUFKk9E3lwQJQu8BfwkqjU72XM619Yue5g7T9aRDQw%3D",
+              "ContentType": "image/avif",
+              "Size": 49652,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "3.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/3 (e3e47c75-7718-45b5-9d84-6c6132f09b13).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/3 (e3e47c75-7718-45b5-9d84-6c6132f09b13).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=hseCqf9nV6lg%2F4rKHbVsdAprxS%2BaN8dLvMtdX9boxSg%3D",
+              "ContentType": "image/avif",
+              "Size": 213470,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4 (65b210df-d83c-4961-8e33-180db508901f) 222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (65b210df-d83c-4961-8e33-180db508901f) 222 (fc84c765-6eb8-4fd7-ae16-cfc80ebbdc6a).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (65b210df-d83c-4961-8e33-180db508901f) 222 (fc84c765-6eb8-4fd7-ae16-cfc80ebbdc6a).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=Y7pZkDvQz%2BAemPZ1z%2FVLkPcz0aiV87xKYC3USHTF3Ig%3D",
+              "ContentType": "image/avif",
+              "Size": 173276,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "6 (3bc10f93-873e-4eeb-bbd6-58ed8a0bed4a) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/6 (3bc10f93-873e-4eeb-bbd6-58ed8a0bed4a) 22222 (5861ad9f-9e69-448d-b923-909b124d3c0c).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/6 (3bc10f93-873e-4eeb-bbd6-58ed8a0bed4a) 22222 (5861ad9f-9e69-448d-b923-909b124d3c0c).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=Sf2qhgVtRSNlW2KQUfQoZJaoOrV99m8%2BJYRtbHcyUyI%3D",
+              "ContentType": "image/avif",
+              "Size": 151360,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "8 (14669ef2-6b56-4fb5-99c0-687042e33c64) 22222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/8 (14669ef2-6b56-4fb5-99c0-687042e33c64) 22222 (a03f11be-aa3e-4949-a117-b9900f2e0111).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/8 (14669ef2-6b56-4fb5-99c0-687042e33c64) 22222 (a03f11be-aa3e-4949-a117-b9900f2e0111).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=UGsKkmVrD02ut%2FP7FGSAQbwNPPcnMu8%2B0UIx0zv3ils%3D",
+              "ContentType": "image/avif",
+              "Size": 136981,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "5 копия 2 (c3f37f11-ffb3-47ac-baec-62c907261a8c) 22 (9ee5e97e-1c30-4d0e-83f8-640447768071) 2222.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/5 копия 2 (c3f37f11-ffb3-47ac-baec-62c907261a8c) 22 (9ee5e97e-1c30-4d0e-83f8-640447768071) 2222 (310e8a4d-086b-4c76-ac9f-990cfc54e0c9).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/5 копия 2 (c3f37f11-ffb3-47ac-baec-62c907261a8c) 22 (9ee5e97e-1c30-4d0e-83f8-640447768071) 2222 (310e8a4d-086b-4c76-ac9f-990cfc54e0c9).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=uplWoe6RGJsOhEuXuH7SJd%2FTJ11lC3o9CPZsQ%2FcWSC8%3D",
+              "ContentType": "image/avif",
+              "Size": 158867,
+              "Width": null,
+              "Height": null
+            },
+            {
+              "Name": "4 (65b210df-d83c-4961-8e33-180db508901f) flip.avif",
+              "AccountName": "adpstoragev2",
+              "ContainerName": "vehicles",
+              "Blob": "Uploads/4 (65b210df-d83c-4961-8e33-180db508901f) flip (a58a5d7f-4a77-4f06-9303-2afdb71a987e).avif",
+              "Url": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/4 (65b210df-d83c-4961-8e33-180db508901f) flip (a58a5d7f-4a77-4f06-9303-2afdb71a987e).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=WjFsijkBiOzKyXwTX3ZS0pbcEkhUebULpw4P6gygD9A%3D",
+              "ContentType": "image/avif",
+              "Size": 182216,
+              "Width": null,
+              "Height": null
+            }
+          ],
+          "price": "$180.000",
+          "features": "The Toyota Land Cruiser 300 Premium Hybrid is a premium hybrid LC300 with full-time 4WD, a powerful hybrid engine, upgraded interior, infotainment, and advanced safety features. Available in Uzbekistan, Turkmenistan, and Tajikistan.",
+          "image": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/1 (6bfd2db3-73bd-4e60-853a-1b888356dcb1)22 (38b088e5-cd6e-477f-969e-ac3c6bd6f98e).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A22Z&sr=b&sp=r&sig=RMtpOMqgOuShQLxY6I5d7V9ufw2jteKZsnz4d1ol8P8%3D",
+          "imageAlt": "Toyota Land Cruiser 300 HEV in the PREMIUM HEV trim",
+          "specs": {
+            "engine": "V6",
+            "engineType": "Hybrid",
+            "cylinders": "6",
+            "transmission": "10AT",
+            "fuel": "Hybrid",
+            "fuelTank": "98 L",
+            "doors": "5",
+            "bodyType": "SUV",
+            "class": "SUV"
+          }
+        }
+      ],
+      "formImage": "https://adpstoragev2.blob.core.windows.net/vehicles/Uploads/132r5324wt3 (37462ad2-52b2-4a23-aca2-92d64a483736).avif?sv=2026-06-06&se=2094-08-24T19%3A27%3A21Z&sr=b&sp=r&sig=wUeaOwjIMFu5xKKNqxSPsn4XJAl0ZDhyYVsQmWh0SG0%3D",
+      "formImageAlt": "Toyota Land Cruiser 300 HEV"
+    }
+  ]
+}

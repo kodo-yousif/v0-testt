@@ -1,0 +1,40 @@
+@keyframes circular-float {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  18% {
+    transform: translate(6px, -12px);
+  }
+
+  36% {
+    transform: translate(12px, 0px);
+  }
+
+  54% {
+    transform: translate(-6px, -6px);
+  }
+
+  72% {
+    transform: translate(-12px, -12px);
+  }
+
+  90% {
+    transform: translate(-6px, -6px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.floating-island {
+  animation: circular-float 15s linear infinite;
+  will-change: transform;
+}
+
+@media (max-width: 768px) {
+  .floating-island {
+    animation: none;
+  }
+}

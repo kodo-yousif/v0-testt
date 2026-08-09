@@ -1,0 +1,80 @@
+{
+  "data": {
+    "requestMethod": "GET",
+    "requestUrl": "https://vehicles-functions-adp.azurewebsites.net/api/website/vehicle-lookup/${vin}?InsertSSCLog=True",
+    "localization": {
+      "en": {
+        "Form submitted successfully.": "Your Request been submitted successfully."
+      },
+      "ru": {
+        "Form submitted successfully.": "Ваш запрос успешно отправлен."
+      }
+    }
+  },
+  "requiredContext": {
+    "name": true,
+    "phone": true,
+    "vin": true
+  },
+  "tag": "div",
+  "id": "container",
+  "children": [
+    {
+      "name": "name",
+      "localization": {
+        "en": {
+          "label": "Full name",
+          "placeholder": "Full name",
+          "require": "Full name is required",
+          "format": "Proper full name is required"
+        },
+        "ru": {
+          "label": "Ф.И.О",
+          "placeholder": "Ф.И.О",
+          "require": "Ф.И.О обязательно",
+          "format": "Введите корректное имя."
+        }
+      }
+    },
+    {
+      "name": "phone",
+      "countryCode": ["UZ", "TM", "TJ"],
+      "localization": {
+        "en": {
+          "label": "Phone number",
+          "placeholder": "Phone number",
+          "require": "Phone number is required",
+          "format": "Phone number format is invalid"
+        },
+        "ru": {
+          "label": "Номер телефона",
+          "placeholder": "Номер телефона",
+          "require": "Номер телефона обязателен.",
+          "format": "Неверный формат номера телефона"
+        }
+      }
+    },
+    {
+      "name": "vin",
+      "useOcr": true,
+      "scannerIcon": "qr-code",
+      "ocrEndpoint": "https://vehicles-functions-adp.azurewebsites.net/api/vehicle-lookup/ocr",
+      "localization": {
+        "en": {
+          "label": "VIN / Frame No.",
+          "placeholder": "VIN / Frame No.",
+          "format": "Vin is invalid",
+          "require": "Vin is required",
+          "scan": "Scan Your VIN"
+        },
+        "ru": {
+          "label": "ВИН код / Номер кузова",
+          "placeholder": "ВИН код / Номер кузова",
+          "format": "ВИН код / Номер кузова указан неверно",
+          "require": "ВИН код / Номер кузова обязателен",
+          "scan": "Отсканируйте ВИН-код"
+        }
+      }
+    }
+  ]
+}

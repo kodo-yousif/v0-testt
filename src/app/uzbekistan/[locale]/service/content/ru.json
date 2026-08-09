@@ -1,0 +1,333 @@
+{
+  "hero": {
+    "id": "hero",
+    "image": "/site-assets/uzbekistan/service/hero-desktop.avif",
+    "mobileImage": "/site-assets/uzbekistan/service/hero-mobile.avif",
+    "imageAlt": "Автомобили Toyota на подъёмниках в цехе официального сервисного центра",
+    "title": "Сервис и техническое обследование",
+    "description": "Поддерживайте ваш Toyota в идеальном состоянии — сертифицированный сервис и оригинальные запчасти.",
+    "highlights": [
+      {
+        "label": "Пакет 3 года",
+        "anchor": "#services"
+      },
+      {
+        "label": "Гарантия",
+        "anchor": "#warranty"
+      },
+      {
+        "label": "Гарантия HEV",
+        "anchor": "#warranty"
+      }
+    ],
+    "primaryCta": {
+      "action": "url",
+      "text": "Узнать подробнее",
+      "url": "#services"
+    },
+    "secondaryCta": {
+      "action": "url",
+      "text": "VIN Check",
+      "url": "#lookup"
+    },
+    "badgeImage": "/site-assets/uzbekistan/service/service-care-badge.avif",
+    "badgeAlt": "Знак Toyota Service Care"
+  },
+  "services": {
+    "id": "services",
+    "title": "Поддержка <span class='text-primary'>клиентов</span>",
+    "description": "Land Cruiser 300 1HEV сочетает в себе мощную гибридную силовую установку (бензиновый V6 Twin Turbo и электромотор), выдающую совокупную мощность около 441 л.с. и крутящий момент более 650 Н·м. Благодаря современной 10-ступенчатой автоматической коробке передач и интеллектуальному полному приводу, новинка гарантирует уверенное движение как по городским дорогам, так и по сложнейшему бездорожью.",
+    "featured": {
+      "image": "/site-assets/uzbekistan/service/card-periodic-maintenance.avif",
+      "imageAlt": "Мастер Toyota в фирменной кепке проверяет рулевое управление автомобиля в сервисном центре",
+      "title": "Periodic maintenance",
+      "description": "Плановое техническое обслуживание по регламенту Toyota",
+      "badge": "Основная услуга"
+    },
+    "items": [
+      {
+        "image": "/site-assets/uzbekistan/service/card-diagnostics.avif",
+        "imageAlt": "Специалист Toyota заполняет диагностический лист у открытого капота автомобиля",
+        "title": "Диагностика",
+        "description": "Компьютерная диагностика фирменным оборудованием Toyota"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/card-engine-transmission.avif",
+        "imageAlt": "Подкапотное пространство Toyota Land Cruiser с двигателем V6 Twin Turbo",
+        "title": "Engine &amp; transmission",
+        "description": "Ремонт двигателя и коробки передач"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/card-brake-service.avif",
+        "imageAlt": "Механик обслуживает тормозной диск и суппорт автомобиля на подъёмнике",
+        "title": "Brake service",
+        "description": "Обслуживание тормозной системы"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/card-tire-services.avif",
+        "imageAlt": "Механик затягивает болты колеса пневматическим гайковёртом",
+        "title": "Tire services",
+        "description": "Шиномонтаж, балансировка, хранение"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/card-suspension-battery.avif",
+        "imageAlt": "Мастер устанавливает аккумулятор в моторный отсек автомобиля Toyota",
+        "title": "Suspension + battery",
+        "description": "Проверка подвески и инспекция аккумулятора"
+      }
+    ],
+    "wideImage": {
+      "image": "/site-assets/uzbekistan/service/card-engine-block.avif",
+      "mobileImage": "/site-assets/uzbekistan/service/card-engine-block-mobile.avif",
+      "imageAlt": "Блок цилиндров двигателя на стенде перед автомобилем Toyota на подъёмнике"
+    }
+  },
+  "why": {
+    "id": "why",
+    "label": "ДОВЕРИЕ",
+    "title": "ПОЧЕМУ<br/>TOYOTA <span class='text-primary'>SERVICE</span>",
+    "image": "/site-assets/uzbekistan/service/why-desktop.avif",
+    "mobileImage": "/site-assets/uzbekistan/service/why-mobile.avif",
+    "imageAlt": "Сертифицированный мастер Toyota затягивает болты колеса автомобиля на подъёмнике в цехе сервисного центра",
+    "items": [
+      {
+        "title": "Certified Toyota Technicians",
+        "description": "Все специалисты имеют официальную сертификацию Toyota и проходят регулярное обучение на заводских программах"
+      },
+      {
+        "title": "Genuine Toyota Parts",
+        "description": "Только оригинальные запасные части Toyota с официальной гарантией производителя"
+      },
+      {
+        "title": "Advanced Diagnostic Equipment",
+        "description": "Фирменное диагностическое оборудование Toyota для точного выявления любых неисправностей"
+      },
+      {
+        "title": "Fast & Reliable Service",
+        "description": "Соблюдение сроков, прозрачная стоимость и гарантия на все выполненные работы"
+      }
+    ]
+  },
+  "booking": {
+    "id": "booking",
+    "title": "Онлайн <span class='text-primary'>запись</span>",
+    "image": "/site-assets/uzbekistan/service/booking-dealership.avif",
+    "imageAlt": "Здание официального дилерского центра Toyota UZINAVTO с фирменной вывеской",
+    "steps": [
+      {
+        "title": "ЗАПОЛНИТЕ ФОРМУ",
+        "description": "Укажите модель, удобную дату и тип необходимой услуги"
+      },
+      {
+        "title": "ПОДТВЕРЖДЕНИЕ ДИЛЕРА",
+        "description": "Представитель авторизованного дилера свяжется с вами для подтверждения"
+      },
+      {
+        "title": "ПРИЕЗЖАЙТЕ НА СЕРВИС",
+        "description": "Дилер заранее подготовит мастера и запчасти благодаря вашей заявке"
+      }
+    ],
+    "formTitle": "ОБМЕНЯЙТЕ TOYOTA ВЫГОДНО",
+    "formSubtitle": "Наши специалисты свяжуться с вами",
+    "formButtonText": "Отправить заявку",
+    "formStructureUrl": "/forms/uzbekistan/test-drive.json"
+  },
+  "mileage": {
+    "id": "mileage",
+    "title": "ТО по <span class='text-primary'>пробегу</span>",
+    "description": "Консультации и поддержку оказывают специалисты, прошедшие обучение по стандартам Toyota. Это гарантирует точные рекомендации и высокое качество сервиса.Наша служба поддержки доступна 24/7, чтобы вы могли получить помощь в любое время. Мы оперативно реагируем на обращения и помогаем решить любые вопросы,",
+    "kmSuffix": "км",
+    "intervals": [
+      {
+        "value": "1",
+        "unit": "K",
+        "heading": "МАЛОЕ ТО — <span class='text-primary font-semibold'>1 000</span> КМ",
+        "description": "Контрольный осмотр нового автомобиля, проверка уровней жидкостей и затяжки крепежа",
+        "services": [
+          "Осмотр кузова",
+          "Проверка жидкостей",
+          "Диагностика систем",
+          "Протяжка крепежа"
+        ]
+      },
+      {
+        "value": "10",
+        "unit": "K",
+        "heading": "ПЛАНОВОЕ ТО — <span class='text-primary font-semibold'>10 000</span> КМ",
+        "description": "Замена моторного масла и масляного фильтра, проверка тормозной системы и шин",
+        "services": [
+          "Замена моторного масла",
+          "Замена масляного фильтра",
+          "Тормозная система",
+          "Проверка шин"
+        ]
+      },
+      {
+        "value": "20",
+        "unit": "K",
+        "heading": "ПЛАНОВОЕ ТО — <span class='text-primary font-semibold'>20 000</span> КМ",
+        "description": "Замена масла и фильтров, проверка подвески и диагностика электронных систем",
+        "services": [
+          "Замена моторного масла",
+          "Замена масляного фильтра",
+          "Салонный фильтр",
+          "Подвеска",
+          "Электроника"
+        ]
+      },
+      {
+        "value": "30",
+        "unit": "K",
+        "heading": "РАСШИРЕННОЕ ТО — <span class='text-primary font-semibold'>30 000</span> КМ",
+        "description": "Замена воздушного и салонного фильтров, проверка подвески и тормозных механизмов",
+        "services": [
+          "Замена моторного масла",
+          "Замена воздушного фильтра",
+          "Салонный фильтр",
+          "Тормозная система",
+          "Подвеска"
+        ]
+      },
+      {
+        "value": "40",
+        "unit": "K",
+        "heading": "ПЛАНОВОЕ ТО — <span class='text-primary font-semibold'>40 000</span> КМ",
+        "description": "Замена масла и фильтров, проверка системы охлаждения и рулевого управления",
+        "services": [
+          "Замена моторного масла",
+          "Замена масляного фильтра",
+          "Система охлаждения",
+          "Рулевое управление"
+        ]
+      },
+      {
+        "value": "50",
+        "unit": "K",
+        "heading": "КРУПНОЕ ТО — <span class='text-primary font-semibold'>50 000</span> КМ",
+        "description": "Капитальная проверка всех систем, замена ремня ГРМ, жидкости АКПП, детальный осмотр тормозов",
+        "services": [
+          "Рулевое управление",
+          "Тормозная система",
+          "Замена моторного масла",
+          "Замена масляного фильтра",
+          "Замена воздушного фильтра",
+          "Электроника",
+          "Двигатель"
+        ]
+      },
+      {
+        "value": "60",
+        "unit": "K",
+        "heading": "РАСШИРЕННОЕ ТО — <span class='text-primary font-semibold'>60 000</span> КМ",
+        "description": "Замена масла и фильтров, проверка тормозной жидкости и элементов подвески",
+        "services": [
+          "Замена моторного масла",
+          "Замена масляного фильтра",
+          "Тормозная жидкость",
+          "Подвеска",
+          "Диагностика"
+        ]
+      },
+      {
+        "value": "70",
+        "unit": "K",
+        "heading": "ПЛАНОВОЕ ТО — <span class='text-primary font-semibold'>70 000</span> КМ",
+        "description": "Плановое обслуживание с проверкой топливной системы и заменой свечей зажигания",
+        "services": [
+          "Замена моторного масла",
+          "Свечи зажигания",
+          "Топливная система",
+          "Диагностика"
+        ]
+      },
+      {
+        "value": "80",
+        "unit": "K",
+        "heading": "РАСШИРЕННОЕ ТО — <span class='text-primary font-semibold'>80 000</span> КМ",
+        "description": "Замена масла и всех фильтров, проверка приводных ремней и системы выпуска",
+        "services": [
+          "Замена моторного масла",
+          "Замена воздушного фильтра",
+          "Приводные ремни",
+          "Система выпуска",
+          "Электроника"
+        ]
+      },
+      {
+        "value": "90",
+        "unit": "K",
+        "heading": "ПЛАНОВОЕ ТО — <span class='text-primary font-semibold'>90 000</span> КМ",
+        "description": "Замена масла и фильтров, проверка рулевого управления и элементов подвески",
+        "services": [
+          "Замена моторного масла",
+          "Замена масляного фильтра",
+          "Рулевое управление",
+          "Подвеска"
+        ]
+      },
+      {
+        "value": "100",
+        "unit": "K",
+        "heading": "КРУПНОЕ ТО — <span class='text-primary font-semibold'>100 000</span> КМ",
+        "description": "Полная ревизия автомобиля: все системы, агрегаты и расходные материалы по регламенту Toyota",
+        "services": [
+          "Полная диагностика",
+          "Все жидкости",
+          "Все фильтры",
+          "Тормозная система",
+          "Подвеска",
+          "Двигатель"
+        ]
+      }
+    ]
+  },
+  "lookup": {
+    "id": "lookup",
+    "image": "/site-assets/uzbekistan/service/lookup-vehicle.avif",
+    "mobileImage": "/site-assets/uzbekistan/service/lookup-vehicle-mobile.avif",
+    "imageAlt": "Toyota Land Cruiser в прозрачном рентген-виде с показом внутренних узлов автомобиля",
+    "formTitle": "Проверьте свой <span class='text-primary'>автомобиль</span>",
+    "formSubtitle": "Специальные сервисные кампании Toyota — это бесплатный ремонт или проверка для отдельных автомобилей. Введите свои данные ниже, чтобы увидеть доступные вам бесплатные услуги.",
+    "formDescription": "Отправляя эту форму, вы соглашаетесь на обработку ваших персональных данных в соответствии с нашей Политикой конфиденциальности <sup style='color:#C10E0F;'>*</sup>",
+    "formButtonText": "Отправить заявку"
+  },
+  "warranty": {
+    "id": "warranty",
+    "title": "<span class='text-primary'>Гарантия</span>",
+    "description": "Land Cruiser 300 1HEV сочетает в себе мощную гибридную силовую установку (бензиновый V6 Twin Turbo и электромотор), выдающую совокупную мощность около 441 л.с. и крутящий момент более 650 Н·м. Благодаря современной 10-ступенчатой автоматической коробке передач и интеллектуальному полному приводу, новинка гарантирует уверенное движение как по городским дорогам, так и по сложнейшему бездорожью.",
+    "items": [
+      {
+        "image": "/site-assets/uzbekistan/service/warranty-factory.avif",
+        "imageAlt": "Рука держит прозрачный щит с галочкой — символ заводской гарантии Toyota",
+        "icon": "/site-assets/uzbekistan/service/icon-warranty-factory.avif",
+        "iconAlt": "Иконка щита с гаечным ключом",
+        "title": "Официальная заводская гарантия",
+        "description": "Toyota предоставляет гарантию от производителя, которая покрывает основные узлы и агрегаты автомобиля в течение установленного срока или пробега."
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/warranty-maintenance.avif",
+        "imageAlt": "Рука в красной рабочей перчатке показывает большой палец вверх",
+        "icon": "/site-assets/uzbekistan/service/icon-warranty-maintenance.avif",
+        "iconAlt": "Иконка сервисного листа с отметками о пройденном ТО",
+        "title": "Гарантия при регулярном ТО",
+        "description": "Сохранение гарантии возможно только при прохождении технического обслуживания у официальных дилеров Toyota."
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/warranty-corrosion.avif",
+        "imageAlt": "Рука держит металлическую пластину кузова с блеском на кромке",
+        "icon": "/site-assets/uzbekistan/service/icon-warranty-corrosion.avif",
+        "iconAlt": "Иконка щита с галочкой",
+        "title": "Гарантия от сквозной коррозии",
+        "description": "Кузов автомобиля Toyota имеет защиту от сквозной ржавчины при соблюдении условий эксплуатации и сервисного обслуживания"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/warranty-powertrain.avif",
+        "imageAlt": "Рука держит хромированный гаечный ключ",
+        "icon": "/site-assets/uzbekistan/service/icon-warranty-powertrain.avif",
+        "iconAlt": "Иконка щита с гаечным ключом и отметкой проверки",
+        "title": "Гарантия на силовую установку",
+        "description": "Двигатель и трансмиссия защищены отдельной расширенной гарантией, что обеспечивает дополнительную надёжность и спокойствие владельца."
+      }
+    ]
+  }
+}

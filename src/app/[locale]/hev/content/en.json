@@ -1,0 +1,410 @@
+{
+  "banner": {
+    "id": "hev-banner",
+    "image": "/site-assets/main/hev/banner.avif",
+    "mobileImage": "/site-assets/main/hev/mb-banner.avif",
+    "imageAlt": "HEV showcase background",
+    "title": "HYBRID TECHNOLOGY",
+    "description": "Hybrid technology is the future of the automotive industry.",
+    "pillButtons": [
+      {
+        "label": "Fuel Efficiency",
+        "iconSrc": "/site-assets/main/hev/hev-efficiency-icon.avif",
+        "anchor": "#compare"
+      },
+      {
+        "label": "Power",
+        "iconSrc": "/site-assets/main/hev/hev-power-icon.avif",
+        "anchor": "#compare"
+      },
+      {
+        "label": "No Charging",
+        "iconSrc": "/site-assets/main/hev/hev-no-engine-icon.avif",
+        "anchor": "#compare"
+      },
+      {
+        "label": "8-Year Warranty",
+        "anchor": "#warranty"
+      }
+    ]
+  },
+  "comparison": {
+    "id": "compare",
+    "texts": {
+      "sectionTitle": "<span style=\"color:#004280;\">Hybrid</span> vs. Gasoline Models",
+      "reserveTestDrive": "Reserve a Test-Drive",
+      "bookNow": "Book Now",
+      "vs": "VS",
+      "fuelLabel": "FUEL",
+      "powerLabel": "POWER"
+    },
+    "icons": {
+      "fuel": "/site-assets/main/hev/fuel-icon.avif",
+      "power": "/site-assets/main/hev/power-icon.avif",
+      "hevLight": "/site-assets/main/hev/hev-light.avif",
+      "hevDark": "/site-assets/main/hev/hev-dark.avif",
+      "gasoline": "/site-assets/main/hev/gasoline.avif"
+    },
+    "features": [
+      {
+        "image": "/site-assets/main/hev/efficiency-list.avif",
+        "title": "FUEL EFFICIENCY",
+        "content": "<ul><li><strong>Up to 30–50% fuel savings</strong></li><li>Engine shuts off in traffic jams</li><li>Lower fuel consumption</li></ul>"
+      },
+      {
+        "image": "/site-assets/main/hev/power-list.avif",
+        "title": "POWER",
+        "content": "<ul><li><strong>Instant torque from a standstill</strong></li><li>Fast and smooth acceleration</li><li>Confident overtaking performance</li></ul>"
+      },
+      {
+        "image": "/site-assets/main/hev/charging-list.avif",
+        "title": "NO CHARGING",
+        "content": "<ul><li><strong>No need to plug in or charge</strong></li><li>Self-charging battery while driving and through regenerative braking</li><li>Refuel just like a conventional vehicle</li></ul>"
+      }
+    ],
+    "models": [
+      {
+        "code": "camry",
+        "name": "Camry",
+        "whiteIcon": "/site-assets/main/hev/camry-white-icon-name.avif",
+        "blackIcon": "/site-assets/main/hev/camry-black-icon-name.avif",
+        "tabImage": "/site-assets/main/hev/camry-card.avif",
+        "hybrid": {
+          "image": "/site-assets/main/hev/camry-hev.avif",
+          "badge": "HEV",
+          "title": "CAMRY",
+          "subtitle": "HYBRID",
+          "pill": "No charging needed",
+          "fuel": {
+            "value": "5.0",
+            "unit": "l/100 km",
+            "delta": "-40% vs petrol"
+          },
+          "power": {
+            "value": "225",
+            "unit": "hp",
+            "delta": "+30% vs petrol"
+          }
+        },
+        "petrol": {
+          "image": "/site-assets/main/hev/camry-petrol.avif",
+          "badge": "GASOLINE",
+          "title": "CAMRY",
+          "subtitle": "2.5 <span style=\"color: #F30000 !important;\">PETROL</span>",
+          "fuel": {
+            "value": "8.0",
+            "unit": "l/100 km"
+          },
+          "power": {
+            "value": "204",
+            "unit": "hp"
+          }
+        }
+      },
+      {
+        "code": "rav4",
+        "name": "RAV4",
+        "whiteIcon": "/site-assets/main/hev/rav4-white-icon-name.avif",
+        "blackIcon": "/site-assets/main/hev/rav4-black-icon-name.avif",
+        "tabImage": "/site-assets/main/hev/rav4-card.avif",
+        "hybrid": {
+          "image": "/site-assets/main/hev/rav4-hev.avif",
+          "badge": "HEV",
+          "title": "RAV4",
+          "subtitle": "HYBRID",
+          "pill": "No charging needed",
+          "fuel": {
+            "value": "4.5",
+            "unit": "l/100 km",
+            "delta": "-40% vs petrol"
+          },
+          "power": {
+            "value": "226",
+            "unit": "hp",
+            "delta": "+11% vs petrol"
+          }
+        },
+        "petrol": {
+          "image": "/site-assets/main/hev/rav4-gasoline.avif",
+          "badge": "GASOLINE",
+          "title": "RAV4",
+          "subtitle": "2.0 <span style=\"color: #F30000 !important;\">PETROL</span>",
+          "fuel": {
+            "value": "7.5",
+            "unit": "l/100 km"
+          },
+          "power": {
+            "value": "203",
+            "unit": "hp"
+          }
+        }
+      },
+      {
+        "code": "lc300",
+        "name": "Land Cruiser 300",
+        "whiteIcon": "/site-assets/main/hev/lc300-white-icon-name.avif",
+        "blackIcon": "/site-assets/main/hev/lc300-black-icon-name.avif",
+        "tabImage": "/site-assets/main/hev/lc300-card.avif",
+        "hybrid": {
+          "image": "/site-assets/main/hev/lc300-hev.avif",
+          "badge": "HEV",
+          "title": "LAND CRUISER 300",
+          "subtitle": "HYBRID",
+          "pill": "No charging needed",
+          "fuel": {
+            "value": "10.9",
+            "unit": "l/100 km",
+            "delta": "-10% vs petrol"
+          },
+          "power": {
+            "value": "457",
+            "unit": "hp",
+            "delta": "+11.7% vs petrol"
+          }
+        },
+        "petrol": {
+          "image": "/site-assets/main/hev/lc300-gasoline.avif",
+          "badge": "GASOLINE",
+          "title": "LAND CRUISER 300",
+          "subtitle": "3.5 <span style=\"color: #F30000 !important;\">PETROL</span>",
+          "fuel": {
+            "value": "12.0",
+            "unit": "l/100 km"
+          },
+          "power": {
+            "value": "409",
+            "unit": "hp"
+          }
+        }
+      }
+    ]
+  },
+  "warranty": {
+    "id": "warranty",
+    "title": "HYBRID <span class=\"text-hev-gradient\">WARRANTY</span>",
+    "image": "/site-assets/main/hev/hev-year.avif",
+    "imageAspect": "2208/2307",
+    "imageAlt": "HEV 8 Year Warranty",
+    "items": [
+      {
+        "title": "8-YEAR COVERAGE",
+        "description": "The hybrid system is protected for a full 8 years from the initial registration date, providing extended protection."
+      },
+      {
+        "title": "APPLIES TO HYBRID SYSTEM",
+        "description": "Includes key components such as the battery pack, electric motor, inverter, and control modules."
+      },
+      {
+        "title": "LONG-TERM RELIABILITY",
+        "description": "Supports consistent performance and efficiency over time, helping maintain optimal fuel economy and seamless driving experience."
+      },
+      {
+        "title": "LOWER MAINTENANCE RISK",
+        "description": "Minimizes unexpected repair expenses related to complex hybrid technology, making ownership more predictable and cost-efficient."
+      }
+    ]
+  },
+  "technology": {
+    "id": "hev-technology",
+    "topBanner": "/site-assets/main/hev/l-t.avif",
+    "topBannerAlt": "HEV — Hybrid Electric Vehicle",
+    "title": "WHAT IS <span class=\"text-hev-gradient\">TOYOTA HYBRID</span> TECHNOLOGY?",
+    "description": "<b>Toyota Hybrid Technology</b> is an intelligent system that combines a gasoline engine and an electric motor to achieve maximum efficiency. It automatically switches between power sources or uses them together, ensuring an optimal balance of performance, fuel efficiency, and driving comfort.",
+    "desktopDiagram": "/site-assets/main/hev/en-hev-desktop-parts.avif",
+    "desktopDiagramAspect": "6025/2592",
+    "mobileDiagram": "/site-assets/main/hev/hev-mobile-parts.avif",
+    "mobileDiagramAspect": "440/249",
+    "diagramAlt": "HEV car cutaway",
+    "hotspots": [
+      {
+        "key": "engine",
+        "icon": "/site-assets/main/hev/hev-engine.avif",
+        "label": "Engine",
+        "isLeft": false,
+        "isTopLined": false,
+        "openedCoords": {
+          "top": 15,
+          "left": 10
+        },
+        "closedCoords": {
+          "top": 15,
+          "left": 8
+        },
+        "line": {
+          "x1": "18%",
+          "y1": "20%",
+          "x2": "23%",
+          "y2": "45%"
+        }
+      },
+      {
+        "key": "tire",
+        "icon": "/site-assets/main/hev/hev-tire.avif",
+        "label": "Power Split<br/>Device",
+        "isLeft": false,
+        "isTopLined": true,
+        "openedCoords": {
+          "left": 6,
+          "bottom": 7
+        },
+        "closedCoords": {
+          "left": 10,
+          "bottom": 7
+        },
+        "line": {
+          "x1": "15%",
+          "y1": "82%",
+          "x2": "28%",
+          "y2": "68%"
+        }
+      },
+      {
+        "key": "battery",
+        "icon": "/site-assets/main/hev/hev-battery.avif",
+        "label": "Battery",
+        "isLeft": true,
+        "isTopLined": false,
+        "openedCoords": {
+          "right": 5,
+          "top": 8
+        },
+        "closedCoords": {
+          "right": 10,
+          "top": 8
+        },
+        "line": {
+          "x1": "88%",
+          "y1": "18%",
+          "x2": "65%",
+          "y2": "55%"
+        }
+      },
+      {
+        "key": "inverter",
+        "icon": "/site-assets/main/hev/hev-inverter.avif",
+        "label": "Power Control<br/>Unit",
+        "isLeft": true,
+        "isTopLined": false,
+        "openedCoords": {
+          "right": 30,
+          "top": 0
+        },
+        "closedCoords": {
+          "right": 45,
+          "top": 0
+        },
+        "line": {
+          "x1": "60%",
+          "y1": "10%",
+          "x2": "28%",
+          "y2": "48%"
+        }
+      },
+      {
+        "key": "motor",
+        "icon": "/site-assets/main/hev/hev-motor.avif",
+        "label": "Motor",
+        "isLeft": true,
+        "isTopLined": true,
+        "openedCoords": {
+          "right": 17,
+          "bottom": 5
+        },
+        "closedCoords": {
+          "right": 22,
+          "bottom": 5
+        },
+        "line": {
+          "x1": "80%",
+          "y1": "85%",
+          "x2": "35%",
+          "y2": "62%"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "key": "engine",
+        "label": "Engine",
+        "title": "Gasoline engine",
+        "description": "the main source of power",
+        "image": "/site-assets/main/hev/l-1.avif"
+      },
+      {
+        "key": "motor",
+        "label": "Motor",
+        "title": "Electric motor",
+        "description": "improves fuel efficiency",
+        "image": "/site-assets/main/hev/l-2.avif"
+      },
+      {
+        "key": "battery",
+        "label": "Battery",
+        "title": "Hybrid Battery",
+        "description": "stores electrical energy",
+        "image": "/site-assets/main/hev/l-3.avif"
+      },
+      {
+        "key": "inverter",
+        "label": "Power Control Unit",
+        "title": "Power Control Unit",
+        "description": "converts electrical current",
+        "image": "/site-assets/main/hev/l-4.avif"
+      },
+      {
+        "key": "planetary",
+        "label": "Power Split Device",
+        "title": "Power Split Device",
+        "description": "distributes power between the engine and electric motor",
+        "image": "/site-assets/main/hev/l-5.avif"
+      }
+    ]
+  },
+  "history": {
+    "id": "hev-history",
+    "title": "<span class=\"text-hev-gradient\">HISTORY</span> OF HYBRIDS",
+    "description": "Toyota was the pioneer of hybrid technology. In 1997, with the launch of the Toyota Prius, it seemed like an experiment — but over time it became clear: this was the beginning of a hybrid revolution.",
+    "cards": [
+      {
+        "value": "20<span class=\"text-hev-gradient\">M+</span>",
+        "description": "Number of hybrids sold worldwide"
+      },
+      {
+        "value": "50<span class=\"text-hev-gradient\">%</span>",
+        "description": "Less CO₂ vs gasoline vehicles"
+      },
+      {
+        "value": "30–50<span class=\"text-hev-gradient\">%</span>",
+        "description": "Fuel savings achieved"
+      },
+      {
+        "value": "1997",
+        "description": "Year of the first mass-production"
+      }
+    ],
+    "image": "/site-assets/main/hev/en-map.avif",
+    "imageAspect": "6188/4180",
+    "mobileImage": "/site-assets/main/hev/en-mobile-map.avif",
+    "mobileImageAspect": "1568/6115",
+    "imageAlt": "Timeline of Toyota hybrid models"
+  },
+  "gallery": {
+    "id": "hev-gallery",
+    "title": "HYBRID MAKES <span class=\"text-hev-gradient\">LIFE EASIER</span>",
+    "heroBg": "/site-assets/main/hev/4-bg.avif",
+    "imageOne": "/toyota-icon.avif",
+    "imageOneAlt": "Toyota",
+    "imageTwo": "/site-assets/main/hev/hev-light.avif",
+    "imageTwoAlt": "HEV",
+    "heroHeading": "HYBRID IS THE FUTURE THAT IS ALREADY HERE",
+    "heroSubtitle": "What was once the future is today simply part of our everyday life",
+    "seeMore": "See more photos"
+  },
+  "contactForm": {
+    "id": "hev-contact",
+    "title": "GET IN TOUCH",
+    "subtitle": "Our specialists will contact you",
+    "buttonText": "Request a Call",
+    "image": "/site-assets/main/hev/c-bg.avif"
+  }
+}

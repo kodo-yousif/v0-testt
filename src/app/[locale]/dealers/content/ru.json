@@ -1,0 +1,43 @@
+{
+  "hero": {
+    "title": "<p>Дилеры TOYOTA<br/>в Центральной Азии</p>",
+    "subtitle": "<p>Сеть официальных дилеров Toyota в Узбекистане, Таджикистане и Туркменистане.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner (293d03c4-48e0-4843-bb5e-055c8c6f510d).avif?sv=2026-06-06&se=2094-07-30T21%3A26%3A40Z&sr=b&sp=r&sig=bXPXEAXM6usAgRFOXxMkjyTK3R6nma%2FktONo8hbm%2Fic%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/dealer-mobile (1dee6e9f-6281-4cdd-afab-352b37558f9f).avif?sv=2026-06-06&se=2094-07-30T21%3A26%3A40Z&sr=b&sp=r&sig=879rtC4AcAgf4tjVrr0Iw17FwL6UH%2BPjSdAMjtyMhfM%3D",
+    "cta": {
+      "action": "consultation",
+      "text": "Выбрать дилера",
+      "modalTitle": "Получить консультацию",
+      "modalButtonText": "Оставить заявку"
+    }
+  },
+  "countryMap": {
+    "title": "<p>Глобальное <span class='text-primary'>качество.</span> Локальное <span class='text-primary'>присутствие.</span></p>",
+    "description": "<p>Toyota объединяет мировые стандарты качества с локальным доверием, предлагая клиентам в Узбекистане, Таджикистане и Туркменистане автомобили, созданные для комфорта, безопасности и уверенного движения. Мы привносим глобальный опыт и философию бренда в каждый регион, чтобы предоставить первоклассный сервис, прозрачность и заботу на каждом этапе — от выбора автомобиля до его обслуживания.</p>",
+    "ctas": [
+      {
+        "action": "url",
+        "text": "Посетить сайт",
+        "url": "https://uzbekistan.toyota-centralasia.com/ru"
+      },
+      {
+        "action": "url",
+        "text": "Посетить сайт",
+        "url": "/soon"
+      },
+      {
+        "action": "url",
+        "text": "Посетить сайт",
+        "url": "/soon"
+      }
+    ]
+  },
+  "findMap": {
+    "title": "<p>Найдите свой <span class='text-primary'>Toyota-центр</span></p>",
+    "description": "<p>Используйте интерактивную карту, чтобы легко найти ближайшего официального дилера Toyota. Выберите страну и город, чтобы увидеть ближайшие автосалоны, ознакомиться с адресами, контактами и режимом работы. Для удобства вы можете перейти на сайт выбранного дилера, чтобы узнать больше или записаться на сервис.</p>"
+  },
+  "list": {
+    "title": "<p>Toyota <span class='text-primary'>объединяет</span> регион</p>",
+    "description": "<p>Заберите свою <span class='text-primary'>Toyota</span> с ближайшего дилерского центра</p>"
+  }
+}

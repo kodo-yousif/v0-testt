@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "id": "hero",
+    "title": "<p>TOYOTA В ТУРКМЕНИСТАНЕ</p>",
+    "description": "<p>От первых шагов до лидера автомобильного рынка региона — мы развиваемся вместе с вами.</p>",
+    "image": "/site-assets/turkmenistan/about/hero-desktop.avif",
+    "mobileImage": "/site-assets/turkmenistan/about/hero-mobile.avif",
+    "imageAlt": "Toyota RAV4 едет по городской магистрали",
+    "cta": {
+      "action": "url",
+      "text": "Узнать подробнее",
+      "url": "#timeline"
+    }
+  },
+  "timeline": {
+    "id": "timeline",
+    "title": "<p>История Toyota <span class='text-primary'>в Туркменистане</span></p>"
+  },
+  "story": {
+    "id": "story",
+    "title": "<p>Основание Toyota Central Asia (<span class='text-primary'>TCA</span>)</p>",
+    "items": [
+      {
+        "description": "<p>Toyota Central Asia — официальная региональная дистрибьюторская компания автомобилей, запчастей и аксессуаров Toyota. Компания обеспечивает поставку автомобилей, развитие дилерской сети и поддержку клиентов в Узбекистане, Туркменистане и Туркменистане.</p>",
+        "image": "/site-assets/turkmenistan/about/news-toyota-academy.avif",
+        "mobileImage": "/site-assets/turkmenistan/about/news-toyota-academy.avif"
+      },
+      {
+        "description": "<p>Toyota Central Asia укрепляет автомобильную отрасль региона, расширяя дилерскую сеть, внедряя современные стандарты сервиса и создавая новые рабочие места. Мы развиваемся вместе со страной и её людьми.</p>",
+        "image": "/site-assets/turkmenistan/about/dealers-card.avif",
+        "mobileImage": "/site-assets/turkmenistan/about/dealers-card.avif"
+      }
+    ]
+  },
+  "events": {
+    "id": "events",
+    "title": "<p>Знаковые <span class='text-primary'>события</span></p>",
+    "description": "<p>Подборка исторических и знаковых фотографий — от первых запусков до крупных мероприятий с клиентами и партнёрами — позволяет проследить путь компании от её зарождения до настоящего времени.</p>"
+  },
+  "news": {
+    "id": "news",
+    "title": "<span>Новости </span><span class='text-primary'>и статьи</span>"
+  }
+}

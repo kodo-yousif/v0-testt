@@ -1,0 +1,88 @@
+{
+  "hero": {
+    "title": "<p>Striving for excellence together</p>",
+    "description": "<p>At Toyota Central Asia, we value people, ideas, and growth. Every day is an opportunity to become better, find new solutions, and grow together as a team.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner (5ce2a135-51bd-4b6b-999a-6ed66d089838).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=TU6x%2FUpQCU8KYXR%2FN0ZHJM0j%2BW33LQsXb0Vxs9uidnQ%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner-mobile (51f19b2a-35a0-4cee-8f4f-2fc3af200e8d).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=Xr9CS8wRyapHxTvMrWWW7J5%2BXAGP384MB1lcS42cr10%3D",
+    "cta": {
+      "action": "url",
+      "url": "#philosophy",
+      "text": "Read more"
+    }
+  },
+  "showcase": {
+    "id": "philosophy",
+    "title": "<p>The <span class='text-primary'>Kaizen</span> philosophy</p>",
+    "subtitle": "<p>Kaizen is not just a word — it is the foundation of Toyota’s corporate culture.</p>",
+    "description": "<p>At Toyota Central Asia, we value people, ideas, and growth. Every day is an opportunity to become better, find new solutions, and grow together as a team.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/kaizen_37d2606e_1eb0_4fa3_9b2d_f001442f64af_1 (7e0676ce-d28d-4732-b5b8-67222e7d0be4).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=ChE4LNk56U74kQLdtHlyoRBM4a%2BIbhddQgnvXTUYVK4%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/kaizen mon (397b36ec-c0d1-4b17-b358-c06f86dec286).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=rwsvHnemDcsr2PKyqlPe5jCfrx9xtPO55Foh61yFg6k%3D"
+  },
+  "kaizen": {
+    "title": "<p>Kaizen (<span class='text-primary'>改善</span>)</p>",
+    "description": "<p>A Japanese philosophy of continuous improvement.For Toyota, it is more than a method — it is a mindset that unites all employees: striving to improve processes, enhance quality, care for the environment, and focus on customers.<br/> <br/>We believe that small steps lead to big results. Every employee can contribute to shared development — by proposing an idea, optimizing a process, or inspiring others.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/k (df22912b-2f52-4150-a0ee-4ea9a2884cf7).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=OUUB0Qv5e4m1FJOLXjG2FPBzcOSNXAgrCUHdhbGA0sU%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/k-m (48ea9654-3014-4ca1-bdf6-b91a8646a3f4).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=ywxYcp9uEhNuCQKFnk9ssrWjAdRt425XwLrRDwRIWag%3D"
+  },
+  "workCards": {
+    "id": "working-at-toyota",
+    "title": "<p>Working at <span class='text-primary'>Toyota Central Asia</span></p>",
+    "description": "<p>Working at Toyota Central Asia is an opportunity to become part of an international brand with strong values and respect for people.We create a comfortable and open environment where teamwork, responsibility, and the development of every employee matter.</p>",
+    "items": [
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-1 (10b28150-4b39-4f9c-ab3e-b12b387cdf9b).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=Rcp38xz0NFGASBKGMAl0dtpf8hi0BJXKb1RMEH75zeI%3D",
+        "title": "<p>Training and professional development programs</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-2 (e519ce9d-2a18-47ab-bb17-d351904dfd1c).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=7wkAeTdIbMzuFJRb%2FGYqTdnwXzlbL0imw65w2Lhh7GQ%3D",
+        "title": "<p>A transparent career growth system</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-3 (f39d6ec1-8e88-4a30-adac-5fdd638cb34b).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=ztiUGwR3FPONUTVdDGTg3bUOFqD6FyRXRFRHbNZFvO4%3D",
+        "title": "<p>Stability and confidence in the future</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-4 (4583d62a-5ff1-438d-95f9-724157241443).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=2LhDLcsrnU4kVBHwnSF6vW71bWX9ZXh03KTfCsUZVhY%3D",
+        "title": "<p>An environment where ideas, respect, and equal opportunities are valued</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-5 (df5e6543-22e4-49ee-9262-b8b5c23801f1).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=7s%2B2tzrkBTyo8ZXtjLieIYLfyEmVVtZmxhnoI86dWkk%3D",
+        "title": "<p>Corporate initiatives and participation in social projects</p>"
+      }
+    ]
+  },
+  "form": {
+    "id": "resume-form",
+    "title": "<p>I want to work</p>",
+    "description": "<p>Explore current Toyota Central Asia vacancies on our official pages.<br/><br/>We are constantly looking for talented professionals ready to share the brand’s values and move forward together with us.</p>",
+    "formTitle": "Fill out the form",
+    "formSubtitle": "Our HR specialists will contact you",
+    "formButtonText": "Send Application",
+    "linkedIn": {
+      "url": "https://www.linkedin.com/company/toyota-central-asia/?originalSubdomain=uz",
+      "text": "View vacancies"
+    },
+    "hh": {
+      "url": "https://hh.uz/employer/4073276",
+      "text": "View vacancies"
+    }
+  },
+  "grid": {
+    "title": "<p>Development and <span class='text-primary'>training</span></p>",
+    "description": "<p>Toyota Central Asia actively supports employee learning. We conduct internal trainings and courses on leadership, teamwork, and innovation. Every employee has the opportunity to learn and grow, developing their skills in the spirit of Kaizen.</p>"
+  },
+  "viewVacancies": {
+    "title": "<p><strong>start your journey with Toyota</strong></p>",
+    "description": "<p>At Toyota Central Asia, we are not just looking for employees — we are looking for like-minded people. If you are ready to grow, value teamwork, and want to contribute to a shared future — welcome to the Toyota family.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/e-s (90c6eeea-cad7-41b0-bb7a-05103dd922a6).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=1nosJsQNME664GfZW8AxWPWUavmQ16cuo0jSe%2BzYKBc%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/e-s-mobile (f8a70000-6507-4626-9a93-81c600154322).avif?sv=2026-06-06&se=2094-07-30T20%3A11%3A59Z&sr=b&sp=r&sig=I1c%2FOn6pfuuX8TqN4sHZZ5Kst4jJ%2BELNogxk%2FZ%2BtaCw%3D",
+    "linkedIn": {
+      "url": "https://www.linkedin.com/company/toyota-central-asia/?originalSubdomain=uz",
+      "text": "View vacancies"
+    },
+    "hh": {
+      "url": "https://hh.uz/employer/4073276",
+      "text": "View vacancies"
+    }
+  }
+}

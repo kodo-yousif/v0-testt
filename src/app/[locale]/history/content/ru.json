@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "title": "<p>ИСТОРИЯ TOYOTA</p><p>В ЦЕНТРАЛЬНОЙ АЗИИ</p>",
+    "subtitle": "<p>От первых шагов до лидера автомобильного рынка региона —<br/>мы развиваемся вместе с вами.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/main (69fe7283-24c8-4c71-ac5a-828bbcd30e77).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=PeqLt5I%2FRG5eueDj80YmixqMDUdn3dlrypaXjwuf0nQ%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/hyst_mob (95f547e5-00df-472b-80bf-a4d6ba74b514).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=ZNue0fd%2FSZraiQpsZWonXHkcWdusSWZCeYjns2OUQ%2BE%3D"
+  },
+  "story": {
+    "title": "<p>Toyota — это <span class='text-primary'>больше</span>, чем автомобиль</p>",
+    "items": [
+      {
+        "description": "<p><strong>Toyota Central Asia</strong> — официальный региональный дистрибьютор автомобилей Toyota, оригинальных запасных частей и сервисных услуг в Узбекистане, Таджикистане и Туркменистане. Компания зарегистрирована в Ташкенте и ведет деятельность в регионе с 2018 года. До июля 2026 года она работала под названием Summit Motors Central Asia, являясь частью глобальной сети Toyota под управлением японской корпорации <strong>Sumitomo Corporation.</strong></p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12345wrefwa4 (cb3fca71-6fca-45bc-aecd-6708bd3f5c66).avif?sv=2026-06-06&se=2094-08-25T19%3A49%3A59Z&sr=b&sp=r&sig=%2FneWbrDLNJvZyfUTqqlYnUfqXz7NLmeWCxHUlYMHLlE%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12345wrefwa4 (e07da966-44b2-477e-a49c-d32701626b2c).avif?sv=2026-06-06&se=2094-08-25T19%3A49%3A59Z&sr=b&sp=r&sig=j4P%2F9wFi7UbiCyrw7zSQV43OjdxdttoAzcrQuGmc7G0%3D"
+      },
+      {
+        "description": "<p><strong>Toyota Central Asia</strong> способствует развитию автомобильной отрасли региона, расширяя сеть официальных дилерских центров, обеспечивая стабильные поставки продукции Toyota и создавая возможности для профессионального развития специалистов через учебный центр <strong>Toyota Academy Central Asia.</strong></p>",
+        "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12345678qwertyuiasdfghj222_1 (bb983902-b03c-467c-bf21-a9ac0feaa380).avif?sv=2026-06-06&se=2094-08-25T19%3A49%3A59Z&sr=b&sp=r&sig=f19FgMFTSWN1pRE73KbbZMYk0MbMJDO7DMt%2B%2FoMSDAI%3D",
+        "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/12345678qwertyuiasdfghj222_1 (7045de6b-1ec4-4bf0-900d-d16850784508).avif?sv=2026-06-06&se=2094-08-25T19%3A49%3A59Z&sr=b&sp=r&sig=iBAbAfCDeHWIWcYbNdwC4wUW3w1ppVceKIIJ24VwWwk%3D"
+      }
+    ]
+  },
+  "timeline": {
+    "title": "<p>НАЧАЛО НАШЕГО <span class='text-primary'>ПУТИ</span></p>"
+  },
+  "pride": {
+    "title": "<p>НАША <span class='text-primary'>ГОРДОСТЬ</span></p>",
+    "description": "<p>Подборка исторических и знаковых событий — от первых запусков до крупных мероприятий с клиентами и партнерами — позволяет проследить путь компании от её зарождения до настоящего времени. На снимках отражены ключевые этапы развития, инновационные проекты и моменты взаимодействия с ведущими представителями отрасли.</p>"
+  },
+  "expandingHorizons": {
+    "title": "<p>Toyota сегодня — важная часть <span class='text-primary'>региона</span></p>",
+    "subtitle": "<p>расширение горизонтов</p>",
+    "description": "<p>Мы продолжаем развиваться, внедряя современные технологии, расширяя сеть и заботясь об окружающей среде. Toyota Central Asia сочетает инновации с традиционными ценностями, предлагая передовые и устойчивые решения, которые минимизируют воздействие на природу. Toyota Central Asia объединяет страны и культуры, стремясь к высочайшему уровню сервиса и надёжности.</p>",
+    "foregroundImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/main (d5eb37f1-5a09-4e67-913b-ed5db94548ee).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=rr4kG7zRxh6pOGQh7FQiP6Y%2BKuRz5ocF7EnNGtu72h0%3D",
+    "backgrounds": [
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/adudh (7357feb9-eea4-42fb-878c-a73482362baf).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=6B5GhLhx3YCXaYHehdswVldkAMz35ACt55uxGAoIzTs%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/tash 2 (ef0075d9-c6b5-4c66-a234-09cc6fa7bbf8).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=bCBrudYmM95ybuPFQnZEmwjo1rChL9MoR5iA8%2FHSot8%3D",
+      "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/turk (b04e15c8-94d1-4863-9c31-7e2d9119af3c).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=qoNHE8itJ%2Bxi%2FeM4qoJU6fBTyF5vOjiju0or%2BsxI3Do%3D"
+    ],
+    "stats": [
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-1 (42246419-ffa7-4aee-bd3f-666086ffcd88).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=wfUnwLyhOuAReG0rzwKxHbMri43NAf5VHmAN97QWfvE%3D",
+        "title": "<p>Дилерские</p><p>центры</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-2 (8a938060-f8fb-4ed7-8be3-d83355900443).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=iMQ8nl90ZjhYiJWwCUW0bRPvfjxD0ValVrh8XQUVy6k%3D",
+        "title": "<p>Местные</p><p>партнёры</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-3 (a7779d5e-fe9e-4976-897b-f660324e84fd).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=B4fhorJs%2FFETHGu4GUW4aPmPk7v%2BKkhEpFV%2F%2Bskxoso%3D",
+        "title": "<p>Экологические</p><p>инициативы</p>"
+      },
+      {
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/card-4 (97c4905f-9c90-416f-ac3f-36f6e1c7206b).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=oPLcxn4TxBs3ogfdVsWJN%2FcW9AoqDBHSGvoK%2BniXYgU%3D",
+        "title": "<p>Тысячи</p><p>довольных</p><p>клиентов</p>"
+      }
+    ]
+  },
+  "director": {
+    "title": "<p>Мы</p>",
+    "subtitle": "<p>Message from the Head Director of Toyota Central Asia</p>",
+    "description": "<p>не просто продаём автомобили. Мы создаём доверие, поддерживаем устойчивое развитие и движемся вперёд вместе с людьми региона.</p>"
+  },
+  "forward": {
+    "title": "<p>Двигаемся <span class='text-primary'>вперёд</span> вместе</p>",
+    "description": "<p>Toyota Central Asia продолжает строить будущее, где каждый житель региона получает доступ к лучшим автомобильным решениям. Узнайте больше о наших моделях, дилерскихцентрах и новых возможностях уже сегодня.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/last_block_34e1407c_855d_4a68_a79e_4b1cd10bafce_2 (ce0cb5d8-455f-4d89-8751-e2973b040ecb).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=0SmxnFALbELiaGA3azeM6%2FdZLPJtmmCW4OsyNC1K5ac%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/last_mob_d12613f1_7989_4678_b650_1710e8ecc5be_1sv (c7803c44-5a83-4e59-bb7b-d0574a4491ca).avif?sv=2026-06-06&se=2094-07-30T15%3A40%3A57Z&sr=b&sp=r&sig=QGnOIzGTyrSuP%2Bj6rh%2BgSHQzYAOtSbSMv11aMdQV0k0%3D",
+    "ctas": [
+      {
+        "text": "Найти дилера",
+        "url": "/dealers"
+      },
+      {
+        "text": "Ознакомиться с моделями",
+        "url": "/models"
+      },
+      {
+        "text": "Перейти на главную",
+        "url": "/"
+      }
+    ]
+  }
+}

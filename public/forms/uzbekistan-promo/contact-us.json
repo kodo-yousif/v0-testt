@@ -1,0 +1,78 @@
+{
+  "data": {
+    "brandId": "bArLe",
+    "recaptchaKey": "6LfOQ4MrAAAAAHFQjNO9OknYKpfgTp6LfphdyMzV",
+    "requestUrl": "https://tickets-functions-adp.azurewebsites.net/api/website/general-inquiry?production=true",
+    "extraPayload": {
+      "generalTicketType": "GeneralInquiry",
+      "message": "Quick Contact Us",
+      "regionId": "yde5d",
+      "additionalData": {
+        "regionId": "yde5d"
+      }
+    },
+    "localization": {
+      "en": {
+        "Form submitted successfully.": "Your Request been submitted successfully."
+      },
+      "ru": {
+        "Form submitted successfully.": "Ваш запрос успешно отправлен."
+      }
+    }
+  },
+  "requiredContext": {
+    "name": true,
+    "phone": true,
+    "companyBranchId": true
+  },
+  "tag": "div",
+  "id": "container",
+  "children": [
+    {
+      "name": "companyBranchId",
+      "branchApi": "https://identity-functions-adp.azurewebsites.net/api/website/company-branch?companyType=RetailerOrDealer&dropDownMode=true&regionId=yde5d",
+      "localization": {
+        "ru": {
+          "label": "Выбор дилера*",
+          "placeholder": "Выбор дилера*",
+          "require": "Требуется дилер"
+        }
+      }
+    },
+    {
+      "name": "name",
+      "localization": {
+        "en": {
+          "label": "Full name",
+          "placeholder": "Full name",
+          "require": "Full name is required",
+          "format": "Proper full name is required"
+        },
+        "ru": {
+          "label": "Ф.И.О имя",
+          "placeholder": "Ф.И.О имя",
+          "require": "Ф.И.О имя обязательно",
+          "format": "Введите корректное имя."
+        }
+      }
+    },
+    {
+      "name": "phone",
+      "countryCode": "UZ",
+      "localization": {
+        "en": {
+          "label": "Phone number",
+          "placeholder": "Phone number",
+          "require": "Phone number is required",
+          "format": "Phone number format is invalid"
+        },
+        "ru": {
+          "label": "Номер телефона",
+          "placeholder": "Номер телефона",
+          "require": "Номер телефона обязателен.",
+          "format": "Неверный формат номера телефона"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "hero": {
+    "id": "hero",
+    "title": "Услуги с добавленной<br />стоимостью",
+    "description": "<p>От первых шагов до лидера автомобильного рынка региона — мы развиваемся вместе с вами.</p>",
+    "image": "/site-assets/tajikistan/financing/hero-desktop.avif",
+    "mobileImage": "/site-assets/tajikistan/financing/hero-mobile.avif",
+    "imageAlt": "Тёмно-серый Toyota Land Cruiser 300 едет по городской улице вдоль деревьев",
+    "cta": {
+      "action": "url",
+      "text": "Рассрочка и автокредит",
+      "url": "#calculator"
+    }
+  },
+  "banks": {
+    "id": "banks",
+    "title": "Партнерские сети <span class='text-primary'>банков</span>",
+    "items": [
+      {
+        "icon": "/site-assets/tajikistan/financing/icon-partner-banks.avif",
+        "title": "Надёжные банки-партнёры",
+        "description": "Мы стремимся максимально быстро находить решения и держать вас в курсе на каждом этапе."
+      },
+      {
+        "icon": "/site-assets/tajikistan/financing/icon-rates.avif",
+        "title": "Выгодные ставки",
+        "description": "Специальные процентные ставки для покупателей автомобилей Toyota у официальных дилеров."
+      },
+      {
+        "icon": "/site-assets/tajikistan/financing/icon-fast-processing.avif",
+        "title": "Быстрое оформление",
+        "description": "Решение по заявке в течение одного рабочего дня — без лишних визитов и документов."
+      },
+      {
+        "icon": "/site-assets/tajikistan/financing/icon-transparent-terms.avif",
+        "title": "Прозрачные условия",
+        "description": "Прозрачность и скорость — ключевые принципы нашей работы с клиентами."
+      }
+    ],
+    "article": {
+      "title": "Финансирование от банков-партнёров",
+      "description": "Мы сотрудничаем с ведущими банками-партнёрами, чтобы предложить выгодные условия кредитования и рассрочки при покупке автомобиля Toyota. Мы стремимся максимально быстро находить решения и держать вас в курсе на каждом этапе. Прозрачность и скорость — ключевые принципы нашей работы с клиентами."
+    }
+  },
+  "calculator": {
+    "id": "calculator",
+    "title": "Рассрочка / <span class='text-primary'>автокредит</span>",
+    "modelStepLabel": "Выберите модель",
+    "variantStepLabel": "Выберите комплектацию",
+    "colorStepLabel": "Внешний вид",
+    "bankLabel": "Выберите банк-партнёр",
+    "conditionLabel": "Условия кредитования",
+    "downPaymentLabel": "Первоначальный взнос:",
+    "loanTermLabel": "Срок кредита:",
+    "monthsSuffix": "мес",
+    "minLabel": "min",
+    "maxLabel": "max",
+    "vehiclePriceLabel": "Стоимость автомобиля",
+    "vehiclePriceNote": "Уточняйте актуальные цены и наличие автомобилей у официальных дилеров.",
+    "rateLabel": "Годовая процентная ставка",
+    "loanAmountLabel": "Сумма кредита",
+    "monthlyPaymentLabel": "Ежемесячный платеж",
+    "unavailableLabel": "не выдаётся",
+    "currency": {
+      "variant": "сум",
+      "headline": "UZS",
+      "metric": "uzs",
+      "gap": " "
+    },
+    "thousandsSeparator": ".",
+    "colorsUnavailable": true,
+    "colorsUnavailableNote": "Передний и задний ракурсы для знакомства с дизайном модели.",
+    "initialModelIndex": 1,
+    "programmes": [
+      {
+        "id": "installment",
+        "label": "Рассрочка (0%)",
+        "defaults": {
+          "downPaymentPercent": 60,
+          "termMonths": 12
+        }
+      },
+      {
+        "id": "credit",
+        "label": "Автокредит",
+        "defaults": {
+          "downPaymentPercent": 45,
+          "termMonths": 36
+        }
+      }
+    ],
+    "banks": [
+      {
+        "id": "kapital",
+        "name": "Kapital Bank"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "individual",
+        "name": "Условия кредитования для физических лиц"
+      }
+    ],
+    "ctas": [
+      {
+        "action": "contactUs",
+        "text": "Связаться с нами",
+        "modalTitle": "Связаться с нами",
+        "modalButtonText": "Отправить"
+      }
+    ],
+    "models": [
+      {
+        "name": "Prado 250",
+        "subLabel": "PETROL",
+        "thumbnail": {
+          "image": "/site-assets/tajikistan/financing/calculator/model-prado-250.avif",
+          "imageAlt": "Toyota Land Cruiser Prado 250 спереди на тёмном фоне"
+        },
+        "nameImage": {
+          "image": "/site-assets/tajikistan/financing/calculator/lockup-prado.avif",
+          "imageAlt": "Toyota Land Cruiser Prado 250",
+          "aspectRatio": "1344/136",
+          "width": "50%"
+        },
+        "variants": [
+          {
+            "name": "Адванс",
+            "price": 970200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/prado-advance-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Адванс — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/prado-advance-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Адванс — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Комфорт",
+            "price": 1080200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/prado-comfort-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Комфорт — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/prado-comfort-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Комфорт — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Престиж",
+            "price": 1068200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/prado-prestige-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Престиж — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/prado-prestige-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Престиж — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Люкс",
+            "price": 1114200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/prado-luxury-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Люкс — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/prado-luxury-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Люкс — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6, 12],
+            "rates": [
+              [0, 0],
+              [0, 0],
+              [0, 0]
+            ]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [0, 7.11, 11.61, 13.95, null, null, null],
+              [0, 5.94, 10.79, 13.32, null, null, null],
+              [0, 4.56, 9.83, 12.57, 15.38, 16.8, 17.65],
+              [0, 2.93, 8.69, 11.69, 14.76, 16.31, 17.25],
+              [0, 0, 5.89, 9.19, 12.58, 14.3, 15.33],
+              [0, 0, 2.08, 6.24, 10.52, 12.68, 13.99],
+              [0, 0, 0, 1.21, 6.99, 9.93, 11.69]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Land Cruiser 300",
+        "subLabel": "Hybrid",
+        "thumbnail": {
+          "image": "/site-assets/tajikistan/financing/calculator/model-land-cruiser-300.avif",
+          "imageAlt": "Toyota Land Cruiser 300 спереди на тёмном фоне"
+        },
+        "nameImage": {
+          "image": "/site-assets/tajikistan/financing/calculator/lockup-land-cruiser-300.avif",
+          "imageAlt": "Toyota Land Cruiser 300",
+          "aspectRatio": "1273/218",
+          "width": "44%"
+        },
+        "variants": [
+          {
+            "name": "Элеганс",
+            "price": 1206200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-elegance-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Элеганс — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-elegance-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Элеганс — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Престиж",
+            "price": 1381200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-prestige-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Престиж — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-prestige-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Престиж — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Люкс",
+            "price": 1531200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-luxury-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Люкс — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-luxury-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Люкс — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "GR Sport",
+            "price": 1449200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-gr-sport-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 GR Sport — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-gr-sport-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 GR Sport — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Премиум",
+            "price": 1531200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-premium-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Премиум — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-premium-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Премиум — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Гибрид",
+            "price": 1562200000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-hybrid-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Гибрид — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/lc300-hybrid-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Гибрид — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6, 12],
+            "rates": [
+              [0, 0],
+              [0, 0],
+              [0, 0]
+            ]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [0, 7.11, 11.61, 13.95, null, null, null],
+              [0, 5.94, 10.79, 13.32, null, null, null],
+              [0, 4.56, 9.83, 12.57, 15.38, 16.8, 17.65],
+              [0, 2.93, 8.69, 11.69, 14.76, 16.31, 17.25],
+              [0, 0, 5.89, 9.19, 12.58, 14.3, 15.33],
+              [0, 0, 2.08, 6.24, 10.52, 12.68, 13.99],
+              [0, 0, 0, 1.21, 6.99, 9.93, 11.69]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Camry",
+        "subLabel": "Hybrid",
+        "thumbnail": {
+          "image": "/site-assets/tajikistan/financing/calculator/model-camry.avif",
+          "imageAlt": "Toyota Camry Hybrid спереди на тёмном фоне"
+        },
+        "nameImage": {
+          "image": "/site-assets/tajikistan/financing/calculator/lockup-camry.avif",
+          "imageAlt": "Toyota Camry Hybrid",
+          "aspectRatio": "1344/212",
+          "width": "46%"
+        },
+        "variants": [
+          {
+            "name": "Престиж Гибрид",
+            "price": 662100000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-camry.avif",
+              "imageAlt": "Toyota Camry Hybrid на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/camry-prestige-hybrid-front.avif",
+                "imageAlt": "Toyota Camry Hybrid Престиж Гибрид — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/camry-prestige-hybrid-rear.avif",
+                "imageAlt": "Toyota Camry Hybrid Престиж Гибрид — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6],
+            "rates": [[0], [0], [0]]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [6.91, 13.71, 16.22, 17.52, null, null, null],
+              [5.74, 13.07, 15.77, 17.17, null, null, null],
+              [4.37, 12.31, 15.24, 16.77, 18.32, 19.11, 19.59],
+              [2.75, 11.42, 14.62, 16.28, 17.98, 18.85, 19.36],
+              [0, 8.88, 12.41, 14.24, 16.11, 17.07, 17.64],
+              [0, 5.91, 10.34, 12.64, 14.99, 16.19, 16.9],
+              [0, 0.91, 6.84, 9.93, 13.1, 14.7, 15.67]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "RAV4",
+        "subLabel": "Hybrid",
+        "thumbnail": {
+          "image": "/site-assets/tajikistan/financing/calculator/model-rav4.avif",
+          "imageAlt": "Toyota RAV4 Hybrid спереди на тёмном фоне"
+        },
+        "variants": [
+          {
+            "name": "Премиум Гибрид",
+            "price": 662100000,
+            "hero": {
+              "image": "/site-assets/tajikistan/financing/calculator/hero-rav4.avif",
+              "imageAlt": "Toyota RAV4 Hybrid на дороге"
+            },
+            "images": [
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/rav4-premium-hybrid-front.avif",
+                "imageAlt": "Toyota RAV4 Hybrid Премиум Гибрид — спереди в три четверти"
+              },
+              {
+                "image": "/site-assets/tajikistan/financing/calculator/rav4-premium-hybrid-rear.avif",
+                "imageAlt": "Toyota RAV4 Hybrid Премиум Гибрид — сзади в три четверти"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6],
+            "rates": [[0], [0], [0]]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [6.91, 13.71, 16.22, 17.52, null, null, null],
+              [5.74, 13.07, 15.77, 17.17, null, null, null],
+              [4.37, 12.31, 15.24, 16.77, 18.32, 19.11, 19.59],
+              [2.75, 11.42, 14.62, 16.28, 17.98, 18.85, 19.36],
+              [0, 8.88, 12.41, 14.24, 16.11, 17.07, 17.64],
+              [0, 5.91, 10.34, 12.64, 14.99, 16.19, 16.9],
+              [0, 0.91, 6.84, 9.93, 13.1, 14.7, 15.67]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "insurance": {
+    "id": "insurance",
+    "title": "Toyota <span class='text-primary'>страхование</span>",
+    "items": [
+      {
+        "image": "/site-assets/tajikistan/financing/insurance/osago-documents.avif",
+        "imageAlt": "Руки с документами на страхование автомобиля и калькулятором на столе",
+        "tagline": "Страховка",
+        "title": "Обязательное страхование (OSAGO)",
+        "description": "Оформляется сразу при покупке, покрывает ответственность перед третьими лицами и обеспечивает юридическую защиту на дороге.",
+        "tags": ["Входит в пакет", "Оформление 1 день"],
+        "highlighted": false
+      },
+      {
+        "image": "/site-assets/tajikistan/financing/insurance/kasko-land-cruiser-300.avif",
+        "imageAlt": "Белый Toyota Land Cruiser 300 едет по горной дороге осенью",
+        "tagline": "Полная защита",
+        "title": "КАСКО — полная защита вашего авто",
+        "description": "Защищает ваш Toyota от ущерба, угона и стихийных бедствий. Включает ремонт с оригинальными запчастями исключительно в авторизованных сервисных центрах.",
+        "tags": ["Угон и ущерб", "Оригинал. запчасти"],
+        "highlighted": false
+      },
+      {
+        "image": "/site-assets/tajikistan/financing/insurance/dealer-toyota-academy.avif",
+        "imageAlt": "Автомобили Toyota перед дилерским центром Toyota Academy Central Asia",
+        "tagline": "Удобство",
+        "title": "Оформление<br />через дилера",
+        "description": "Всё происходит прямо в автосалоне — без лишних визитов и сложных процедур. Наши специалисты берут на себя всю документацию. Экономит ваше время и силы.",
+        "tags": ["Без очередей", "В день покупки"],
+        "highlighted": false
+      },
+      {
+        "image": "/site-assets/tajikistan/financing/insurance/partners-handshake.avif",
+        "imageAlt": "Рукопожатие клиента и представителя страховой компании",
+        "tagline": "Надёжность",
+        "title": "Надёжные страховые партнёры",
+        "description": "Только проверенные страховые компании с безупречной репутацией. Финансовая защита и поддержка в любых ситуациях — на протяжении всего срока владения автомобилем.",
+        "tags": ["Топ страховщики", "24/7 поддержка"],
+        "highlighted": false
+      }
+    ]
+  },
+  "tradeIn": {
+    "id": "trade-in",
+    "title": "Trade <span class='text-primary'>In</span>",
+    "heading": "<span class='font-semibold'>Программа</span> Trade-In от Toyota",
+    "description": "Обменяйте ваш автомобиль на новый Toyota с выгодной доплатой — быстро, безопасно и без хлопот.",
+    "image": "/site-assets/tajikistan/financing/trade-in-dealership.avif",
+    "imageAlt": "Белый Toyota Camry у дилерского центра Toyota, рядом второй автомобиль и проходящий покупатель",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Заявка и оценка",
+        "description": "Онлайн или в салоне",
+        "highlighted": false
+      },
+      {
+        "number": "02",
+        "title": "Осмотр авто",
+        "description": "Профессиональная диагностика",
+        "highlighted": true
+      },
+      {
+        "number": "03",
+        "title": "Оформление сделки",
+        "description": "За 1 день в салоне",
+        "highlighted": false
+      }
+    ],
+    "cards": [
+      {
+        "icon": "/site-assets/tajikistan/financing/trade-in/star-icon.avif",
+        "title": "Оценка за 30 мин",
+        "description": "Профессиональная диагностика и рыночная оценка без скрытых вычетов",
+        "highlighted": true
+      },
+      {
+        "icon": "/site-assets/tajikistan/financing/trade-in/hand-growth-icon.avif",
+        "title": "Выгода до $5 000",
+        "description": "Официальная надбавка по программе Toyota при обмене на новую модель",
+        "highlighted": false
+      },
+      {
+        "icon": "/site-assets/tajikistan/financing/trade-in/car-icon.avif",
+        "title": "Любое состояние",
+        "description": "Принимаем авто любого года и пробега. Все марки и модели",
+        "highlighted": true
+      },
+      {
+        "icon": "/site-assets/tajikistan/financing/trade-in/clock-icon.avif",
+        "title": "Сделка за 1 день",
+        "description": "Все документы оформляем в салоне. Уедете на новом Toyota сегодня",
+        "highlighted": false
+      }
+    ],
+    "formTitle": "Обменяйте Toyota выгодно",
+    "formSubtitle": "Наши специалисты свяжутся с вами",
+    "formButtonText": "Отправить заявку",
+    "formStructureUrl": "/forms/tajikistan/test-drive.json"
+  }
+}

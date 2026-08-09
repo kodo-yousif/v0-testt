@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "id": "hero"
+  },
+  "more": {
+    "id": "more",
+    "title": "More",
+    "items": [
+      {
+        "title": "Models of cars",
+        "image": "/site-assets/uzbekistan/home/models-card.avif",
+        "imageAlt": "Toyota Land Cruiser, Camry and Land Cruiser 300 front views side by side",
+        "cta": {
+          "action": "url",
+          "text": "Learn more",
+          "url": "/models/lc300-hev"
+        }
+      },
+      {
+        "title": "Test-Drive",
+        "image": "/site-assets/uzbekistan/home/test-drive-card.avif",
+        "imageAlt": "Toyota Camry interior with steering wheel and multimedia display",
+        "cta": {
+          "action": "testDrive",
+          "text": "Learn more"
+        }
+      },
+      {
+        "title": "Dealers",
+        "image": "/site-assets/uzbekistan/about/dealers-card.avif",
+        "imageAlt": "Toyota dealership showroom exterior in Uzbekistan",
+        "cta": {
+          "action": "url",
+          "text": "Learn more",
+          "url": "/dealers"
+        }
+      }
+    ]
+  },
+  "promo": {
+    "id": "promo-models",
+    "title": "<span>Models </span><span class='text-primary'>promo</span>"
+  },
+  "news": {
+    "id": "news",
+    "title": "<span>Country </span><span class='text-primary'>news</span>"
+  },
+  "testDrive": {
+    "id": "test-drive",
+    "title": "Form",
+    "image": "/site-assets/uzbekistan/home/test-drive-form.avif",
+    "imageAlt": "Toyota Land Cruiser on a mountain road above the city at sunset",
+    "heading": "Book a test drive",
+    "description": "Please fill out the form and book a test drive at a time and place convenient for you.",
+    "optionsLabel": "Choose the option that suits you",
+    "options": [
+      {
+        "id": "test-drive",
+        "text": "Book a test drive",
+        "formType": "testDrive",
+        "structureUrl": "/forms/uzbekistan/test-drive.json",
+        "formTitle": "Book a test drive",
+        "formSubtitle": "Our specialists will get in touch with you",
+        "formButtonText": "Submit request"
+      },
+      {
+        "id": "consultation",
+        "text": "Get a consultation",
+        "formType": "inquiry",
+        "structureUrl": "/forms/uzbekistan/consultation.json",
+        "formTitle": "Get a consultation",
+        "formSubtitle": "Our specialists will get in touch with you",
+        "formButtonText": "Submit request"
+      },
+      {
+        "id": "trade-in",
+        "text": "Trade-in valuation",
+        "formType": "inquiry",
+        "structureUrl": "/forms/uzbekistan/consultation.json",
+        "formTitle": "Trade-in valuation",
+        "formSubtitle": "Our specialists will get in touch with you",
+        "formButtonText": "Submit request",
+        "extraPayload": {
+          "subject": "trade-in"
+        }
+      }
+    ]
+  }
+}

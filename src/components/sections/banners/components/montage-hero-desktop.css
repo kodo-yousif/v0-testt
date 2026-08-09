@@ -1,0 +1,19 @@
+.vertical-dash {
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(to bottom, #000 0%, #ff0000 50%, #666 100%);
+
+  /* Create dashed effect */
+  mask-image: repeating-linear-gradient(
+    to bottom,
+    #000 0 5px,
+    /* dash length */ transparent 5px 10px /* gap */
+  );
+  -webkit-mask-image: repeating-linear-gradient(
+    to bottom,
+    #000 0 5px,
+    transparent 5px 10px
+  );
+
+  border-radius: 50px;
+}

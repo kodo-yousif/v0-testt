@@ -1,0 +1,138 @@
+{
+  "data": {
+    "brandId": "bArLe",
+    "recaptchaKey": "6LfOQ4MrAAAAAHFQjNO9OknYKpfgTp6LfphdyMzV",
+    "requestUrl": "https://tickets-functions-adp.azurewebsites.net/api/website/test-drive?production=true",
+    "extraPayload": {
+      "regionId": "mpAZd"
+    },
+    "truncatedFields": {
+      "lastName": "lastName"
+    },
+    "localization": {
+      "en": {
+        "Form submitted successfully.": "Your Request been submitted successfully."
+      },
+      "ru": {
+        "Form submitted successfully.": "Ваш запрос успешно отправлен."
+      }
+    }
+  },
+  "requiredContext": {
+    "name": true,
+    "lastName": true,
+    "email": true,
+    "phone": true,
+    "companyBranchId": true
+  },
+  "tag": "div",
+  "id": "container",
+  "children": [
+    {
+      "tag": "div",
+      "id": "inputs_2_col_wrapper",
+      "children": [
+        {
+          "name": "name",
+          "localization": {
+            "en": {
+              "label": "First name",
+              "placeholder": "First name",
+              "require": "First name is required",
+              "format": "Proper first name is required"
+            },
+            "ru": {
+              "label": "Имя",
+              "placeholder": "Имя",
+              "require": "Требуется имя",
+              "format": "Требуется правильное имя"
+            }
+          }
+        },
+        {
+          "name": "lastName",
+          "localization": {
+            "en": {
+              "label": "Last name",
+              "placeholder": "Last name",
+              "require": "Last name is required",
+              "format": "Proper last name is required"
+            },
+            "ru": {
+              "label": "Фамилия",
+              "placeholder": "Фамилия",
+              "require": "Требуется фамилия",
+              "format": "Требуется правильная фамилия"
+            }
+          }
+        },
+        {
+          "name": "email",
+          "localization": {
+            "en": {
+              "label": "Email address",
+              "placeholder": "Email address",
+              "format": "Must be a valid email",
+              "require": "Email is required"
+            },
+            "ru": {
+              "label": "Адрес электронной почты",
+              "placeholder": "Адрес электронной почты",
+              "format": "Должен быть действительный адрес электронной почты",
+              "require": "Адрес электронной почты обязателен"
+            }
+          }
+        },
+        {
+          "name": "phone",
+          "countryCode": "TJ",
+          "localization": {
+            "en": {
+              "label": "Phone number",
+              "placeholder": "Phone number",
+              "require": "Phone number is required",
+              "format": "Phone number format is invalid"
+            },
+            "ru": {
+              "label": "Номер телефона",
+              "placeholder": "Номер телефона",
+              "require": "Номер телефона обязателен.",
+              "format": "Неверный формат номера телефона"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "companyBranchId",
+      "branchApi": "https://identity-functions-adp.azurewebsites.net/api/website/company-branch?companyType=RetailerOrDealer&dropDownMode=true&regionId=mpAZd",
+      "localization": {
+        "en": {
+          "label": "Choose a dealer",
+          "placeholder": "Choose a dealer",
+          "require": "Dealer is required"
+        },
+        "ru": {
+          "label": "Выбор дилера",
+          "placeholder": "Выбор дилера",
+          "require": "Требуется дилер"
+        }
+      }
+    },
+    {
+      "name": "message",
+      "localization": {
+        "en": {
+          "label": "Tell us about yourself...",
+          "placeholder": "Tell us about yourself...",
+          "format": "Must be 10 characters or more"
+        },
+        "ru": {
+          "label": "Расскажите о себе...",
+          "placeholder": "Расскажите о себе...",
+          "format": "Должно быть 10 символов или более"
+        }
+      }
+    }
+  ]
+}

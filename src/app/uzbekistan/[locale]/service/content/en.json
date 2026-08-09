@@ -1,0 +1,333 @@
+{
+  "hero": {
+    "id": "hero",
+    "image": "/site-assets/uzbekistan/service/hero-desktop.avif",
+    "mobileImage": "/site-assets/uzbekistan/service/hero-mobile.avif",
+    "imageAlt": "Toyota vehicles on lifts inside an official service centre workshop",
+    "title": "Service and technical inspection",
+    "description": "Keep your Toyota performing at its best with certified service and genuine parts.",
+    "highlights": [
+      {
+        "label": "3-years package",
+        "anchor": "#services"
+      },
+      {
+        "label": "Warranty",
+        "anchor": "#warranty"
+      },
+      {
+        "label": "HEV warranty",
+        "anchor": "#warranty"
+      }
+    ],
+    "primaryCta": {
+      "action": "url",
+      "text": "Learn more",
+      "url": "#services"
+    },
+    "secondaryCta": {
+      "action": "url",
+      "text": "VIN Check",
+      "url": "#lookup"
+    },
+    "badgeImage": "/site-assets/uzbekistan/service/service-care-badge.avif",
+    "badgeAlt": "Toyota Service Care seal"
+  },
+  "services": {
+    "id": "services",
+    "title": "Customer <span class='text-primary'>support</span>",
+    "description": "The Land Cruiser 300 1HEV combines a powerful hybrid powertrain (a gasoline V6 Twin Turbo and an electric motor) delivering a combined output of around 441 hp and more than 650 Nm of torque. Thanks to a modern 10-speed automatic transmission and intelligent all-wheel drive, the newcomer guarantees confident progress both on city roads and over the toughest off-road terrain.",
+    "featured": {
+      "image": "/site-assets/uzbekistan/service/card-periodic-maintenance.avif",
+      "imageAlt": "Toyota technician in a branded cap checking a vehicle's steering at a service centre",
+      "title": "Periodic maintenance",
+      "description": "Scheduled maintenance according to Toyota's service plan",
+      "badge": "Main service"
+    },
+    "items": [
+      {
+        "image": "/site-assets/uzbekistan/service/card-diagnostics.avif",
+        "imageAlt": "Toyota specialist filling in a diagnostics sheet over an open engine bay",
+        "title": "Diagnostics",
+        "description": "Computer diagnostics with genuine Toyota equipment"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/card-engine-transmission.avif",
+        "imageAlt": "Toyota Land Cruiser engine bay with the V6 Twin Turbo unit",
+        "title": "Engine &amp; transmission",
+        "description": "Engine and gearbox repairs"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/card-brake-service.avif",
+        "imageAlt": "Mechanic servicing a brake disc and caliper on a lifted vehicle",
+        "title": "Brake service",
+        "description": "Brake system service"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/card-tire-services.avif",
+        "imageAlt": "Mechanic tightening wheel bolts with a pneumatic impact wrench",
+        "title": "Tire services",
+        "description": "Tire fitting, balancing, storage"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/card-suspension-battery.avif",
+        "imageAlt": "Technician fitting a battery into a Toyota engine compartment",
+        "title": "Suspension + battery",
+        "description": "Suspension check and battery inspection"
+      }
+    ],
+    "wideImage": {
+      "image": "/site-assets/uzbekistan/service/card-engine-block.avif",
+      "mobileImage": "/site-assets/uzbekistan/service/card-engine-block-mobile.avif",
+      "imageAlt": "Engine cylinder block on a stand in front of a Toyota raised on a lift"
+    }
+  },
+  "why": {
+    "id": "why",
+    "label": "TRUST",
+    "title": "WHY<br/>TOYOTA <span class='text-primary'>SERVICE</span>",
+    "image": "/site-assets/uzbekistan/service/why-desktop.avif",
+    "mobileImage": "/site-assets/uzbekistan/service/why-mobile.avif",
+    "imageAlt": "Toyota-certified technician tightening the wheel bolts of a lifted vehicle in a service centre workshop",
+    "items": [
+      {
+        "title": "Certified Toyota Technicians",
+        "description": "All specialists hold official Toyota certification and take part in regular factory training programs"
+      },
+      {
+        "title": "Genuine Toyota Parts",
+        "description": "Only genuine Toyota spare parts with the official manufacturer's warranty"
+      },
+      {
+        "title": "Advanced Diagnostic Equipment",
+        "description": "Genuine Toyota diagnostic equipment for precise detection of any malfunction"
+      },
+      {
+        "title": "Fast & Reliable Service",
+        "description": "Deadlines kept, transparent pricing and a warranty on all completed work"
+      }
+    ]
+  },
+  "booking": {
+    "id": "booking",
+    "title": "Online <span class='text-primary'>booking</span>",
+    "image": "/site-assets/uzbekistan/service/booking-dealership.avif",
+    "imageAlt": "Official Toyota UZINAVTO dealership building with the branded signage",
+    "steps": [
+      {
+        "title": "FILL OUT THE FORM",
+        "description": "Specify the model, a convenient date and the type of service you need"
+      },
+      {
+        "title": "DEALER CONFIRMATION",
+        "description": "An authorised dealer representative will contact you for confirmation"
+      },
+      {
+        "title": "COME IN FOR SERVICE",
+        "description": "Thanks to your request the dealer will prepare the technician and parts in advance"
+      }
+    ],
+    "formTitle": "TRADE IN YOUR TOYOTA PROFITABLY",
+    "formSubtitle": "Our specialists will get in touch with you",
+    "formButtonText": "Submit request",
+    "formStructureUrl": "/forms/uzbekistan/test-drive.json"
+  },
+  "mileage": {
+    "id": "mileage",
+    "title": "Maintenance by <span class='text-primary'>mileage</span>",
+    "description": "Advice and support are provided by specialists trained to Toyota standards. That guarantees accurate recommendations and a high standard of service.Our support team is available 24/7 so you can get help at any time. We respond promptly to enquiries and help resolve any issue,",
+    "kmSuffix": "km",
+    "intervals": [
+      {
+        "value": "1",
+        "unit": "K",
+        "heading": "MINOR SERVICE — <span class='text-primary font-semibold'>1,000</span> KM",
+        "description": "Inspection of a new vehicle, fluid level checks and re-torquing of all fasteners",
+        "services": [
+          "Body inspection",
+          "Fluid check",
+          "Systems diagnostics",
+          "Fastener re-torque"
+        ]
+      },
+      {
+        "value": "10",
+        "unit": "K",
+        "heading": "SCHEDULED SERVICE — <span class='text-primary font-semibold'>10,000</span> KM",
+        "description": "Engine oil and oil filter change, brake system and tyre inspection",
+        "services": [
+          "Engine oil change",
+          "Oil filter change",
+          "Brake system",
+          "Tyre inspection"
+        ]
+      },
+      {
+        "value": "20",
+        "unit": "K",
+        "heading": "SCHEDULED SERVICE — <span class='text-primary font-semibold'>20,000</span> KM",
+        "description": "Oil and filter change, suspension check and electronic systems diagnostics",
+        "services": [
+          "Engine oil change",
+          "Oil filter change",
+          "Cabin filter",
+          "Suspension",
+          "Electronics"
+        ]
+      },
+      {
+        "value": "30",
+        "unit": "K",
+        "heading": "EXTENDED SERVICE — <span class='text-primary font-semibold'>30,000</span> KM",
+        "description": "Air and cabin filter replacement, suspension and brake component inspection",
+        "services": [
+          "Engine oil change",
+          "Air filter change",
+          "Cabin filter",
+          "Brake system",
+          "Suspension"
+        ]
+      },
+      {
+        "value": "40",
+        "unit": "K",
+        "heading": "SCHEDULED SERVICE — <span class='text-primary font-semibold'>40,000</span> KM",
+        "description": "Oil and filter change, cooling system and steering inspection",
+        "services": [
+          "Engine oil change",
+          "Oil filter change",
+          "Cooling system",
+          "Steering"
+        ]
+      },
+      {
+        "value": "50",
+        "unit": "K",
+        "heading": "MAJOR SERVICE — <span class='text-primary font-semibold'>50,000</span> KM",
+        "description": "Full inspection of all systems, timing belt and transmission fluid change, detailed brake inspection",
+        "services": [
+          "Steering",
+          "Brake system",
+          "Engine oil change",
+          "Oil filter change",
+          "Air filter change",
+          "Electronics",
+          "Engine"
+        ]
+      },
+      {
+        "value": "60",
+        "unit": "K",
+        "heading": "EXTENDED SERVICE — <span class='text-primary font-semibold'>60,000</span> KM",
+        "description": "Oil and filter change, brake fluid and suspension component inspection",
+        "services": [
+          "Engine oil change",
+          "Oil filter change",
+          "Brake fluid",
+          "Suspension",
+          "Diagnostics"
+        ]
+      },
+      {
+        "value": "70",
+        "unit": "K",
+        "heading": "SCHEDULED SERVICE — <span class='text-primary font-semibold'>70,000</span> KM",
+        "description": "Scheduled maintenance with fuel system inspection and spark plug replacement",
+        "services": [
+          "Engine oil change",
+          "Spark plugs",
+          "Fuel system",
+          "Diagnostics"
+        ]
+      },
+      {
+        "value": "80",
+        "unit": "K",
+        "heading": "EXTENDED SERVICE — <span class='text-primary font-semibold'>80,000</span> KM",
+        "description": "Oil and full filter change, drive belt and exhaust system inspection",
+        "services": [
+          "Engine oil change",
+          "Air filter change",
+          "Drive belts",
+          "Exhaust system",
+          "Electronics"
+        ]
+      },
+      {
+        "value": "90",
+        "unit": "K",
+        "heading": "SCHEDULED SERVICE — <span class='text-primary font-semibold'>90,000</span> KM",
+        "description": "Oil and filter change, steering and suspension component inspection",
+        "services": [
+          "Engine oil change",
+          "Oil filter change",
+          "Steering",
+          "Suspension"
+        ]
+      },
+      {
+        "value": "100",
+        "unit": "K",
+        "heading": "MAJOR SERVICE — <span class='text-primary font-semibold'>100,000</span> KM",
+        "description": "Complete vehicle overhaul: every system, assembly and consumable per the Toyota schedule",
+        "services": [
+          "Full diagnostics",
+          "All fluids",
+          "All filters",
+          "Brake system",
+          "Suspension",
+          "Engine"
+        ]
+      }
+    ]
+  },
+  "lookup": {
+    "id": "lookup",
+    "image": "/site-assets/uzbekistan/service/lookup-vehicle.avif",
+    "mobileImage": "/site-assets/uzbekistan/service/lookup-vehicle-mobile.avif",
+    "imageAlt": "Toyota Land Cruiser shown as a transparent X-ray view revealing its internal components",
+    "formTitle": "Lookup your <span class='text-primary'>vehicle</span>",
+    "formSubtitle": "Toyota Special Service Campaigns provide free repairs or inspections for specific vehicle issues. Please enter your information below to see your free services.",
+    "formDescription": "By submitting this form, you agree to the processing of your personal data in accordance with our Privacy Policy <sup style='color:#C10E0F;'>*</sup>",
+    "formButtonText": "Submit"
+  },
+  "warranty": {
+    "id": "warranty",
+    "title": "<span class='text-primary'>Warranty</span>",
+    "description": "The Land Cruiser 300 1HEV combines a powerful hybrid powertrain (a gasoline V6 Twin Turbo and an electric motor) delivering a combined output of around 441 hp and more than 650 Nm of torque. Thanks to a modern 10-speed automatic transmission and intelligent all-wheel drive, the newcomer guarantees confident progress both on city roads and over the toughest off-road terrain.",
+    "items": [
+      {
+        "image": "/site-assets/uzbekistan/service/warranty-factory.avif",
+        "imageAlt": "A hand holding a transparent shield with a check mark, symbolising the Toyota factory warranty",
+        "icon": "/site-assets/uzbekistan/service/icon-warranty-factory.avif",
+        "iconAlt": "Shield and wrench icon",
+        "title": "Official factory warranty",
+        "description": "Toyota provides a manufacturer's warranty that covers the vehicle's main units and assemblies for the set period or mileage."
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/warranty-maintenance.avif",
+        "imageAlt": "A hand in a red work glove giving a thumbs up",
+        "icon": "/site-assets/uzbekistan/service/icon-warranty-maintenance.avif",
+        "iconAlt": "Service sheet icon with completed maintenance checks",
+        "title": "Warranty with regular servicing",
+        "description": "The warranty stays in force only when maintenance is carried out at official Toyota dealers."
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/warranty-corrosion.avif",
+        "imageAlt": "A hand holding a metal body panel with light glinting off its edge",
+        "icon": "/site-assets/uzbekistan/service/icon-warranty-corrosion.avif",
+        "iconAlt": "Shield with a check mark icon",
+        "title": "Perforation corrosion warranty",
+        "description": "A Toyota body is protected against perforation rust provided the operating and servicing conditions are met"
+      },
+      {
+        "image": "/site-assets/uzbekistan/service/warranty-powertrain.avif",
+        "imageAlt": "A hand holding a chrome wrench",
+        "icon": "/site-assets/uzbekistan/service/icon-warranty-powertrain.avif",
+        "iconAlt": "Shield with wrench and inspection mark icon",
+        "title": "Powertrain warranty",
+        "description": "The engine and transmission are covered by a separate extended warranty, giving the owner extra reliability and peace of mind."
+      }
+    ]
+  }
+}

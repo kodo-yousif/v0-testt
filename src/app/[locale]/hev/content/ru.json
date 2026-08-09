@@ -1,0 +1,410 @@
+{
+  "banner": {
+    "id": "hev-banner",
+    "image": "/site-assets/main/hev/banner.avif",
+    "mobileImage": "/site-assets/main/hev/mb-banner.avif",
+    "imageAlt": "Гибридный автомобиль HEV на фоне города",
+    "title": "ГИБРИДНАЯ ТЕХНОЛОГИЯ",
+    "description": "Гибридная установка — это будущее автомобильной индустрии.",
+    "pillButtons": [
+      {
+        "label": "Экономия топлива",
+        "iconSrc": "/site-assets/main/hev/hev-efficiency-icon.avif",
+        "anchor": "#compare"
+      },
+      {
+        "label": "Мощность",
+        "iconSrc": "/site-assets/main/hev/hev-power-icon.avif",
+        "anchor": "#compare"
+      },
+      {
+        "label": "Без подзарядки",
+        "iconSrc": "/site-assets/main/hev/hev-no-engine-icon.avif",
+        "anchor": "#compare"
+      },
+      {
+        "label": "Гарантия 8 лет",
+        "anchor": "#warranty"
+      }
+    ]
+  },
+  "comparison": {
+    "id": "compare",
+    "texts": {
+      "sectionTitle": "ГИБРИДЫ С <span style=\"color:#004280;\">АНАЛОГАМИ</span>",
+      "reserveTestDrive": "Записаться на тест-драйв",
+      "bookNow": "Записаться",
+      "vs": "VS",
+      "fuelLabel": "РАСХОД ТОПЛИВА",
+      "powerLabel": "МОЩНОСТЬ"
+    },
+    "icons": {
+      "fuel": "/site-assets/main/hev/fuel-icon.avif",
+      "power": "/site-assets/main/hev/power-icon.avif",
+      "hevLight": "/site-assets/main/hev/hev-light.avif",
+      "hevDark": "/site-assets/main/hev/hev-dark.avif",
+      "gasoline": "/site-assets/main/hev/gasoline.avif"
+    },
+    "features": [
+      {
+        "image": "/site-assets/main/hev/efficiency-list.avif",
+        "title": "ЭКОНОМИЯ ТОПЛИВА",
+        "content": "<ul><li>Экономия топлива до 30–50%</li><li>Гибрид отключает двигатель в пробках</li><li>Снижает расход топлива</li></ul>"
+      },
+      {
+        "image": "/site-assets/main/hev/power-list.avif",
+        "title": "МОЩНОСТЬ",
+        "content": "<ul><li>Мгновенный крутящий момент с места</li><li>Быстрый и плавный разгон</li><li>Уверенные обгоны без задержек</li></ul>"
+      },
+      {
+        "image": "/site-assets/main/hev/charging-list.avif",
+        "title": "БЕЗ ЗАРЯДКИ",
+        "content": "<ul><li>Не требует зарядки от сети</li><li>Батарея заряжается при движении и торможении</li><li>Заправка как у обычного авто</li></ul>"
+      }
+    ],
+    "models": [
+      {
+        "code": "camry",
+        "name": "Camry",
+        "whiteIcon": "/site-assets/main/hev/camry-white-icon-name.avif",
+        "blackIcon": "/site-assets/main/hev/camry-black-icon-name.avif",
+        "tabImage": "/site-assets/main/hev/camry-card.avif",
+        "hybrid": {
+          "image": "/site-assets/main/hev/camry-hev.avif",
+          "badge": "HEV",
+          "title": "CAMRY",
+          "subtitle": "ГИБРИД",
+          "pill": "Не требует подзарядки",
+          "fuel": {
+            "value": "5.0",
+            "unit": "л/100 км",
+            "delta": "-40% vs бензиновый"
+          },
+          "power": {
+            "value": "225",
+            "unit": "л.с.",
+            "delta": "+30% vs бензиновый"
+          }
+        },
+        "petrol": {
+          "image": "/site-assets/main/hev/camry-petrol.avif",
+          "badge": "БЕНЗИН",
+          "title": "CAMRY",
+          "subtitle": "2.5 <span style=\"color: #F30000 !important;text-shadow: 0 0 1px rgba(0, 0, 0, 0.3);\">БЕНЗИНОВЫЙ ДВИГАТЕЛЬ</span>",
+          "fuel": {
+            "value": "8.0",
+            "unit": "л/100 км"
+          },
+          "power": {
+            "value": "204",
+            "unit": "л.с."
+          }
+        }
+      },
+      {
+        "code": "rav4",
+        "name": "RAV4",
+        "whiteIcon": "/site-assets/main/hev/rav4-white-icon-name.avif",
+        "blackIcon": "/site-assets/main/hev/rav4-black-icon-name.avif",
+        "tabImage": "/site-assets/main/hev/rav4-card.avif",
+        "hybrid": {
+          "image": "/site-assets/main/hev/rav4-hev.avif",
+          "badge": "HEV",
+          "title": "RAV4",
+          "subtitle": "ГИБРИД",
+          "pill": "Не требует подзарядки",
+          "fuel": {
+            "value": "4.5",
+            "unit": "л/100 км",
+            "delta": "-40% vs бензиновый"
+          },
+          "power": {
+            "value": "226",
+            "unit": "л.с.",
+            "delta": "+11% vs бензиновый"
+          }
+        },
+        "petrol": {
+          "image": "/site-assets/main/hev/rav4-gasoline.avif",
+          "badge": "БЕНЗИН",
+          "title": "RAV4",
+          "subtitle": "2.0 <span style=\"color: #F30000 !important;text-shadow: 0 0 1px rgba(0, 0, 0, 0.3);\">БЕНЗИНОВЫЙ ДВИГАТЕЛЬ</span>",
+          "fuel": {
+            "value": "7.5",
+            "unit": "л/100 км"
+          },
+          "power": {
+            "value": "203",
+            "unit": "л.с."
+          }
+        }
+      },
+      {
+        "code": "lc300",
+        "name": "Land Cruiser 300",
+        "whiteIcon": "/site-assets/main/hev/lc300-white-icon-name.avif",
+        "blackIcon": "/site-assets/main/hev/lc300-black-icon-name.avif",
+        "tabImage": "/site-assets/main/hev/lc300-card.avif",
+        "hybrid": {
+          "image": "/site-assets/main/hev/lc300-hev.avif",
+          "badge": "HEV",
+          "title": "LAND CRUISER 300",
+          "subtitle": "ГИБРИД",
+          "pill": "Не требует подзарядки",
+          "fuel": {
+            "value": "10.9",
+            "unit": "л/100 км",
+            "delta": "-10% vs бензиновый"
+          },
+          "power": {
+            "value": "457",
+            "unit": "л.с.",
+            "delta": "+11.7% vs бензиновый"
+          }
+        },
+        "petrol": {
+          "image": "/site-assets/main/hev/lc300-gasoline.avif",
+          "badge": "БЕНЗИН",
+          "title": "LAND CRUISER 300",
+          "subtitle": "3.5 <span style=\"color: #F30000 !important;text-shadow: 0 0 1px rgba(0, 0, 0, 0.3);\">БЕНЗИНОВЫЙ ДВИГАТЕЛЬ</span>",
+          "fuel": {
+            "value": "12.0",
+            "unit": "л/100 км"
+          },
+          "power": {
+            "value": "409",
+            "unit": "л.с."
+          }
+        }
+      }
+    ]
+  },
+  "warranty": {
+    "id": "warranty",
+    "title": "<span class=\"text-hev-gradient\">Гарантия</span> на<br/>гибридную систему",
+    "image": "/site-assets/main/hev/hev-year.avif",
+    "imageAspect": "2208/2307",
+    "imageAlt": "Гарантия на гибридную систему HEV — 8 лет",
+    "items": [
+      {
+        "title": "ПОКРЫТИЕ НА 8 ЛЕТ",
+        "description": "Гибридная система защищена гарантией сроком 8 лет с даты первой регистрации автомобиля."
+      },
+      {
+        "title": "КЛЮЧЕВЫЕ КОМПОНЕНТЫ",
+        "description": "Включает тяговую батарею, электродвигатель, инвертор и электронные блоки управления."
+      },
+      {
+        "title": "ДОЛГОВРЕМЕННАЯ НАДЕЖНОСТЬ",
+        "description": "Помогает сохранять высокую эффективность системы, оптимальный расход топлива и комфорт вождения."
+      },
+      {
+        "title": "СНИЖЕНИЕ ЗАТРАТ НА ОБСЛУЖИВАНИЕ",
+        "description": "Уменьшает риск непредвиденных расходов на ремонт гибридных компонентов, делая владение автомобилем более выгодным."
+      }
+    ]
+  },
+  "technology": {
+    "id": "hev-technology",
+    "topBanner": "/site-assets/main/hev/l-t.avif",
+    "topBannerAlt": "HEV — гибридный электромобиль",
+    "title": "ЧТО ТАКОЕ <span class=\"text-hev-gradient\">ГИБРИДНАЯ ТЕХНОЛОГИЯ</span> TOYOTA",
+    "description": "<b>Гибридная технология Toyota</b> — это интеллектуальная система, которая сочетает работу бензинового двигателя и электромотора для достижения максимальной эффективности. Она автоматически переключается между источниками энергии или использует их совместно, обеспечивая оптимальный баланс между мощностью, экономией топлива и комфортом вождения.",
+    "desktopDiagram": "/site-assets/main/hev/hev-desktop-parts.avif",
+    "desktopDiagramAspect": "6025/2592",
+    "mobileDiagram": "/site-assets/main/hev/hev-mobile-parts.avif",
+    "mobileDiagramAspect": "440/249",
+    "diagramAlt": "Схема гибридного автомобиля HEV",
+    "hotspots": [
+      {
+        "key": "engine",
+        "icon": "/site-assets/main/hev/hev-engine.avif",
+        "label": "Двигатель",
+        "isLeft": false,
+        "isTopLined": false,
+        "openedCoords": {
+          "top": 15,
+          "left": 10
+        },
+        "closedCoords": {
+          "top": 15,
+          "left": 8
+        },
+        "line": {
+          "x1": "18%",
+          "y1": "20%",
+          "x2": "23%",
+          "y2": "45%"
+        }
+      },
+      {
+        "key": "tire",
+        "icon": "/site-assets/main/hev/hev-tire.avif",
+        "label": "Планетарный<br/>механизм",
+        "isLeft": false,
+        "isTopLined": true,
+        "openedCoords": {
+          "left": 6,
+          "bottom": 7
+        },
+        "closedCoords": {
+          "left": 10,
+          "bottom": 7
+        },
+        "line": {
+          "x1": "15%",
+          "y1": "82%",
+          "x2": "28%",
+          "y2": "68%"
+        }
+      },
+      {
+        "key": "battery",
+        "icon": "/site-assets/main/hev/hev-battery.avif",
+        "label": "Батарея",
+        "isLeft": true,
+        "isTopLined": false,
+        "openedCoords": {
+          "right": 5,
+          "top": 8
+        },
+        "closedCoords": {
+          "right": 10,
+          "top": 8
+        },
+        "line": {
+          "x1": "88%",
+          "y1": "18%",
+          "x2": "65%",
+          "y2": "55%"
+        }
+      },
+      {
+        "key": "inverter",
+        "icon": "/site-assets/main/hev/hev-inverter.avif",
+        "label": "Инвертор",
+        "isLeft": true,
+        "isTopLined": false,
+        "openedCoords": {
+          "right": 30,
+          "top": 0
+        },
+        "closedCoords": {
+          "right": 45,
+          "top": 0
+        },
+        "line": {
+          "x1": "60%",
+          "y1": "10%",
+          "x2": "28%",
+          "y2": "48%"
+        }
+      },
+      {
+        "key": "motor",
+        "icon": "/site-assets/main/hev/hev-motor.avif",
+        "label": "Электромотор",
+        "isLeft": true,
+        "isTopLined": true,
+        "openedCoords": {
+          "right": 17,
+          "bottom": 5
+        },
+        "closedCoords": {
+          "right": 22,
+          "bottom": 5
+        },
+        "line": {
+          "x1": "80%",
+          "y1": "85%",
+          "x2": "35%",
+          "y2": "62%"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "key": "engine",
+        "label": "Двигатель",
+        "title": "Бензиновый двигатель",
+        "description": "главный источник энергии",
+        "image": "/site-assets/main/hev/l-1.avif"
+      },
+      {
+        "key": "motor",
+        "label": "Электромотор",
+        "title": "Электромотор",
+        "description": "экономия топлива",
+        "image": "/site-assets/main/hev/l-2.avif"
+      },
+      {
+        "key": "battery",
+        "label": "Батарея",
+        "title": "Батарея",
+        "description": "накопитель электроэнергии",
+        "image": "/site-assets/main/hev/l-3.avif"
+      },
+      {
+        "key": "inverter",
+        "label": "Инвертор",
+        "title": "Инвертор",
+        "description": "преобразователь тока",
+        "image": "/site-assets/main/hev/l-4.avif"
+      },
+      {
+        "key": "planetary",
+        "label": "Планетарный механизм",
+        "title": "Планетарный механизм",
+        "description": "распределитель мощности",
+        "image": "/site-assets/main/hev/l-5.avif"
+      }
+    ]
+  },
+  "history": {
+    "id": "hev-history",
+    "title": "<span class=\"text-hev-gradient\">ИСТОРИЯ</span> ГИБРИДОВ",
+    "description": "Именно Toyota стала пионером гибридных технологий. В 1997 году с выходом Toyota Prius это казалось экспериментом, но со временем стало ясно — это было начало гибридной революции.",
+    "cards": [
+      {
+        "value": "20<span class=\"text-hev-gradient\">M+</span>",
+        "description": "Проданных гибридов в мире"
+      },
+      {
+        "value": "50<span class=\"text-hev-gradient\">%</span>",
+        "description": "Меньше CO₂ vs бензин"
+      },
+      {
+        "value": "30–50<span class=\"text-hev-gradient\">%</span>",
+        "description": "Экономии топлива"
+      },
+      {
+        "value": "1997",
+        "description": "Год первого серийного гибрида"
+      }
+    ],
+    "image": "/site-assets/main/hev/map.avif",
+    "imageAspect": "6188/4180",
+    "mobileImage": "/site-assets/main/hev/map-mobile.avif",
+    "mobileImageAspect": "1568/6115",
+    "imageAlt": "Хронология гибридных моделей Toyota"
+  },
+  "gallery": {
+    "id": "hev-gallery",
+    "title": "ГИБРИД ОБЛЕГЧЕТ <span class=\"text-hev-gradient\">ЖИЗНЬ</span>",
+    "heroBg": "/site-assets/main/hev/4-bg.avif",
+    "imageOne": "/toyota-icon.avif",
+    "imageOneAlt": "Toyota",
+    "imageTwo": "/site-assets/main/hev/hev-light.avif",
+    "imageTwoAlt": "HEV",
+    "heroHeading": "ГИБРИДНЫЕ ТЕХНОЛОГИИ — БУДУЩЕЕ, СТАВШЕЕ РЕАЛЬНОСТЬЮ",
+    "heroSubtitle": "То, что когда-то казалось будущим, сегодня стало частью нашей повседневной жизни",
+    "seeMore": "Смотреть больше фото"
+  },
+  "contactForm": {
+    "id": "hev-contact",
+    "title": "ОБРАТНАЯ СВЯЗЬ",
+    "subtitle": "Наши специалисты свяжутся с вами",
+    "buttonText": "Отправить звонок",
+    "image": "/site-assets/main/hev/c-bg.avif"
+  }
+}

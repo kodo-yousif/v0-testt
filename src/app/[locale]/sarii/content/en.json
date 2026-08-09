@@ -1,0 +1,13 @@
+{
+  "section": {
+    "title": "<p>lookup your <span class='text-primary'>vehicle</span></p>",
+    "description": "<p>Special Service Campaigns are free repair or inspection programs launched by Toyota to address specific issues that may affect your vehicle’s performance, safety, or reliability. These campaigns are not recalls and are provided at no cost to ensure your Toyota continues to operate at its best.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/SARII3 copy (4e592573-3b41-4003-a369-b70913e36906).avif?sv=2026-06-06&se=2094-07-30T14%3A40%3A23Z&sr=b&sp=r&sig=eV7T3kVquCdpNbJ%2F946fYpSypTSR4bCVI6QfkjFP5iI%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/SARII3 copy (48237aec-8760-4109-a191-d0420d836328).avif?sv=2026-06-06&se=2094-07-30T14%3A40%3A23Z&sr=b&sp=r&sig=aafkqZ48rozPAP9G3Y60HZJnoLdIWACIhm4MOdZdndU%3D",
+    "imageAlt": "Toyota Land Cruiser rendered as a transparent X-ray view showing its internal components",
+    "formTitle": "Fill the Form",
+    "formSubtitle": "Please enter your information below to see your free services",
+    "formDescription": "By submitting this form, you agree to the processing of your personal data in accordance with our Privacy Policy <sup style='color:#C10E0F;'>*</sup>",
+    "formButtonText": "Submit"
+  }
+}

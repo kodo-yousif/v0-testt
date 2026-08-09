@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "id": "hero"
+  },
+  "more": {
+    "id": "more",
+    "title": "Подробнее",
+    "items": [
+      {
+        "title": "Модели автомобилей",
+        "image": "/site-assets/turkmenistan/home/models-card.avif",
+        "imageAlt": "Toyota Land Cruiser, Camry и Land Cruiser 300 — вид спереди",
+        "cta": {
+          "action": "url",
+          "text": "Подробнее",
+          "url": "/models/lc300-hev"
+        }
+      },
+      {
+        "title": "Тест-драйв",
+        "image": "/site-assets/turkmenistan/home/test-drive-card.avif",
+        "imageAlt": "Салон Toyota Camry с рулём и мультимедийным дисплеем",
+        "cta": {
+          "action": "testDrive",
+          "text": "Подробнее"
+        }
+      },
+      {
+        "title": "Дилеры",
+        "image": "/site-assets/turkmenistan/about/dealers-card.avif",
+        "imageAlt": "Здание дилерского центра Toyota в Туркменистане",
+        "cta": {
+          "action": "url",
+          "text": "Подробнее",
+          "url": "/dealers"
+        }
+      }
+    ]
+  },
+  "promo": {
+    "id": "promo-models",
+    "title": "<span>Промо </span><span class='text-primary'>моделей</span>"
+  },
+  "news": {
+    "id": "news",
+    "title": "<span>Новости </span><span class='text-primary'>по стране</span>"
+  },
+  "testDrive": {
+    "id": "test-drive",
+    "title": "Форма",
+    "image": "/site-assets/turkmenistan/home/test-drive-form.avif",
+    "imageAlt": "Toyota Land Cruiser на горной дороге над городом на закате",
+    "heading": "Записаться на тест-драйв",
+    "description": "Пожалуйста, заполните форму и запишитесь на тест-драйв в удобное для вас время и место.",
+    "optionsLabel": "Выберите подходящий вариант для вас",
+    "options": [
+      {
+        "id": "test-drive",
+        "text": "Записаться на тест-драйв",
+        "formType": "testDrive",
+        "structureUrl": "/forms/turkmenistan/test-drive.json",
+        "formTitle": "Записаться на тест-драйв",
+        "formSubtitle": "Наши специалисты свяжутся с вами",
+        "formButtonText": "Отправить заявку"
+      },
+      {
+        "id": "consultation",
+        "text": "Получить консультацию",
+        "formType": "inquiry",
+        "structureUrl": "/forms/turkmenistan/consultation.json",
+        "formTitle": "Получить консультацию",
+        "formSubtitle": "Наши специалисты свяжутся с вами",
+        "formButtonText": "Отправить заявку"
+      },
+      {
+        "id": "trade-in",
+        "text": "Оценка trade-in",
+        "formType": "inquiry",
+        "structureUrl": "/forms/turkmenistan/consultation.json",
+        "formTitle": "Оценка trade-in",
+        "formSubtitle": "Наши специалисты свяжутся с вами",
+        "formButtonText": "Отправить заявку",
+        "extraPayload": {
+          "subject": "trade-in"
+        }
+      }
+    ]
+  }
+}

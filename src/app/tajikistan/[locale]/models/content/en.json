@@ -1,0 +1,636 @@
+{
+  "shared": {
+    "warranty": {
+      "id": "warranty-cards",
+      "title": "Understanding your Toyota <span class='text-primary'>warranty</span>",
+      "items": [
+        {
+          "image": "/site-assets/tajikistan/models/warranty-new-vehicle.avif",
+          "imageAlt": "White Toyota Camry driving along a sunlit road",
+          "title": "New vehicle warranty",
+          "description": "Every Toyota vehicle is supported by a 3-years/ 100.000-km limited warranty coverage. * But it doesn't stop there.",
+          "accent": "red",
+          "cta": {
+            "action": "url",
+            "text": "Learn more",
+            "url": "/service#warranty"
+          }
+        },
+        {
+          "image": "/site-assets/tajikistan/models/warranty-accessories.avif",
+          "imageAlt": "Close-up of the alloy wheel and Dunlop tyre of a white Toyota parked on grass",
+          "title": "Accessories warranty",
+          "description": "Toyota Genuine Parts are built to the highest standards of quality, durability and performance.",
+          "accent": "red",
+          "cta": {
+            "action": "url",
+            "text": "Learn more",
+            "url": "/service#warranty"
+          }
+        },
+        {
+          "image": "/site-assets/tajikistan/models/warranty-hybrid.avif",
+          "imageAlt": "Hybrid Synergy Drive badge on the engine cover of a Toyota hybrid",
+          "title": "Hybrid warranty",
+          "description": "We are proud to announce a significant enhancement to our Hybrid Battery Warranty with duration of 8 years.",
+          "accent": "blue",
+          "cta": {
+            "action": "url",
+            "text": "Learn more",
+            "url": "/service#warranty"
+          }
+        },
+        {
+          "image": "/site-assets/tajikistan/models/warranty-certified.avif",
+          "imageAlt": "Rear view of a Toyota Camry hybrid standing in tall grass",
+          "title": "Toyota Certified Used Vehicle",
+          "description": "Every Toyota Certified Used Vehicle undergoes a 160–point quality assurance inspection, while Hybrids - 174 checks.",
+          "accent": "red",
+          "cta": {
+            "action": "url",
+            "text": "Learn more",
+            "url": "/service#warranty"
+          }
+        }
+      ]
+    },
+    "explorer": {
+      "id": "specs",
+      "title": "Vehicle <span class='text-primary'>specifications</span>",
+      "specsTitle": "Technical specifications",
+      "featuresTitleTemplate": "Highlights of “{trim}”",
+      "priceLabel": "From:",
+      "showMoreLabel": "Show more",
+      "showLessLabel": "Show less",
+      "collapsedSpecsCount": 8,
+      "prevLabel": "Previous grade",
+      "nextLabel": "Next grade",
+      "cta": {
+        "action": "consultation",
+        "text": "Contact us",
+        "modalTitle": "Get Consultation",
+        "modalButtonText": "Submit request"
+      },
+      "brochureCta": {
+        "action": "url",
+        "text": "Download the PDF brochure",
+        "url": "/support#brochure"
+      },
+      "emptyValue": "---",
+      "cardCtaText": "Read more",
+      "specs": [
+        {
+          "key": "engine",
+          "icon": "/site-assets/tajikistan/spec-icons/engine.avif",
+          "label": "Engine"
+        },
+        {
+          "key": "engineType",
+          "icon": "/site-assets/tajikistan/spec-icons/engine-type.avif",
+          "label": "Engine type"
+        },
+        {
+          "key": "cylinders",
+          "icon": "/site-assets/tajikistan/spec-icons/cylinders.avif",
+          "label": "Cylinders"
+        },
+        {
+          "key": "transmission",
+          "icon": "/site-assets/tajikistan/spec-icons/transmission.avif",
+          "label": "Transmission"
+        },
+        {
+          "key": "fuel",
+          "icon": "/site-assets/tajikistan/spec-icons/fuel.avif",
+          "label": "Fuel"
+        },
+        {
+          "key": "fuelTank",
+          "icon": "/site-assets/tajikistan/spec-icons/fuel.avif",
+          "label": "Fuel tank capacity"
+        },
+        {
+          "key": "bodyType",
+          "icon": "/site-assets/tajikistan/spec-icons/body.avif",
+          "label": "Body type"
+        },
+        {
+          "key": "class",
+          "icon": "/site-assets/tajikistan/spec-icons/class.avif",
+          "label": "Class"
+        },
+        {
+          "key": "doors",
+          "icon": "/site-assets/tajikistan/spec-icons/body.avif",
+          "label": "Doors"
+        },
+        {
+          "key": "power",
+          "icon": "/site-assets/tajikistan/spec-icons/power.avif",
+          "label": "Power"
+        },
+        {
+          "key": "acceleration",
+          "icon": "/site-assets/tajikistan/spec-icons/acceleration.avif",
+          "label": "0–100 km/h"
+        },
+        {
+          "key": "topSpeed",
+          "icon": "/site-assets/tajikistan/spec-icons/top-speed.avif",
+          "label": "Top speed"
+        },
+        {
+          "key": "drive",
+          "icon": "/site-assets/tajikistan/spec-icons/drive.avif",
+          "label": "Drive type"
+        },
+        {
+          "key": "fuelConsumption",
+          "icon": "/site-assets/tajikistan/spec-icons/fuel-consumption.avif",
+          "label": "Fuel consumption"
+        },
+        {
+          "key": "seats",
+          "icon": "/site-assets/tajikistan/spec-icons/seats.avif",
+          "label": "Seats"
+        },
+        {
+          "key": "length",
+          "icon": "/site-assets/tajikistan/spec-icons/length.avif",
+          "label": "Length"
+        },
+        {
+          "key": "height",
+          "icon": "/site-assets/tajikistan/spec-icons/height.avif",
+          "label": "Height"
+        },
+        {
+          "key": "climate",
+          "icon": "/site-assets/tajikistan/spec-icons/climate.avif",
+          "label": "Climate control"
+        },
+        {
+          "key": "upholstery",
+          "icon": "/site-assets/tajikistan/spec-icons/upholstery.avif",
+          "label": "Upholstery"
+        },
+        {
+          "key": "multimedia",
+          "icon": "/site-assets/tajikistan/spec-icons/multimedia.avif",
+          "label": "Multimedia"
+        },
+        {
+          "key": "airbags",
+          "icon": "/site-assets/tajikistan/spec-icons/airbags.avif",
+          "label": "Airbags"
+        },
+        {
+          "key": "connectivity",
+          "icon": "/site-assets/tajikistan/spec-icons/connectivity.avif",
+          "label": "Smartphone connectivity"
+        },
+        {
+          "key": "serviceInterval",
+          "icon": "/site-assets/tajikistan/spec-icons/service.avif",
+          "label": "Service interval"
+        },
+        {
+          "key": "origin",
+          "icon": "/site-assets/tajikistan/spec-icons/origin.avif",
+          "label": "Country of manufacture"
+        }
+      ]
+    },
+    "contactForm": {
+      "id": "contact-form",
+      "title": "Fill out the form",
+      "subtitle": "Our specialists will contact you",
+      "buttonText": "Request a call",
+      "image": "/site-assets/tajikistan/dealers/visit-form.avif",
+      "imageAlt": "Silver Toyota Land Cruiser driving along a forest road"
+    },
+    "lineup": {
+      "id": "all-models",
+      "title": "All <span class='text-primary'>models</span>",
+      "description": "<p>Below are the models you can buy in Tajikistan. Each one stands out with unique characteristics and capabilities, so you can pick the best option for any need.  Our range is regularly expanded with new models, so you can always find the most up-to-date solutions.</p>",
+      "priceLabel": "from",
+      "prevLabel": "Previous models",
+      "nextLabel": "Next models",
+      "ctaText": "Learn more",
+      "emptyValue": "---",
+      "specs": [
+        {
+          "key": "seats",
+          "icon": "/site-assets/tajikistan/spec-icons/seats.avif",
+          "template": "{value} seats"
+        },
+        {
+          "key": "engineType",
+          "icon": "/site-assets/tajikistan/spec-icons/engine-type.avif",
+          "template": "{value}"
+        },
+        {
+          "key": "engine",
+          "icon": "/site-assets/tajikistan/spec-icons/engine.avif",
+          "template": "{value}"
+        },
+        {
+          "key": "fuelConsumption",
+          "icon": "/site-assets/tajikistan/spec-icons/fuel-consumption.avif",
+          "template": "{value} L / 100 km"
+        },
+        {
+          "key": "transmission",
+          "icon": "/site-assets/tajikistan/spec-icons/transmission.avif",
+          "template": "{value}"
+        },
+        {
+          "key": "power",
+          "icon": "/site-assets/tajikistan/spec-icons/power.avif",
+          "template": "{value} hp"
+        }
+      ]
+    }
+  },
+  "models": [
+    {
+      "slug": "lc300",
+      "name": "Land Cruiser 300",
+      "category": "SUV",
+      "navImage": "/site-assets/tajikistan/models/lc300-studio-side.avif",
+      "navImageAlt": "Toyota Land Cruiser 300 side view",
+      "colors": {
+        "id": "colors",
+        "title": "<span class='text-primary'>Color</span> and <span class='text-primary'>position</span> of the car",
+        "prevLabel": "Previous color",
+        "nextLabel": "Next color",
+        "scrollColorsLabel": "Show the remaining colors",
+        "badge": {
+          "image": "/site-assets/tajikistan/models/badge-360.avif",
+          "imageAlt": "360 degree walkaround icon",
+          "openLabel": "Open the 360° view",
+          "closeLabel": "Close the 360° view"
+        },
+        "viewer": {
+          "modelSrc": "/site-assets/tajikistan/models/demo-car.glb",
+          "modelAlt": "Interactive 3D model of the car — drag to look around the body from every side",
+          "paintMaterials": ["Paint 1"],
+          "loadingLabel": "Loading the 3D model…",
+          "unavailableLabel": "360° view is not available in this browser"
+        },
+        "cta": {
+          "action": "consultation",
+          "text": "Contact us",
+          "modalTitle": "Get Consultation",
+          "modalButtonText": "Submit request"
+        },
+        "trims": [
+          {
+            "name": "ELEGANCE",
+            "colors": [
+              {
+                "name": "Dark Red Mica",
+                "swatch": "#B4121B",
+                "paintColor": "#A5111A",
+                "image": "/site-assets/tajikistan/models/color-dark-red.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Dark Red Mica, front three-quarter view",
+                "description": "<p>A deep red mica with a character you notice at first glance. For drivers happy to stand out, who value expression in every detail</p>"
+              },
+              {
+                "name": "White Pearl",
+                "swatch": "#FFFFFF",
+                "paintColor": "#EFEFEC",
+                "image": "/site-assets/tajikistan/models/color-white-pearl.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in White Pearl, front three-quarter view",
+                "description": "<p>A white Land Cruiser 300 is the embodiment of status, confidence and impeccable taste. It is the choice of those who value the classics, clean lines and strive for perfection</p>"
+              },
+              {
+                "name": "Attitude Black Mica",
+                "swatch": "#2B2B2D",
+                "paintColor": "#17181A",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Attitude Black Mica, front three-quarter view",
+                "description": "<p>Deep black mica underlines the monumental silhouette. Formal, distinguished and equally at home in the city or at an event</p>"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1E2A4F",
+                "paintColor": "#16223F",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Dark Blue Mica, front three-quarter view",
+                "description": "<p>Dark blue mica: restrained elegance with a noble sheen in the sun. For those who prefer to speak quietly</p>"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#D9D9D9",
+                "paintColor": "#C4C7C9",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Silver Metallic, front three-quarter view",
+                "description": "<p>Silver metallic emphasises the body contours and stays practical in any weather. A classic that never goes out of style</p>"
+              },
+              {
+                "name": "Precious Metal",
+                "swatch": "#D5D5D5",
+                "paintColor": "#B7BABB",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Precious Metal, front three-quarter view",
+                "description": "<p>The warm precious-metal tone gives the body depth and a soft glow. Quiet premium, with nothing shouted</p>"
+              },
+              {
+                "name": "Super White",
+                "swatch": "#EFEFEF",
+                "paintColor": "#F4F4F2",
+                "image": "/site-assets/tajikistan/models/color-super-white.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Super White, front three-quarter view",
+                "description": "<p>Pure white with no pearl — as clear and graphic as it gets. It highlights the geometry of the body and always looks fresh</p>"
+              },
+              {
+                "name": "Gray Metallic",
+                "swatch": "#5C5F61",
+                "paintColor": "#6A6D6F",
+                "image": "/site-assets/tajikistan/models/color-gray-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Gray Metallic, front three-quarter view",
+                "description": "<p>Graphite grey metallic: confident and versatile. It hides road dust and looks equally good in town and off-road</p>"
+              }
+            ]
+          },
+          {
+            "name": "PRESTIGE",
+            "colors": [
+              {
+                "name": "Dark Red Mica",
+                "swatch": "#B4121B",
+                "paintColor": "#A5111A",
+                "image": "/site-assets/tajikistan/models/color-dark-red.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Dark Red Mica, front three-quarter view",
+                "description": "<p>A deep red mica with a character you notice at first glance. For drivers happy to stand out, who value expression in every detail</p>"
+              },
+              {
+                "name": "White Pearl",
+                "swatch": "#FFFFFF",
+                "paintColor": "#EFEFEC",
+                "image": "/site-assets/tajikistan/models/color-white-pearl.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in White Pearl, front three-quarter view",
+                "description": "<p>A white Land Cruiser 300 is the embodiment of status, confidence and impeccable taste. It is the choice of those who value the classics, clean lines and strive for perfection</p>"
+              },
+              {
+                "name": "Attitude Black Mica",
+                "swatch": "#2B2B2D",
+                "paintColor": "#17181A",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Attitude Black Mica, front three-quarter view",
+                "description": "<p>Deep black mica underlines the monumental silhouette. Formal, distinguished and equally at home in the city or at an event</p>"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1E2A4F",
+                "paintColor": "#16223F",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Dark Blue Mica, front three-quarter view",
+                "description": "<p>Dark blue mica: restrained elegance with a noble sheen in the sun. For those who prefer to speak quietly</p>"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#D9D9D9",
+                "paintColor": "#C4C7C9",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Silver Metallic, front three-quarter view",
+                "description": "<p>Silver metallic emphasises the body contours and stays practical in any weather. A classic that never goes out of style</p>"
+              },
+              {
+                "name": "Precious Metal",
+                "swatch": "#D5D5D5",
+                "paintColor": "#B7BABB",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Precious Metal, front three-quarter view",
+                "description": "<p>The warm precious-metal tone gives the body depth and a soft glow. Quiet premium, with nothing shouted</p>"
+              },
+              {
+                "name": "Super White",
+                "swatch": "#EFEFEF",
+                "paintColor": "#F4F4F2",
+                "image": "/site-assets/tajikistan/models/color-super-white.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Super White, front three-quarter view",
+                "description": "<p>Pure white with no pearl — as clear and graphic as it gets. It highlights the geometry of the body and always looks fresh</p>"
+              },
+              {
+                "name": "Gray Metallic",
+                "swatch": "#5C5F61",
+                "paintColor": "#6A6D6F",
+                "image": "/site-assets/tajikistan/models/color-gray-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Gray Metallic, front three-quarter view",
+                "description": "<p>Graphite grey metallic: confident and versatile. It hides road dust and looks equally good in town and off-road</p>"
+              }
+            ]
+          },
+          {
+            "name": "LUXURY*",
+            "colors": [
+              {
+                "name": "White Pearl",
+                "swatch": "#FFFFFF",
+                "paintColor": "#EFEFEC",
+                "image": "/site-assets/tajikistan/models/color-white-pearl.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in White Pearl, front three-quarter view",
+                "description": "<p>A white Land Cruiser 300 is the embodiment of status, confidence and impeccable taste. It is the choice of those who value the classics, clean lines and strive for perfection</p>"
+              },
+              {
+                "name": "Attitude Black Mica",
+                "swatch": "#2B2B2D",
+                "paintColor": "#17181A",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Attitude Black Mica, front three-quarter view",
+                "description": "<p>Deep black mica underlines the monumental silhouette. Formal, distinguished and equally at home in the city or at an event</p>"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1E2A4F",
+                "paintColor": "#16223F",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Dark Blue Mica, front three-quarter view",
+                "description": "<p>Dark blue mica: restrained elegance with a noble sheen in the sun. For those who prefer to speak quietly</p>"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#D9D9D9",
+                "paintColor": "#C4C7C9",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Silver Metallic, front three-quarter view",
+                "description": "<p>Silver metallic emphasises the body contours and stays practical in any weather. A classic that never goes out of style</p>"
+              },
+              {
+                "name": "Precious Metal",
+                "swatch": "#D5D5D5",
+                "paintColor": "#B7BABB",
+                "image": "/site-assets/tajikistan/models/color-silver-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Precious Metal, front three-quarter view",
+                "description": "<p>The warm precious-metal tone gives the body depth and a soft glow. Quiet premium, with nothing shouted</p>"
+              },
+              {
+                "name": "Gray Metallic",
+                "swatch": "#5C5F61",
+                "paintColor": "#6A6D6F",
+                "image": "/site-assets/tajikistan/models/color-gray-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Gray Metallic, front three-quarter view",
+                "description": "<p>Graphite grey metallic: confident and versatile. It hides road dust and looks equally good in town and off-road</p>"
+              }
+            ]
+          },
+          {
+            "name": "GR SPORT**",
+            "colors": [
+              {
+                "name": "Dark Red Mica",
+                "swatch": "#B4121B",
+                "paintColor": "#A5111A",
+                "image": "/site-assets/tajikistan/models/color-dark-red.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Dark Red Mica, front three-quarter view",
+                "description": "<p>A deep red mica with a character you notice at first glance. For drivers happy to stand out, who value expression in every detail</p>"
+              },
+              {
+                "name": "White Pearl",
+                "swatch": "#FFFFFF",
+                "paintColor": "#EFEFEC",
+                "image": "/site-assets/tajikistan/models/color-white-pearl.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in White Pearl, front three-quarter view",
+                "description": "<p>A white Land Cruiser 300 is the embodiment of status, confidence and impeccable taste. It is the choice of those who value the classics, clean lines and strive for perfection</p>"
+              },
+              {
+                "name": "Attitude Black Mica",
+                "swatch": "#2B2B2D",
+                "paintColor": "#17181A",
+                "image": "/site-assets/tajikistan/models/color-attitude-black.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Attitude Black Mica, front three-quarter view",
+                "description": "<p>Deep black mica underlines the monumental silhouette. Formal, distinguished and equally at home in the city or at an event</p>"
+              },
+              {
+                "name": "Gray Metallic",
+                "swatch": "#5C5F61",
+                "paintColor": "#6A6D6F",
+                "image": "/site-assets/tajikistan/models/color-gray-metallic.avif",
+                "imageAlt": "Toyota Land Cruiser 300 in Gray Metallic, front three-quarter view",
+                "description": "<p>Graphite grey metallic: confident and versatile. It hides road dust and looks equally good in town and off-road</p>"
+              }
+            ]
+          }
+        ]
+      },
+      "design": {
+        "id": "design",
+        "title": "<span class='text-primary'>Exterior</span> and <span class='text-primary'>interior</span>",
+        "hero": {
+          "image": "/site-assets/tajikistan/models/design-hero.avif",
+          "imageAlt": "Front end of a white Toyota Land Cruiser 300 with its lights glowing in the desert at sunset",
+          "title": "Outstanding design"
+        },
+        "cards": [
+          {
+            "image": "/site-assets/tajikistan/models/design-airbags.avif",
+            "imageAlt": "Cutaway view of the deployed airbags in the light-coloured Toyota Land Cruiser 300 cabin",
+            "title": "Airbags"
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-cockpit.avif",
+            "imageAlt": "Land Cruiser 300 driver's area: steering wheel, instrument cluster and multimedia screen against a mountain view",
+            "title": "Driver's<br />area"
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-seats.avif",
+            "imageAlt": "Three rows of light leather seats inside the Land Cruiser 300",
+            "title": "Seating"
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-charging.avif",
+            "imageAlt": "AC 220 V 1500 W socket on the side panel of the Land Cruiser 300 luggage compartment",
+            "title": "Wireless<br />charging"
+          }
+        ],
+        "description": "<p>Below are the models available to buy in Tajikistan. Each one has its own characteristics and capabilities, so you can pick the option that best suits your needs.  Our range is regularly expanded with new models, so you can always find the most up-to-date solutions.</p>",
+        "prevLabel": "Previous slide",
+        "nextLabel": "Next slide",
+        "slides": [
+          {
+            "image": "/site-assets/tajikistan/models/design-steering-wheel.avif",
+            "imageAlt": "Driver's hands on a Toyota steering wheel with the logo at its centre",
+            "icon": "/site-assets/tajikistan/models/design-interior-icon.avif",
+            "iconAlt": "White car dashboard icon on a red background",
+            "title": "Interior features",
+            "description": "The Toyota Land  Cruiser 300 is a dependable, powerful and highly capable SUV with  modern technology,",
+            "items": [
+              "Premium natural leather",
+              "Ergonomic controls",
+              "Soft LED cabin lighting"
+            ]
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-cockpit.avif",
+            "imageAlt": "Land Cruiser 300 dashboard and multimedia screen against a mountain sunset",
+            "icon": "/site-assets/tajikistan/models/design-interior-icon.avif",
+            "iconAlt": "White car dashboard icon on a red background",
+            "title": "Driver's area",
+            "description": "The driver's area keeps every key control within reach and every reading in sight.",
+            "items": [
+              "Digital instrument cluster",
+              "Multimedia with a touchscreen",
+              "Natural wood trim"
+            ]
+          },
+          {
+            "image": "/site-assets/tajikistan/models/design-seats.avif",
+            "imageAlt": "Light leather Land Cruiser 300 cabin with three rows of seats",
+            "icon": "/site-assets/tajikistan/models/design-interior-icon.avif",
+            "iconAlt": "White car dashboard icon on a red background",
+            "title": "Seating",
+            "description": "Three rows trimmed in light leather — room on every row, and it folds flat when you need the space.",
+            "items": [
+              "Ventilated and heated seats",
+              "Power-adjustable driver's seat",
+              "Folding second and third rows"
+            ]
+          }
+        ]
+      },
+      "why": {
+        "id": "why",
+        "title": "Why <span class='text-primary'>Land Cruiser 300?</span>",
+        "cards": [
+          {
+            "icon": "/site-assets/tajikistan/models/why-global-brand.avif",
+            "iconAlt": "White networked globe icon on a red background",
+            "title": "Global brand"
+          },
+          {
+            "icon": "/site-assets/tajikistan/models/why-durability.avif",
+            "iconAlt": "White trophy icon on a red background",
+            "title": "Durability"
+          },
+          {
+            "icon": "/site-assets/tajikistan/models/why-japanese-quality.avif",
+            "iconAlt": "White star icon on a red background",
+            "title": "Japanese quality"
+          }
+        ],
+        "leadTitle": "Perfect for city life and extreme expeditions",
+        "description": "<p>The Toyota Land  Cruiser 300 is a dependable, powerful and hugely capable SUV with  modern technology, a high level of comfort and safety,  a premium cabin, a roomy interior and excellent</p>",
+        "video": {
+          "poster": "/site-assets/tajikistan/models/why-video-poster.avif",
+          "posterAlt": "Dark blue Toyota Land Cruiser 300 — preview of the cabin video tour",
+          "url": "https://www.youtube.com/watch?v=ZRACI9bLP28",
+          "playLabel": "Watch the Land Cruiser 300 video tour on YouTube",
+          "title": "Take a closer look",
+          "description": "In the video you will find a similar tour of the cabin, its advantages and how everything is laid out inside."
+        },
+        "image": "/site-assets/tajikistan/models/why-car.avif",
+        "imageAlt": "White Toyota Land Cruiser 300 against an oversized \"Land Cruiser 300\" wordmark, front three-quarter view"
+      },
+      "contactForm": {
+        "id": "contact-form",
+        "title": "Fill out the form",
+        "subtitle": "Our specialists will contact you",
+        "buttonText": "Request a call",
+        "image": "/site-assets/tajikistan/dealers/visit-form.avif",
+        "imageAlt": "Silver Toyota Land Cruiser driving along a forest road"
+      }
+    }
+  ]
+}

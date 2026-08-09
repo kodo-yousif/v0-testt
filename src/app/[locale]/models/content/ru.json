@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "cta": {
+      "action": "url",
+      "text": "Подробнее",
+      "url": "#models-list"
+    }
+  },
+  "list": {
+    "id": "models-list",
+    "title": "<p>модельный <span class='text-primary'>ряд</span></p>"
+  },
+  "detail": {
+    "title": "<p>подробнее о <span class='text-primary'>моделИ </span>и <span class='text-primary'>ценах</span></p>",
+    "cta": {
+      "action": "consultation",
+      "text": "Получить консультацию",
+      "modalTitle": "Получить консультацию",
+      "modalButtonText": "Отправить"
+    },
+    "description": "Для получения  подробной информации о доступных моделях, их наличии и актуальных ценах, пожалуйста, свяжитесь с нашими специалистами. Мы предоставим полный  перечень автомобилей, доступных к заказу, а также проконсультируем по  всем интересующим вопросам. Наши менеджеры помогут подобрать подходящую  комплектацию и расскажут о действующих акциях и специальных  предложениях.",
+    "items": [
+      {
+        "title": "Uzbekistan",
+        "subTitle": "Официальные дилерские центры: 5",
+        "url": "https://uzbekistan.toyota-centralasia.com/ru",
+        "icon": "/models-page/assets/c-1-i.avif",
+        "image": "/models-page/assets/c-1.avif"
+      },
+      {
+        "title": "Tajikistan",
+        "subTitle": "Официальные дилерские центры: 2",
+        "url": "/soon",
+        "icon": "/models-page/assets/c-2-i.avif",
+        "image": "/models-page/assets/c-2.avif"
+      },
+      {
+        "title": "Turkmenistan",
+        "subTitle": "Официальные дилерские центры: 3",
+        "url": "/soon",
+        "icon": "/models-page/assets/c-3-i.avif",
+        "image": "/models-page/assets/c-3.avif"
+      }
+    ]
+  },
+  "contactForm": {
+    "formTitle": "Заполните форму",
+    "formSubtitle": "Наши специалисты свяжутся с вами",
+    "formButtonText": "Оставить заявку"
+  }
+}

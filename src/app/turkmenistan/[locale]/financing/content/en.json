@@ -1,0 +1,973 @@
+{
+  "hero": {
+    "id": "hero",
+    "title": "Value-added<br />services",
+    "description": "<p>From first steps to regional automotive market leader — we grow together with you.</p>",
+    "image": "/site-assets/turkmenistan/financing/hero-desktop.avif",
+    "mobileImage": "/site-assets/turkmenistan/financing/hero-mobile.avif",
+    "imageAlt": "Dark grey Toyota Land Cruiser 300 driving along a tree-lined city street",
+    "cta": {
+      "action": "url",
+      "text": "Installment and auto loan",
+      "url": "#calculator"
+    }
+  },
+  "banks": {
+    "id": "banks",
+    "title": "Partner <span class='text-primary'>bank</span> network",
+    "items": [
+      {
+        "icon": "/site-assets/turkmenistan/financing/icon-partner-banks.avif",
+        "title": "Reliable partner banks",
+        "description": "We strive to find solutions as fast as possible and keep you informed at every step."
+      },
+      {
+        "icon": "/site-assets/turkmenistan/financing/icon-rates.avif",
+        "title": "Favorable rates",
+        "description": "Special interest rates for Toyota buyers at official dealerships."
+      },
+      {
+        "icon": "/site-assets/turkmenistan/financing/icon-fast-processing.avif",
+        "title": "Fast processing",
+        "description": "A decision on your application within one business day — no extra visits or paperwork."
+      },
+      {
+        "icon": "/site-assets/turkmenistan/financing/icon-transparent-terms.avif",
+        "title": "Transparent terms",
+        "description": "Transparency and speed are the key principles of our work with customers."
+      }
+    ],
+    "article": {
+      "title": "Financing from partner banks",
+      "description": "We cooperate with leading partner banks to offer favorable credit and installment terms when purchasing a Toyota vehicle. We strive to find solutions as quickly as possible and keep you informed at every stage. Transparency and speed are the key principles of our customer service."
+    }
+  },
+  "calculator": {
+    "id": "calculator",
+    "title": "Installment / <span class='text-primary'>auto loan</span>",
+    "modelStepLabel": "Choose a model",
+    "variantStepLabel": "Choose a trim",
+    "colorStepLabel": "Exterior",
+    "bankLabel": "Choose a partner bank",
+    "conditionLabel": "Lending conditions",
+    "downPaymentLabel": "Down payment:",
+    "loanTermLabel": "Loan term:",
+    "monthsSuffix": "mo",
+    "minLabel": "min",
+    "maxLabel": "max",
+    "vehiclePriceLabel": "Vehicle price",
+    "vehiclePriceNote": "Check current prices and vehicle availability with official dealers.",
+    "rateLabel": "Annual interest rate",
+    "loanAmountLabel": "Loan amount",
+    "monthlyPaymentLabel": "Monthly payment",
+    "unavailableLabel": "not offered",
+    "currency": {
+      "variant": "soum",
+      "headline": "UZS",
+      "metric": "uzs",
+      "gap": " "
+    },
+    "thousandsSeparator": ".",
+    "colorsUnavailable": true,
+    "colorsUnavailableNote": "Front and rear views to give you a feel for the model's design.",
+    "initialModelIndex": 1,
+    "programmes": [
+      {
+        "id": "installment",
+        "label": "Installment (0%)",
+        "defaults": {
+          "downPaymentPercent": 60,
+          "termMonths": 12
+        }
+      },
+      {
+        "id": "credit",
+        "label": "Auto loan",
+        "defaults": {
+          "downPaymentPercent": 45,
+          "termMonths": 36
+        }
+      }
+    ],
+    "banks": [
+      {
+        "id": "kapital",
+        "name": "Kapital Bank"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "individual",
+        "name": "Lending conditions for individuals"
+      }
+    ],
+    "ctas": [
+      {
+        "action": "contactUs",
+        "text": "Contact us",
+        "modalTitle": "Contact us",
+        "modalButtonText": "Submit"
+      }
+    ],
+    "models": [
+      {
+        "name": "Prado 250",
+        "subLabel": "PETROL",
+        "thumbnail": {
+          "image": "/site-assets/turkmenistan/financing/calculator/model-prado-250.avif",
+          "imageAlt": "Toyota Land Cruiser Prado 250 front view on a dark background"
+        },
+        "nameImage": {
+          "image": "/site-assets/turkmenistan/financing/calculator/lockup-prado.avif",
+          "imageAlt": "Toyota Land Cruiser Prado 250",
+          "aspectRatio": "1344/136",
+          "width": "50%"
+        },
+        "variants": [
+          {
+            "name": "Advance",
+            "price": 970200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/prado-advance-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Advance — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/prado-advance-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Advance — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Comfort",
+            "price": 1080200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/prado-comfort-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Comfort — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/prado-comfort-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Comfort — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Prestige",
+            "price": 1068200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/prado-prestige-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Prestige — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/prado-prestige-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Prestige — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Luxury",
+            "price": 1114200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-prado.avif",
+              "imageAlt": "Toyota Land Cruiser Prado 250 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/prado-luxury-front.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Luxury — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/prado-luxury-rear.avif",
+                "imageAlt": "Toyota Land Cruiser Prado 250 Luxury — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6, 12],
+            "rates": [
+              [0, 0],
+              [0, 0],
+              [0, 0]
+            ]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [0, 7.11, 11.61, 13.95, null, null, null],
+              [0, 5.94, 10.79, 13.32, null, null, null],
+              [0, 4.56, 9.83, 12.57, 15.38, 16.8, 17.65],
+              [0, 2.93, 8.69, 11.69, 14.76, 16.31, 17.25],
+              [0, 0, 5.89, 9.19, 12.58, 14.3, 15.33],
+              [0, 0, 2.08, 6.24, 10.52, 12.68, 13.99],
+              [0, 0, 0, 1.21, 6.99, 9.93, 11.69]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Land Cruiser 300",
+        "subLabel": "Hybrid",
+        "thumbnail": {
+          "image": "/site-assets/turkmenistan/financing/calculator/model-land-cruiser-300.avif",
+          "imageAlt": "Toyota Land Cruiser 300 front view on a dark background"
+        },
+        "nameImage": {
+          "image": "/site-assets/turkmenistan/financing/calculator/lockup-land-cruiser-300.avif",
+          "imageAlt": "Toyota Land Cruiser 300",
+          "aspectRatio": "1273/218",
+          "width": "44%"
+        },
+        "variants": [
+          {
+            "name": "Elegance",
+            "price": 1206200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-elegance-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Elegance — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-elegance-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Elegance — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Prestige",
+            "price": 1381200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-prestige-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Prestige — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-prestige-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Prestige — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Luxury",
+            "price": 1531200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-luxury-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Luxury — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-luxury-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Luxury — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "GR Sport",
+            "price": 1449200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-gr-sport-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 GR Sport — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-gr-sport-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 GR Sport — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Premium",
+            "price": 1531200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-premium-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Premium — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-premium-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Premium — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          },
+          {
+            "name": "Hybrid",
+            "price": 1562200000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-land-cruiser-300.avif",
+              "imageAlt": "Toyota Land Cruiser 300 on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-hybrid-front.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Hybrid — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/lc300-hybrid-rear.avif",
+                "imageAlt": "Toyota Land Cruiser 300 Hybrid — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6, 12],
+            "rates": [
+              [0, 0],
+              [0, 0],
+              [0, 0]
+            ]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [0, 7.11, 11.61, 13.95, null, null, null],
+              [0, 5.94, 10.79, 13.32, null, null, null],
+              [0, 4.56, 9.83, 12.57, 15.38, 16.8, 17.65],
+              [0, 2.93, 8.69, 11.69, 14.76, 16.31, 17.25],
+              [0, 0, 5.89, 9.19, 12.58, 14.3, 15.33],
+              [0, 0, 2.08, 6.24, 10.52, 12.68, 13.99],
+              [0, 0, 0, 1.21, 6.99, 9.93, 11.69]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Camry",
+        "subLabel": "Hybrid",
+        "thumbnail": {
+          "image": "/site-assets/turkmenistan/financing/calculator/model-camry.avif",
+          "imageAlt": "Toyota Camry Hybrid front view on a dark background"
+        },
+        "nameImage": {
+          "image": "/site-assets/turkmenistan/financing/calculator/lockup-camry.avif",
+          "imageAlt": "Toyota Camry Hybrid",
+          "aspectRatio": "1344/212",
+          "width": "46%"
+        },
+        "variants": [
+          {
+            "name": "Prestige Hybrid",
+            "price": 662100000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-camry.avif",
+              "imageAlt": "Toyota Camry Hybrid on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/camry-prestige-hybrid-front.avif",
+                "imageAlt": "Toyota Camry Hybrid Prestige Hybrid — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/camry-prestige-hybrid-rear.avif",
+                "imageAlt": "Toyota Camry Hybrid Prestige Hybrid — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6],
+            "rates": [[0], [0], [0]]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [6.91, 13.71, 16.22, 17.52, null, null, null],
+              [5.74, 13.07, 15.77, 17.17, null, null, null],
+              [4.37, 12.31, 15.24, 16.77, 18.32, 19.11, 19.59],
+              [2.75, 11.42, 14.62, 16.28, 17.98, 18.85, 19.36],
+              [0, 8.88, 12.41, 14.24, 16.11, 17.07, 17.64],
+              [0, 5.91, 10.34, 12.64, 14.99, 16.19, 16.9],
+              [0, 0.91, 6.84, 9.93, 13.1, 14.7, 15.67]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "RAV4",
+        "subLabel": "Hybrid",
+        "thumbnail": {
+          "image": "/site-assets/turkmenistan/financing/calculator/model-rav4.avif",
+          "imageAlt": "Toyota RAV4 Hybrid front view on a dark background"
+        },
+        "variants": [
+          {
+            "name": "Premium Hybrid",
+            "price": 662100000,
+            "hero": {
+              "image": "/site-assets/turkmenistan/financing/calculator/hero-rav4.avif",
+              "imageAlt": "Toyota RAV4 Hybrid on the road"
+            },
+            "images": [
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/rav4-premium-hybrid-front.avif",
+                "imageAlt": "Toyota RAV4 Hybrid Premium Hybrid — front three-quarter view"
+              },
+              {
+                "image": "/site-assets/turkmenistan/financing/calculator/rav4-premium-hybrid-rear.avif",
+                "imageAlt": "Toyota RAV4 Hybrid Premium Hybrid — rear three-quarter view"
+              }
+            ],
+            "initialColorIndex": 3,
+            "colors": [
+              {
+                "name": "Gray Metallic",
+                "swatch": "#4a4a4a"
+              },
+              {
+                "name": "Emotional Red",
+                "swatch": "#c00000"
+              },
+              {
+                "name": "Precious White",
+                "swatch": "#e8e8e8"
+              },
+              {
+                "name": "Wind chill pear",
+                "swatch": "#ffffff"
+              },
+              {
+                "name": "Attitude Black",
+                "swatch": "#111111"
+              },
+              {
+                "name": "Dark Blue Mica",
+                "swatch": "#1a2a5e"
+              },
+              {
+                "name": "Silver Metallic",
+                "swatch": "#c8c8c8"
+              }
+            ]
+          }
+        ],
+        "rateSheets": [
+          {
+            "programmeId": "installment",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [50, 60, 70],
+            "terms": [6],
+            "rates": [[0], [0], [0]]
+          },
+          {
+            "programmeId": "credit",
+            "bankId": "kapital",
+            "conditionId": "individual",
+            "downPayments": [30, 35, 40, 45, 50, 60, 70],
+            "terms": [6, 12, 18, 24, 36, 48, 60],
+            "rates": [
+              [6.91, 13.71, 16.22, 17.52, null, null, null],
+              [5.74, 13.07, 15.77, 17.17, null, null, null],
+              [4.37, 12.31, 15.24, 16.77, 18.32, 19.11, 19.59],
+              [2.75, 11.42, 14.62, 16.28, 17.98, 18.85, 19.36],
+              [0, 8.88, 12.41, 14.24, 16.11, 17.07, 17.64],
+              [0, 5.91, 10.34, 12.64, 14.99, 16.19, 16.9],
+              [0, 0.91, 6.84, 9.93, 13.1, 14.7, 15.67]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "insurance": {
+    "id": "insurance",
+    "title": "Toyota <span class='text-primary'>insurance</span>",
+    "items": [
+      {
+        "image": "/site-assets/turkmenistan/financing/insurance/osago-documents.avif",
+        "imageAlt": "Hands holding car insurance documents and a calculator on a desk",
+        "tagline": "Insurance",
+        "title": "Mandatory insurance (OSAGO)",
+        "description": "Issued right at purchase, covers third-party liability and provides legal protection on the road.",
+        "tags": ["Included in the package", "Issued in 1 day"],
+        "highlighted": false
+      },
+      {
+        "image": "/site-assets/turkmenistan/financing/insurance/kasko-land-cruiser-300.avif",
+        "imageAlt": "White Toyota Land Cruiser 300 driving along a mountain road in autumn",
+        "tagline": "Full protection",
+        "title": "KASKO — full protection of your car",
+        "description": "Protects your Toyota against damage, theft and natural disasters. Includes repairs with genuine parts exclusively at authorized service centers.",
+        "tags": ["Theft and damage", "Genuine parts"],
+        "highlighted": false
+      },
+      {
+        "image": "/site-assets/turkmenistan/financing/insurance/dealer-toyota-academy.avif",
+        "imageAlt": "Toyota vehicles in front of the Toyota Academy Central Asia dealership",
+        "tagline": "Convenience",
+        "title": "Arranged<br />by the dealer",
+        "description": "Everything happens right at the showroom — no extra visits or complex procedures. Our specialists handle all the paperwork. It saves your time and effort.",
+        "tags": ["No queues", "On the purchase day"],
+        "highlighted": false
+      },
+      {
+        "image": "/site-assets/turkmenistan/financing/insurance/partners-handshake.avif",
+        "imageAlt": "A customer and an insurance company representative shaking hands",
+        "tagline": "Reliability",
+        "title": "Reliable insurance partners",
+        "description": "Only trusted insurance companies with an impeccable reputation. Financial protection and support in any situation — throughout the entire ownership period.",
+        "tags": ["Top insurers", "24/7 support"],
+        "highlighted": false
+      }
+    ]
+  },
+  "tradeIn": {
+    "id": "trade-in",
+    "title": "Trade <span class='text-primary'>In</span>",
+    "heading": "Toyota Trade-In <span class='font-semibold'>programme</span>",
+    "description": "Trade your car in for a new Toyota with a favourable top-up — fast, safe and hassle-free.",
+    "image": "/site-assets/turkmenistan/financing/trade-in-dealership.avif",
+    "imageAlt": "A white Toyota Camry outside a Toyota dealership, with a second car and a customer walking past",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Application and appraisal",
+        "description": "Online or at the showroom",
+        "highlighted": false
+      },
+      {
+        "number": "02",
+        "title": "Vehicle inspection",
+        "description": "Professional diagnostics",
+        "highlighted": true
+      },
+      {
+        "number": "03",
+        "title": "Deal execution",
+        "description": "In one day at the showroom",
+        "highlighted": false
+      }
+    ],
+    "cards": [
+      {
+        "icon": "/site-assets/turkmenistan/financing/trade-in/star-icon.avif",
+        "title": "Appraisal in 30 min",
+        "description": "Professional diagnostics and a market appraisal with no hidden deductions",
+        "highlighted": true
+      },
+      {
+        "icon": "/site-assets/turkmenistan/financing/trade-in/hand-growth-icon.avif",
+        "title": "Benefit of up to $5,000",
+        "description": "An official Toyota programme top-up when you trade in for a new model",
+        "highlighted": false
+      },
+      {
+        "icon": "/site-assets/turkmenistan/financing/trade-in/car-icon.avif",
+        "title": "Any condition",
+        "description": "We accept cars of any year and mileage. All makes and models",
+        "highlighted": true
+      },
+      {
+        "icon": "/site-assets/turkmenistan/financing/trade-in/clock-icon.avif",
+        "title": "Deal in one day",
+        "description": "We handle all the paperwork at the showroom. Drive away in a new Toyota today",
+        "highlighted": false
+      }
+    ],
+    "formTitle": "Trade in your Toyota profitably",
+    "formSubtitle": "Our specialists will get in touch with you",
+    "formButtonText": "Submit request",
+    "formStructureUrl": "/forms/turkmenistan/test-drive.json"
+  }
+}

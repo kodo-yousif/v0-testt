@@ -1,0 +1,142 @@
+{
+  "hero": {
+    "id": "hero",
+    "title": "Customer support service",
+    "titleAccent": "TOYOTA",
+    "subtitle": "The official distributor in Central Asia",
+    "image": "/site-assets/tajikistan/support/hero-desktop.avif",
+    "mobileImage": "/site-assets/tajikistan/support/hero-mobile.avif",
+    "imageAlt": "Customer waiting in a Toyota dealership lounge while a technician works on a vehicle",
+    "primaryCta": {
+      "action": "contactUs",
+      "text": "Contact us",
+      "modalTitle": "Contact us",
+      "modalButtonText": "Submit"
+    },
+    "secondaryCta": {
+      "action": "url",
+      "text": "Book a service",
+      "url": "/service#booking"
+    }
+  },
+  "faq": {
+    "id": "faq",
+    "title": "Frequently asked questions <span class='text-primary'>(FAQ)</span>",
+    "items": [
+      {
+        "title": "How often should I <strong>service</strong> my vehicle?",
+        "description": "We recommend servicing your vehicle every 10,000–15,000 km or at least once a year, depending on your driving habits and manufacturer guidelines. Regular maintenance helps prevent unexpected issues and ensures your vehicle runs efficiently."
+      },
+      {
+        "title": "How long does the <strong>warranty</strong> last?",
+        "description": "Warranty duration depends on the vehicle and package selected, typically ranging from 1 to 5 years. Extended coverage options may also be available for added protection and peace of mind."
+      },
+      {
+        "title": "Can I <strong>test drive</strong> a vehicle before purchase?",
+        "description": "Of course, we encourage test drives so you can feel confident in your choice. It's the best way to experience the vehicle's performance, comfort, and features firsthand."
+      },
+      {
+        "title": "What <strong>financing</strong> options are available?",
+        "description": "We offer flexible financing plans, including bank loans, leasing options, and in-house financing. Our team will help you choose the option that best fits your budget and financial goals."
+      },
+      {
+        "title": "Do you offer <strong>customization</strong> options?",
+        "description": "Yes, we offer a range of customization options depending on the vehicle model and availability. You can personalize features such as exterior color, interior finishes, and additional packages to match your preferences."
+      }
+    ],
+    "toggle": {
+      "moreText": "See more",
+      "lessText": "Show less"
+    }
+  },
+  "brochure": {
+    "id": "brochure",
+    "title": "Download brochure<br />and other materials",
+    "description": "Access all essential vehicle information and helpful materials in one convenient place. Download detailed documents anytime to stay informed and make confident decisions.",
+    "image": "/site-assets/tajikistan/support/brochure-book.avif",
+    "imageAlt": "Closed Toyota brand book with a red cover printed with repeating Toyota logos",
+    "imageAspectRatio": "2230/2123",
+    "tags": [
+      {
+        "label": "Catalogs",
+        "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+      },
+      {
+        "label": "Price Lists",
+        "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+      },
+      {
+        "label": "Guidelines",
+        "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+      }
+    ],
+    "cta": {
+      "action": "url",
+      "text": "Download",
+      "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    },
+    "socials": [
+      {
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/toyota-central-asia/"
+      },
+      {
+        "platform": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/tca_CAC"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/officialtoyotauz/"
+      },
+      {
+        "platform": "whatsapp",
+        "label": "WhatsApp",
+        "url": "https://wa.me/998917851420"
+      }
+    ]
+  },
+  "form": {
+    "id": "support-form",
+    "title": "<p>CUSTOMER SUPPORT SERVICE</p>",
+    "description": "<p>You can contact our support team using the following form:</p>",
+    "contacts": [
+      {
+        "icon": "/site-assets/tajikistan/support/contact-phone.avif",
+        "text": "+998 78 122 20 00",
+        "href": "tel:+998781222000"
+      },
+      {
+        "icon": "/site-assets/tajikistan/support/contact-email.avif",
+        "text": "info@toyota-centralasia.com",
+        "href": "mailto:info@toyota-centralasia.com"
+      },
+      {
+        "icon": "/site-assets/tajikistan/support/contact-hours.avif",
+        "text": "09:00 – 18:00"
+      }
+    ],
+    "note": "<p>Please note: the form is intended only for inquiries and feedback from Toyota customers. Advertising messages are not considered.</p><p><br></p><p>Thank you for reaching out!</p>",
+    "introVariant": "compact",
+    "formTitle": "Fill out the form",
+    "formSubtitle": "Our CR specialists will contact you",
+    "formDescription": "By submitting this form, you agree to the processing of your personal data in accordance with our Privacy Policy <span style=\"color:#C10E0F\">*</span>",
+    "formButtonText": "Submit request",
+    "ctas": [
+      {
+        "action": "testDrive",
+        "text": "Test Drive",
+        "modalTitle": "Test Drive",
+        "modalButtonText": "Submit request"
+      },
+      {
+        "action": "consultation",
+        "text": "Select a dealer",
+        "modalTitle": "Get Consultation",
+        "modalButtonText": "Request a call"
+      }
+    ]
+  }
+}

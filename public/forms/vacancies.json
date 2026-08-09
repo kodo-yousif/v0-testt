@@ -1,0 +1,167 @@
+{
+  "data": {
+    "brandId": "bArLe",
+    "recaptchaKey": "6LfOQ4MrAAAAAHFQjNO9OknYKpfgTp6LfphdyMzV",
+    "requestUrl": "https://tickets-functions-adp.azurewebsites.net/api/tca-website/vacancy?production=true",
+    "truncatedFields": {
+      "lastName": "lastName"
+    },
+
+    "localization": {
+      "en": {
+        "Form submitted successfully.": "Your Request been submitted successfully."
+      },
+      "ru": {
+        "Form submitted successfully.": "Ваш запрос успешно отправлен."
+      }
+    }
+  },
+  "requiredContext": {
+    "name": true,
+    "phone": true,
+    "email": true,
+    "lastName": true,
+    "vacancyId": true
+  },
+  "tag": "div",
+  "id": "container",
+  "children": [
+    {
+      "tag": "div",
+      "id": "inputs_2_col_wrapper",
+      "children": [
+        {
+          "name": "name",
+          "localization": {
+            "en": {
+              "label": "First name",
+              "placeholder": "First name",
+              "require": "First name is required",
+              "format": "Proper first name is required"
+            },
+            "ru": {
+              "label": "Имя",
+              "placeholder": "Имя",
+              "require": "Требуется имя",
+              "format": "Требуется правильное имя"
+            }
+          }
+        },
+        {
+          "name": "lastName",
+          "localization": {
+            "en": {
+              "label": "Last name",
+              "placeholder": "Last name",
+              "require": "Last name is required",
+              "format": "Proper last name is required"
+            },
+            "ru": {
+              "label": "Фамилия",
+              "placeholder": "Фамилия",
+              "require": "Требуется фамилия",
+              "format": "Требуется правильная фамилия"
+            }
+          }
+        },
+        {
+          "name": "email",
+          "localization": {
+            "en": {
+              "label": "Email address",
+              "placeholder": "Email address",
+              "format": "Must be a valid email",
+              "require": "Email is required"
+            },
+            "ru": {
+              "label": "Адрес электронной почты",
+              "placeholder": "Адрес электронной почты",
+              "format": "Должен быть действительный адрес электронной почты",
+              "require": "Адрес электронной почты обязателен"
+            }
+          }
+        },
+        {
+          "name": "phone",
+          "countryCode": ["UZ", "TM", "TJ"],
+          "localization": {
+            "en": {
+              "label": "Phone number",
+              "placeholder": "Phone number",
+              "require": "Phone number is required",
+              "format": "Phone number format is invalid"
+            },
+            "ru": {
+              "label": "Номер телефона",
+              "placeholder": "Номер телефона",
+              "require": "Номер телефона обязателен.",
+              "format": "Неверный формат номера телефона"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "vacancyId",
+      "vacancyApi": "https://hub-functions-adp.azurewebsites.net/api/cms/website/vacancies",
+      "localization": {
+        "en": {
+          "placeholder": "Vacancies",
+          "format": "Please select a vacancy",
+          "require": "Vacancy is required"
+        },
+        "ru": {
+          "placeholder": "Вакансии",
+          "format": "Пожалуйста, выберите вакансию",
+          "require": "Требуется замещение вакансии"
+        }
+      }
+    },
+    {
+      "name": "message",
+      "localization": {
+        "en": {
+          "label": "Message",
+          "placeholder": "Leave a comment...",
+          "format": "Must be 10 characters or more",
+          "require": "Message is required"
+        },
+        "ru": {
+          "label": "Сообщение",
+          "placeholder": "Оставить комментарий...",
+          "format": "Должно быть 10 символов или более",
+          "require": "Сообщение обязательно"
+        }
+      }
+    },
+    {
+      "name": "attachments",
+      "maxSize": 2,
+      "signPrefix": "Uploads/Vacancy/",
+      "accountName": "adpstoragev2",
+      "containerName": "tickets",
+      "signUrl": "https://tickets-functions-adp.azurewebsites.net/api/azure-stroage/generate-file-upload-sas",
+      "required": true,
+      "accept": "image/*,.pdf",
+      "type": "fileUploader",
+      "localization": {
+        "en": {
+          "size": "Mac file size is 2mb",
+          "require": "Resume is required",
+          "format": "File format is invalid",
+          "uploading": "Uploading...",
+          "upload": "Upload your resume",
+          "failure": "Upload failed try again later."
+        },
+        "ru": {
+          "size": "Размер файла на Mac составляет 2 МБ.",
+          "require": "Резюме обязательно.",
+          "format": "Неверный формат файла",
+          "uploading": "Загрузка...",
+          "upload": "Загрузите своё резюме",
+          "failure": "Загрузка не удалась, попробуйте позже."
+        }
+      }
+    }
+  ]
+}

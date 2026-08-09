@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "id": "hero",
+    "subtitle": "<p>The official Toyota dealer in Tajikistan — we grow together with you.</p>",
+    "image": "/site-assets/tajikistan/dealers/hero-desktop.avif",
+    "mobileImage": "/site-assets/tajikistan/dealers/hero-mobile.avif",
+    "imageAlt": "Toyota {company} dealership with vehicles parked in front of the showroom",
+    "cta": {
+      "action": "consultation",
+      "text": "Request a call",
+      "modalTitle": "Get Consultation",
+      "modalButtonText": "Submit request"
+    }
+  },
+  "dealer": {
+    "id": "dealer",
+    "title": "Toyota <span class='text-primary'>{company}</span>",
+    "description": "<p>The official distributor — Toyota Central Asia LLC — represents the Toyota brand across Uzbekistan, Tajikistan and Turkmenistan, supplying vehicles and spare parts and supporting the dealer network. It covers certified auto centres in Tashkent and other major cities, offering sales, servicing and genuine Toyota accessories.</p>",
+    "flag": "/general-use/taj-flag.avif",
+    "flagAlt": "Flag of Tajikistan",
+    "fallbackImage": "/site-assets/tajikistan/about/dealers-card.avif",
+    "branchImageAlt": "Toyota {branch} dealership — showroom exterior",
+    "fallbackCardDescription": "Official Toyota dealer — vehicle sales, certified servicing and genuine spare parts.",
+    "zoom": 13,
+    "detailLabels": {
+      "address": "Address:",
+      "phone": "Phone:",
+      "email": "Email:",
+      "workingHours": "Working hours:"
+    },
+    "directionsText": "Get directions"
+  },
+  "lineup": {
+    "id": "lineup",
+    "title": "Model <span class='text-primary'>lineup</span>",
+    "description": "<p>Every day we combine effort, knowledge and enthusiasm not just to sell cars, but to create a better future for our customers and our region.</p>",
+    "ctaText": "Learn more",
+    "emptyValue": "---",
+    "specs": [
+      {
+        "key": "engine",
+        "icon": "/site-assets/tajikistan/spec-icons/engine.avif",
+        "label": "Engine"
+      },
+      {
+        "key": "acceleration",
+        "icon": "/site-assets/tajikistan/spec-icons/acceleration.avif",
+        "label": "Acceleration"
+      },
+      {
+        "key": "topSpeed",
+        "icon": "/site-assets/tajikistan/spec-icons/top-speed.avif",
+        "label": "Top speed"
+      }
+    ]
+  },
+  "visit": {
+    "id": "visit",
+    "title": "Book a visit",
+    "subtitle": "Our specialists will get in touch with you",
+    "buttonText": "Submit request",
+    "image": "/site-assets/tajikistan/dealers/visit-form.avif",
+    "imageAlt": "Silver Toyota Land Cruiser driving along a forest road"
+  },
+  "others": {
+    "id": "others",
+    "title": "Other dealers <span class='text-primary'>in Tajikistan</span>",
+    "ctaText": "Official site",
+    "imageAlt": "Toyota {company} dealership — showroom exterior"
+  }
+}

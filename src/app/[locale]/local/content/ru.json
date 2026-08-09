@@ -1,0 +1,93 @@
+{
+  "hero": {
+    "title": "<p>Вместе к устойчивому будущему</p>",
+    "description": "<p>Люди в Toyota заботится не только о надёжных автомобилях, но и о людях, природе и будущем нашего региона.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/people (5907e55d-71f5-452d-94b5-863b3c9b9b9b).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=%2BdWFi1FViY7iX9he%2FJUpQgDmKVsJ%2BeOTlKI5ddj%2Bmz8%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/banner-mobile (a851d0f9-f9dd-45d7-b928-3c786d32e6bb) (8247ab88-2725-4186-ace8-c627b4c9d5a1).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=mr29CVWrbSk2TmW6BEcsAujpg5%2BHheSbDZudzk2P1hw%3D",
+    "cta": {
+      "text": "Отправить заявку",
+      "url": "/vacancies?#resume-form"
+    }
+  },
+  "initiatives": {
+    "title": "<p>локальные <span class='text-primary'>инициативы</span></p>",
+    "description": "<p>Каждый день мы объединяем усилия, знания и энтузиазм, чтобы не просто продавать автомобили, а создавать лучшее будущее для наших клиентов и нашего региона.</p>"
+  },
+  "gallery": {
+    "title": "<p>галерея <span class='text-primary'>событий</span></p>",
+    "description1": "<p>В каждой фотографии запечатлена частичка доброты и искреннего участия.<br/>Это моменты, когда люди объединяются ради будущего — ради чистой природы, зелёных улиц и здоровой планеты.Мы в Toyota Central Asia верим, что даже один посаженный росток способен изменить мир вокруг. Наши инициативы направлены на создание благоприятной и гармоничной среды для всех.</p>",
+    "description2": "<p>Мы поддерживаем тех, кто нуждается в помощи, вдохновляем детей беречь природу и верить в добро. Каждый проект — это не просто действие, а шаг к устойчивому развитию и заботе о будущем поколении.</p>"
+  },
+  "quotes": {
+    "title": "<p>философия и <span class='text-primary'>направления</span></p>",
+    "description": "<p>Мы верим, что инновации должны работать на благо общества. Toyota Central Asia объединяет технологии, заботу об экологии и социальную ответственность, чтобы создавать гармонию между прогрессом и природой.</p>",
+    "items": [
+      {
+        "title": "<p>Экология и ее защита</p>",
+        "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Посадка деревьев</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Очистка природных территорий</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Популяризация гибридных технологий</li></ol>"
+      },
+      {
+        "title": "<p>Поддержка людей и сообществ</p>",
+        "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Помощь нуждающимся</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Волонтёрские инициативы</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Социальные программы для семей</li></ol>"
+      },
+      {
+        "title": "<p>Образование и безопасность</p>",
+        "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Обучение детей правилам дорожного движения</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Поддержка технических колледжей и молодых инженеров</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Программы «Безопасная дорога»</li></ol>"
+      },
+      {
+        "title": "<p>Активный образ жизни и спорт</p>",
+        "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Спонсорство местных спортивных мероприятий</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Продвижение здорового образа жизни</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Поддержка детских спортивных секций</li></ol>"
+      }
+    ]
+  },
+  "results": {
+    "title": "<p>РЕЗУЛЬТАТЫ И <span class='text-primary'>ДОСТИЖЕНИЯ</span></p>",
+    "description": "<p>Каждый наш проект — это не просто инициатива, а вклад в устойчивое развитие региона и улучшение качества жизни людей.<br/> <br/>Мы гордимся тем, что за последние годы Toyota Central Asia реализовала десятки социальных и экологических программ, объединяя сотрудников, партнёров и жителей разных стран ради общей цели — сделать мир вокруг нас лучше.</p>",
+    "testimonial": {
+      "title": "<p>Хироки Шукуя</p>",
+      "subtitle": "<p>Генеральный директор</p>",
+      "description": "<p><span style=\"color: rgb(68, 68, 68);\">Мы заботимся не только об автомобилях, но и о мире</span></p><p><span style=\"color: rgb(68, 68, 68);\">вокруг — участвуем в экологических инициативах, чтобы </span></p><p><span style=\"color: rgb(68, 68, 68);\">будущие поколения дышали свободно</span></p>",
+      "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/person-1 (351393ed0f0-10ce-4db5-8677-baaf8319d330) (eef20742-91a8-4575-ad7f-11e86d552498) копия (3b44187a-a6d9-4db1-8d5d-5ba48f91c631).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=f2DJl%2FNKBoOu18HyOsPIN7Au0wKMsOMZ5B9ustgGG88%3D"
+    },
+    "cards": [
+      {
+        "title": "<p>Посажено более</p>",
+        "subtitle": "<p>10000</p>",
+        "footer": "<p>деревьев</p>",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-icons-1 (d83c906f-ae9d-4d75-8ed8-fe7c3ab8f69e).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=hQpyFYLTej5sihdemLIwodXOWTbBfqX6Gc%2Bcs8%2FK%2FrI%3D"
+      },
+      {
+        "title": "<p>Проведено более</p>",
+        "subtitle": "<p>50</p>",
+        "footer": "<p>мероприятий</p>",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-icons-2 (11c82565-f4e3-4c67-8697-539838eba2fa).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=xlk60kZPdjlNZjo%2B5iPBE%2FUGnkpy2CPNpLSAito6Id0%3D"
+      },
+      {
+        "title": "<p>Поддержано более</p>",
+        "subtitle": "<p>20</p>",
+        "footer": "<p>проектов</p>",
+        "icon": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/i-icons-3 (ae15a7f2-6368-4693-8505-13fd7dd645f6).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=8Ay3HxcoA%2FpQq9%2FmfX%2BR1r845bFX4swC6wnyiANNU2M%3D"
+      }
+    ]
+  },
+  "showcase": {
+    "title": "<p>Toyota — <b>это о людях и смысле движения</b></p>",
+    "description": "<p>Наша жизнь — это не только автомобили. Это люди, смыслы и развитие. Если вы разделяете наши ценности — возможно, мы ищем именно вас.</p>",
+    "image": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/13513613361 (e58adc13-88a5-48ca-bb49-aa8415d4b5f9).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=8RuGDIcVUcsKHNcNx6oJVAI878mCb8mY4pOi5e5zHOQ%3D",
+    "mobileImage": "https://adpstoragev2.blob.core.windows.net/tca-website/Uploads/e-s-mobile (3fb8d485-248b-48a8-9bf8-b134eddf1f37) (e5ac6f66-a94f-4b55-8cbf-cafe8956c0f7).avif?sv=2026-06-06&se=2094-07-30T17%3A16%3A43Z&sr=b&sp=r&sig=wG%2B7JHH2omOC9a2Oz2oxGOW%2FsKE6wdXhO1MW8CxtqQ8%3D",
+    "ctas": [
+      {
+        "text": "Присоединиться к команде",
+        "url": "/vacancies?#resume-form"
+      },
+      {
+        "text": "Вакансии",
+        "url": "https://www.linkedin.com/company/toyota-central-asia/?originalSubdomain=uz"
+      },
+      {
+        "text": "Узнать больше",
+        "url": "/vacancies?#working-at-toyota"
+      }
+    ]
+  }
+}
